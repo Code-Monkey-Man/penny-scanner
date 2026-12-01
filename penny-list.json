@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "updated": "2026-11-29",
+ "updated": "2026-12-01",
  "window_days": 30,
  "home_area": {
   "label": "Clarksville / Nashville",
@@ -44,9 +44,9 @@
  "stores": {
   "home_depot": {
    "name": "Home Depot",
-   "as_of": "2026-11-29",
-   "fetched": "2026-11-29",
-   "count": 230,
+   "as_of": "2026-12-01",
+   "fetched": "2026-12-01",
+   "count": 223,
    "sources": [
     {
      "name": "PennyCentral",
@@ -63,7 +63,7 @@
   "lowes": {
    "name": "Lowe's",
    "as_of": "2026-11-07",
-   "fetched": "2026-11-29",
+   "fetched": "2026-12-01",
    "count": 129,
    "sources": [
     {
@@ -91,7 +91,8 @@
     }
    ],
    "note": "Current DG penny week starting 2026-12-01 (Tuesday).",
-   "stale": false
+   "stale": true,
+   "last_error": "2026-12-01: FetchError: https://pennygeneral.net/lists: <urlopen error timed out>"
   }
  },
  "sources": [
@@ -131,9 +132,9 @@
    "model": "PBLSV716B",
    "retail": 199,
    "internet_number": "323830662",
-   "reports": 263,
+   "reports": 265,
    "states": {
-    "NY": 23,
+    "NY": 24,
     "WA": 7,
     "AZ": 15,
     "PA": 9,
@@ -150,7 +151,7 @@
     "CT": 4,
     "TN": 7,
     "NC": 9,
-    "IA": 2,
+    "IA": 3,
     "OH": 10,
     "MN": 3,
     "NH": 3,
@@ -168,7 +169,7 @@
     "MO": 1
    },
    "first_reported": "2025-12-30",
-   "last_seen": "2026-11-23",
+   "last_seen": "2026-11-30",
    "image": "https://images.thdstatic.com/productImages/64e0d2df-d615-4342-9aae-229886bfcc8a/svn/ryobi-stick-vacuums-pblsv716b-64_600.jpg",
    "sources": [
     {
@@ -203,19 +204,19 @@
    "model": "N2316",
    "retail": 99,
    "internet_number": "331755742",
-   "reports": 216,
+   "reports": 224,
    "states": {
     "GA": 14,
     "IN": 6,
-    "CA": 23,
+    "CA": 27,
     "CT": 5,
     "AZ": 14,
-    "FL": 18,
+    "FL": 19,
     "NY": 16,
     "NV": 3,
     "MI": 6,
     "HI": 1,
-    "TX": 14,
+    "TX": 15,
     "IL": 5,
     "WA": 2,
     "NC": 9,
@@ -241,10 +242,11 @@
     "VA": 4,
     "OK": 2,
     "WV": 1,
-    "NE": 1
+    "NE": 1,
+    "MS": 1
    },
    "first_reported": "2026-09-27",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "image": "https://images.thdstatic.com/productImages/6fe20a93-2ab3-453c-b589-a96123a18b20/svn/white-glacier-bay-two-piece-toilets-n2316-64_1000.jpg",
    "sources": [
     {
@@ -264,7 +266,7 @@
    "upc_verified": true,
    "upc_alt": [],
    "home_reports": 0,
-   "state_count": 37,
+   "state_count": 38,
    "receipt_verified": null,
    "notes": "",
    "store": "home_depot",
@@ -344,36 +346,38 @@
    "model": null,
    "retail": 79,
    "internet_number": "100030159",
-   "reports": 102,
+   "reports": 112,
    "states": {
-    "IL": 8,
+    "IL": 9,
     "MI": 4,
     "TN": 6,
     "TX": 10,
-    "FL": 5,
+    "FL": 6,
     "NJ": 3,
-    "CA": 16,
+    "CA": 18,
     "MA": 3,
-    "MS": 6,
+    "MS": 7,
     "NY": 6,
     "MN": 1,
     "WA": 3,
     "NM": 1,
-    "GA": 1,
+    "GA": 2,
     "OH": 6,
-    "MD": 4,
+    "MD": 5,
     "NV": 4,
     "CT": 4,
     "LA": 1,
-    "PA": 3,
+    "PA": 4,
     "AL": 2,
     "MT": 1,
     "IN": 2,
     "VA": 1,
-    "KY": 1
+    "KY": 1,
+    "GU": 1,
+    "UT": 1
    },
    "first_reported": "2026-09-23",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-30",
    "image": "https://images.thdstatic.com/productImages/49981bea-07e3-4c94-81e8-c65ba9d9ac24/svn/milwaukee-hand-trucks-hd800p-64_1000.jpg",
    "sources": [
     {
@@ -393,7 +397,7 @@
    "upc_verified": true,
    "upc_alt": [],
    "home_reports": 6,
-   "state_count": 25,
+   "state_count": 27,
    "receipt_verified": null,
    "notes": "",
    "store": "home_depot",
@@ -566,6 +570,62 @@
    "price": 0.01
   },
   {
+   "sku": "1008778891",
+   "sku_display": "1008-778-891",
+   "name": "Maxfit Modular 3/8 in. Drive Right Angle Attachment",
+   "brand": "DEWALT",
+   "model": null,
+   "retail": 24.97,
+   "internet_number": "322889139",
+   "reports": 35,
+   "states": {
+    "MA": 2,
+    "NY": 1,
+    "FL": 3,
+    "MN": 4,
+    "IL": 3,
+    "TX": 4,
+    "CA": 6,
+    "VA": 2,
+    "GA": 1,
+    "KY": 1,
+    "CO": 1,
+    "TN": 1,
+    "NJ": 1,
+    "OH": 2,
+    "WA": 1,
+    "WI": 1,
+    "NH": 1
+   },
+   "first_reported": "2026-11-12",
+   "last_seen": "2026-11-30",
+   "image": "https://images.thdstatic.com/productImages/5b5d1ce8-b378-469b-99d5-79fb4143a223/svn/dewalt-drill-attachments-dwamra38-64_1000.jpg",
+   "sources": [
+    {
+     "name": "PennyCentral",
+     "url": "https://www.pennycentral.com/penny-list"
+    },
+    {
+     "name": "Penny Recon",
+     "url": "https://www.pennyrecon.com/item/1008778891/"
+    }
+   ],
+   "upc": "885911831499",
+   "upc_sources": [
+    "Penny Recon",
+    "PennyCentral"
+   ],
+   "upc_verified": true,
+   "upc_alt": [],
+   "home_reports": 1,
+   "state_count": 17,
+   "receipt_verified": null,
+   "notes": "",
+   "store": "home_depot",
+   "id": "hd:1008778891",
+   "price": 0.01
+  },
+  {
    "sku": "1010362919",
    "sku_display": "1010-362-919",
    "name": "20-32 AWG Low Voltage Wire Stripper/Cutter with Dipped Grip",
@@ -573,7 +633,7 @@
    "model": "48-22-3080",
    "retail": 21.97,
    "internet_number": "326839587",
-   "reports": 30,
+   "reports": 33,
    "states": {
     "VA": 1,
     "PA": 3,
@@ -586,13 +646,15 @@
     "CA": 2,
     "IN": 1,
     "IL": 3,
-    "CT": 1,
+    "CT": 2,
     "NC": 2,
     "LA": 1,
-    "MI": 2
+    "MI": 2,
+    "OH": 1,
+    "MS": 1
    },
    "first_reported": "2026-10-30",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "image": "https://images.thdstatic.com/productImages/80ae809b-3875-4497-a2f0-095374f17838/svn/milwaukee-wire-strippers-48-22-3080-64_1000.jpg",
    "sources": [
     {
@@ -612,11 +674,64 @@
    "upc_verified": true,
    "upc_alt": [],
    "home_reports": 0,
-   "state_count": 15,
+   "state_count": 17,
    "receipt_verified": null,
    "notes": "",
    "store": "home_depot",
    "id": "hd:1010362919",
+   "price": 0.01
+  },
+  {
+   "sku": "1007473601",
+   "sku_display": "1007-473-601",
+   "name": "ONE+ HP 18V Cordless Pet Stick Vacuum Cleaner Kit with 4.0 Ah HIGH PERFORMANCE Battery and Charger",
+   "brand": "RYOBI",
+   "model": "PBLSV716K",
+   "retail": 199,
+   "internet_number": "319713490",
+   "reports": 31,
+   "states": {
+    "TN": 3,
+    "CA": 5,
+    "IN": 3,
+    "MI": 2,
+    "GA": 1,
+    "OH": 2,
+    "CO": 3,
+    "AZ": 2,
+    "WA": 2,
+    "NJ": 2,
+    "MS": 1,
+    "NY": 3,
+    "CT": 1,
+    "OR": 1
+   },
+   "first_reported": "2026-09-21",
+   "last_seen": "2026-11-30",
+   "image": "https://images.thdstatic.com/productImages/98132532-80b5-452a-b7cf-c100b058225d/svn/ryobi-stick-vacuums-pblsv716k-64_1000.jpg",
+   "sources": [
+    {
+     "name": "PennyCentral",
+     "url": "https://www.pennycentral.com/penny-list"
+    },
+    {
+     "name": "Penny Recon",
+     "url": "https://www.pennyrecon.com/item/1007473601/"
+    }
+   ],
+   "upc": "033287206537",
+   "upc_sources": [
+    "Penny Recon",
+    "PennyCentral"
+   ],
+   "upc_verified": true,
+   "upc_alt": [],
+   "home_reports": 3,
+   "state_count": 14,
+   "receipt_verified": null,
+   "notes": "",
+   "store": "home_depot",
+   "id": "hd:1007473601",
    "price": 0.01
   },
   {
@@ -667,83 +782,35 @@
    "price": 0.01
   },
   {
-   "sku": "1008778891",
-   "sku_display": "1008-778-891",
-   "name": "Maxfit Modular 3/8 in. Drive Right Angle Attachment",
-   "brand": "DEWALT",
+   "sku": "1004871058",
+   "sku_display": "1004-871-058",
+   "name": "Alberson 5 in. Brushed Nickel 2-Light LED Sconce",
+   "brand": "Home Decorators Collection",
    "model": null,
-   "retail": 24.97,
-   "internet_number": "322889139",
-   "reports": 28,
+   "retail": 99.97,
+   "internet_number": "311728493",
+   "reports": 25,
    "states": {
-    "MA": 2,
-    "NY": 1,
-    "FL": 3,
-    "MN": 4,
-    "IL": 3,
-    "TX": 4,
-    "CA": 4,
-    "VA": 2,
-    "GA": 1,
-    "KY": 1,
-    "CO": 1,
-    "TN": 1,
-    "NJ": 1
-   },
-   "first_reported": "2026-11-12",
-   "last_seen": "2026-11-24",
-   "image": "https://images.thdstatic.com/productImages/5b5d1ce8-b378-469b-99d5-79fb4143a223/svn/dewalt-drill-attachments-dwamra38-64_1000.jpg",
-   "sources": [
-    {
-     "name": "PennyCentral",
-     "url": "https://www.pennycentral.com/penny-list"
-    },
-    {
-     "name": "Penny Recon",
-     "url": "https://www.pennyrecon.com/item/1008778891/"
-    }
-   ],
-   "upc": "885911831499",
-   "upc_sources": [
-    "Penny Recon",
-    "PennyCentral"
-   ],
-   "upc_verified": true,
-   "upc_alt": [],
-   "home_reports": 1,
-   "state_count": 13,
-   "receipt_verified": null,
-   "notes": "",
-   "store": "home_depot",
-   "id": "hd:1008778891",
-   "price": 0.01
-  },
-  {
-   "sku": "1007473601",
-   "sku_display": "1007-473-601",
-   "name": "ONE+ HP 18V Cordless Pet Stick Vacuum Cleaner Kit with 4.0 Ah HIGH PERFORMANCE Battery and Charger",
-   "brand": "RYOBI",
-   "model": "PBLSV716K",
-   "retail": 199,
-   "internet_number": "319713490",
-   "reports": 27,
-   "states": {
-    "TN": 3,
-    "CA": 5,
-    "IN": 3,
-    "MI": 2,
-    "GA": 1,
-    "OH": 2,
-    "CO": 3,
-    "AZ": 2,
-    "WA": 2,
+    "NM": 2,
+    "VA": 1,
+    "OH": 3,
+    "TX": 2,
     "NJ": 1,
-    "MS": 1,
-    "NY": 2
+    "NC": 2,
+    "UT": 1,
+    "CA": 2,
+    "GA": 1,
+    "KS": 2,
+    "AL": 1,
+    "PA": 2,
+    "MN": 1,
+    "CO": 2,
+    "OR": 1,
+    "FL": 1
    },
-   "first_reported": "2026-09-21",
-   "last_seen": "2026-11-24",
-   "image": "https://images.thdstatic.com/productImages/98132532-80b5-452a-b7cf-c100b058225d/svn/ryobi-stick-vacuums-pblsv716k-64_1000.jpg",
+   "first_reported": "2026-11-11",
+   "last_seen": "2026-11-30",
+   "image": "https://images.thdstatic.com/productImages/09cbb8f3-73f2-41c8-af8a-3fcacfa515fe/svn/brushed-nickel-with-frosted-glass-home-decorators-collection-wall-sconces-28616-hbur-64_1000.jpg",
    "sources": [
     {
      "name": "PennyCentral",
@@ -751,22 +818,22 @@
     },
     {
      "name": "Penny Recon",
-     "url": "https://www.pennyrecon.com/item/1007473601/"
+     "url": "https://www.pennyrecon.com/item/1004871058/"
     }
    ],
-   "upc": "033287206537",
+   "upc": "773546299602",
    "upc_sources": [
     "Penny Recon",
     "PennyCentral"
    ],
    "upc_verified": true,
    "upc_alt": [],
-   "home_reports": 3,
-   "state_count": 12,
+   "home_reports": 0,
+   "state_count": 16,
    "receipt_verified": null,
    "notes": "",
    "store": "home_depot",
-   "id": "hd:1007473601",
+   "id": "hd:1004871058",
    "price": 0.01
   },
   {
@@ -816,61 +883,6 @@
    "price": 0.01
   },
   {
-   "sku": "1004871058",
-   "sku_display": "1004-871-058",
-   "name": "Alberson 5 in. Brushed Nickel 2-Light LED Sconce",
-   "brand": "Home Decorators Collection",
-   "model": null,
-   "retail": 99.97,
-   "internet_number": "311728493",
-   "reports": 24,
-   "states": {
-    "NM": 2,
-    "VA": 1,
-    "OH": 3,
-    "TX": 2,
-    "NJ": 1,
-    "NC": 1,
-    "UT": 1,
-    "CA": 2,
-    "GA": 1,
-    "KS": 2,
-    "AL": 1,
-    "PA": 2,
-    "MN": 1,
-    "CO": 2,
-    "OR": 1,
-    "FL": 1
-   },
-   "first_reported": "2026-11-11",
-   "last_seen": "2026-11-24",
-   "image": "https://images.thdstatic.com/productImages/09cbb8f3-73f2-41c8-af8a-3fcacfa515fe/svn/brushed-nickel-with-frosted-glass-home-decorators-collection-wall-sconces-28616-hbur-64_1000.jpg",
-   "sources": [
-    {
-     "name": "PennyCentral",
-     "url": "https://www.pennycentral.com/penny-list"
-    },
-    {
-     "name": "Penny Recon",
-     "url": "https://www.pennyrecon.com/item/1004871058/"
-    }
-   ],
-   "upc": "773546299602",
-   "upc_sources": [
-    "Penny Recon",
-    "PennyCentral"
-   ],
-   "upc_verified": true,
-   "upc_alt": [],
-   "home_reports": 0,
-   "state_count": 16,
-   "receipt_verified": null,
-   "notes": "",
-   "store": "home_depot",
-   "id": "hd:1004871058",
-   "price": 0.01
-  },
-  {
    "sku": "1008626687",
    "sku_display": "1008-626-687",
    "name": "Z320R 42 in. 21.5 HP Dual Hydrostatic Gas V-Twin Zero Turn Riding Lawn Mower",
@@ -878,10 +890,10 @@
    "model": "BG21302",
    "retail": 3836.99,
    "internet_number": "322097771",
-   "reports": 21,
+   "reports": 25,
    "states": {
+    "FL": 6,
     "OR": 1,
-    "FL": 4,
     "NC": 1,
     "TX": 2,
     "TN": 1,
@@ -889,13 +901,13 @@
     "WA": 1,
     "KY": 1,
     "LA": 1,
-    "NY": 1,
+    "NY": 2,
     "OH": 1,
-    "CA": 3,
+    "CA": 4,
     "MA": 1
    },
    "first_reported": "2026-11-22",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "image": "https://images.thdstatic.com/productImages/c138d39f-15f5-437e-b25f-23c769c7485a/svn/john-deere-gas-zero-turn-mowers-bg21302-64_1000.jpg",
    "sources": [
     {
@@ -968,6 +980,53 @@
    "price": 0.01
   },
   {
+   "sku": "277533",
+   "sku_display": "277-533",
+   "name": "25 ft. 14/3 Medium Duty Indoor/Outdoor Extension Cord, Red/Black",
+   "brand": "Husky",
+   "model": "63025HY",
+   "retail": 34.98,
+   "internet_number": "204340323",
+   "reports": 21,
+   "states": {
+    "ME": 3,
+    "NY": 5,
+    "CA": 2,
+    "FL": 2,
+    "TX": 3,
+    "TN": 2,
+    "UT": 1,
+    "WA": 3
+   },
+   "first_reported": "2026-11-24",
+   "last_seen": "2026-11-30",
+   "image": "https://images.thdstatic.com/productImages/0a3040e9-5010-40b2-8fde-9e469445a571/svn/husky-general-purpose-cords-63025hy-64_1000.jpg",
+   "sources": [
+    {
+     "name": "PennyCentral",
+     "url": "https://www.pennycentral.com/penny-list"
+    },
+    {
+     "name": "Penny Recon",
+     "url": "https://www.pennyrecon.com/item/277533/"
+    }
+   ],
+   "upc": "044882400190",
+   "upc_sources": [
+    "Penny Recon",
+    "PennyCentral"
+   ],
+   "upc_verified": true,
+   "upc_alt": [],
+   "home_reports": 2,
+   "state_count": 8,
+   "receipt_verified": null,
+   "notes": "",
+   "store": "home_depot",
+   "id": "hd:277533",
+   "price": 0.01
+  },
+  {
    "sku": "1015277793",
    "sku_display": "1015-277-793",
    "name": "20 Gal. Heavy-Duty Moving and Storage Bag Gray Polypropylene (2-Pack)",
@@ -1017,53 +1076,6 @@
    "notes": "",
    "store": "home_depot",
    "id": "hd:1015277793",
-   "price": 0.01
-  },
-  {
-   "sku": "277533",
-   "sku_display": "277-533",
-   "name": "25 ft. 14/3 Medium Duty Indoor/Outdoor Extension Cord, Red/Black",
-   "brand": "Husky",
-   "model": "63025HY",
-   "retail": 34.98,
-   "internet_number": "204340323",
-   "reports": 17,
-   "states": {
-    "ME": 3,
-    "NY": 4,
-    "TX": 3,
-    "TN": 2,
-    "UT": 1,
-    "FL": 1,
-    "WA": 2,
-    "CA": 1
-   },
-   "first_reported": "2026-11-24",
-   "last_seen": "2026-11-29",
-   "image": "https://images.thdstatic.com/productImages/0a3040e9-5010-40b2-8fde-9e469445a571/svn/husky-general-purpose-cords-63025hy-64_1000.jpg",
-   "sources": [
-    {
-     "name": "PennyCentral",
-     "url": "https://www.pennycentral.com/penny-list"
-    },
-    {
-     "name": "Penny Recon",
-     "url": "https://www.pennyrecon.com/item/277533/"
-    }
-   ],
-   "upc": "044882400190",
-   "upc_sources": [
-    "Penny Recon",
-    "PennyCentral"
-   ],
-   "upc_verified": true,
-   "upc_alt": [],
-   "home_reports": 2,
-   "state_count": 8,
-   "receipt_verified": null,
-   "notes": "",
-   "store": "home_depot",
-   "id": "hd:277533",
    "price": 0.01
   },
   {
@@ -1510,7 +1522,7 @@
    "brand": "Milwaukee",
    "model": null,
    "retail": 24.97,
-   "internet_number": "320089596",
+   "internet_number": null,
    "reports": 8,
    "states": {
     "TX": 2,
@@ -1520,12 +1532,8 @@
    },
    "first_reported": "2026-11-17",
    "last_seen": "2026-11-24",
-   "image": "https://images.thdstatic.com/productImages/5e87d486-d320-446b-b841-1a0f96bdf513/svn/red-milwaukee-garage-storage-hooks-48-22-8339-64_100.jpg",
+   "image": null,
    "sources": [
-    {
-     "name": "PennyCentral",
-     "url": "https://www.pennycentral.com/penny-list"
-    },
     {
      "name": "Penny Recon",
      "url": "https://www.pennyrecon.com/item/1007608689/"
@@ -1533,10 +1541,9 @@
    ],
    "upc": "045242618026",
    "upc_sources": [
-    "Penny Recon",
-    "PennyCentral"
+    "Penny Recon"
    ],
-   "upc_verified": true,
+   "upc_verified": false,
    "upc_alt": [],
    "home_reports": 1,
    "state_count": 4,
@@ -1705,6 +1712,51 @@
    "price": 0.01
   },
   {
+   "sku": "1001514599",
+   "sku_display": "1001-514-599",
+   "name": "Alberson Collection 4-Light Brushed Nickel LED Vanity Light with Frosted Acrylic Shade",
+   "brand": "Home Decorators Collection",
+   "model": "28025-HBU",
+   "retail": 289,
+   "internet_number": "206303836",
+   "reports": 6,
+   "states": {
+    "OH": 1,
+    "KS": 1,
+    "RI": 1,
+    "NM": 1,
+    "TX": 1,
+    "CO": 1
+   },
+   "first_reported": "2026-11-15",
+   "last_seen": "2026-11-29",
+   "image": "https://images.thdstatic.com/productImages/00885530-4984-49c7-b98e-47ecee9ac3cc/svn/brushed-nickel-with-frosted-glass-home-decorators-collection-vanity-lighting-28025-hbu-64_400.jpg",
+   "sources": [
+    {
+     "name": "PennyCentral",
+     "url": "https://www.pennycentral.com/penny-list"
+    },
+    {
+     "name": "Penny Recon",
+     "url": "https://www.pennyrecon.com/item/1001514599/"
+    }
+   ],
+   "upc": "773546255677",
+   "upc_sources": [
+    "Penny Recon",
+    "PennyCentral"
+   ],
+   "upc_verified": true,
+   "upc_alt": [],
+   "home_reports": 0,
+   "state_count": 6,
+   "receipt_verified": null,
+   "notes": "",
+   "store": "home_depot",
+   "id": "hd:1001514599",
+   "price": 0.01
+  },
+  {
    "sku": "1008626903",
    "sku_display": "1008-626-903",
    "name": "Scenic 52 in. Integrated LED Indoor Brushed Nickel Hugger Ceiling Fan with Reversible Motor & Reversible Blades Included",
@@ -1789,7 +1841,7 @@
    "brand": "HDX",
    "model": null,
    "retail": 74.98,
-   "internet_number": "203846480",
+   "internet_number": null,
    "reports": 6,
    "states": {
     "CT": 1,
@@ -1800,12 +1852,8 @@
    },
    "first_reported": "2026-11-22",
    "last_seen": "2026-11-23",
-   "image": "https://images.thdstatic.com/productImages/5771b8a0-5aa3-4005-ae37-ba4908766d4a/svn/chrome-hdx-freestanding-shelving-units-31436ps-1-64_1000.jpg",
+   "image": null,
    "sources": [
-    {
-     "name": "PennyCentral",
-     "url": "https://www.pennycentral.com/penny-list"
-    },
     {
      "name": "Penny Recon",
      "url": "https://www.pennyrecon.com/item/564184/"
@@ -1813,10 +1861,9 @@
    ],
    "upc": "672763109162",
    "upc_sources": [
-    "Penny Recon",
-    "PennyCentral"
+    "Penny Recon"
    ],
-   "upc_verified": true,
+   "upc_verified": false,
    "upc_alt": [],
    "home_reports": 0,
    "state_count": 5,
@@ -1824,50 +1871,6 @@
    "notes": "",
    "store": "home_depot",
    "id": "hd:564184",
-   "price": 0.01
-  },
-  {
-   "sku": "1001514599",
-   "sku_display": "1001-514-599",
-   "name": "Alberson Collection 4-Light Brushed Nickel LED Vanity Light with Frosted Acrylic Shade",
-   "brand": "Home Decorators Collection",
-   "model": "28025-HBU",
-   "retail": 289,
-   "internet_number": "206303836",
-   "reports": 5,
-   "states": {
-    "OH": 1,
-    "KS": 1,
-    "RI": 1,
-    "NM": 1,
-    "TX": 1
-   },
-   "first_reported": "2026-11-15",
-   "last_seen": "2026-11-29",
-   "image": "https://images.thdstatic.com/productImages/00885530-4984-49c7-b98e-47ecee9ac3cc/svn/brushed-nickel-with-frosted-glass-home-decorators-collection-vanity-lighting-28025-hbu-64_400.jpg",
-   "sources": [
-    {
-     "name": "PennyCentral",
-     "url": "https://www.pennycentral.com/penny-list"
-    },
-    {
-     "name": "Penny Recon",
-     "url": "https://www.pennyrecon.com/item/1001514599/"
-    }
-   ],
-   "upc": "773546255677",
-   "upc_sources": [
-    "Penny Recon",
-    "PennyCentral"
-   ],
-   "upc_verified": true,
-   "upc_alt": [],
-   "home_reports": 0,
-   "state_count": 5,
-   "receipt_verified": null,
-   "notes": "",
-   "store": "home_depot",
-   "id": "hd:1001514599",
    "price": 0.01
   },
   {
@@ -1905,45 +1908,6 @@
    "notes": "",
    "store": "home_depot",
    "id": "hd:1001537757",
-   "price": 0.01
-  },
-  {
-   "sku": "1010234419",
-   "sku_display": "1010-234-419",
-   "name": "Chevron Dusk Cherry 22 MIL x 12 in. W x 28 in. L Click Lock Waterproof Luxury Vinyl Plank Flooring (18.9 sq. ft./Case)",
-   "brand": "Lifeproof",
-   "model": null,
-   "retail": 71.63,
-   "internet_number": null,
-   "reports": 5,
-   "states": {
-    "GA": 1,
-    "NH": 1,
-    "AZ": 1,
-    "CA": 1,
-    "AL": 1
-   },
-   "first_reported": "2026-10-11",
-   "last_seen": "2026-10-30",
-   "image": null,
-   "sources": [
-    {
-     "name": "Penny Recon",
-     "url": "https://www.pennyrecon.com/item/1010234419/"
-    }
-   ],
-   "upc": "088969139726",
-   "upc_sources": [
-    "Penny Recon"
-   ],
-   "upc_verified": false,
-   "upc_alt": [],
-   "home_reports": 0,
-   "state_count": 5,
-   "receipt_verified": null,
-   "notes": "",
-   "store": "home_depot",
-   "id": "hd:1010234419",
    "price": 0.01
   },
   {
@@ -2290,8 +2254,8 @@
    "name": "5-Tier Steel Wire Shelving Unit with Casters in Chrome (48 in. W x 72 in. H x 18 in. D)",
    "brand": "HDX",
    "model": null,
-   "retail": 159,
-   "internet_number": "313687955",
+   "retail": 159.0,
+   "internet_number": null,
    "reports": 4,
    "states": {
     "WI": 1,
@@ -2301,12 +2265,8 @@
    },
    "first_reported": "2026-11-17",
    "last_seen": "2026-11-24",
-   "image": "https://images.thdstatic.com/productImages/8bf65127-7ca9-4af4-9ce0-1b8c1508dbb2/svn/chrome-hdx-freestanding-shelving-units-eh-wsthdus-505-64_1000.jpg",
+   "image": null,
    "sources": [
-    {
-     "name": "PennyCentral",
-     "url": "https://www.pennycentral.com/penny-list"
-    },
     {
      "name": "Penny Recon",
      "url": "https://www.pennyrecon.com/item/1005447581/"
@@ -2314,10 +2274,9 @@
    ],
    "upc": "886096003909",
    "upc_sources": [
-    "Penny Recon",
-    "PennyCentral"
+    "Penny Recon"
    ],
-   "upc_verified": true,
+   "upc_verified": false,
    "upc_alt": [],
    "home_reports": 1,
    "state_count": 4,
@@ -2401,6 +2360,48 @@
    "price": 0.01
   },
   {
+   "sku": "1010073922",
+   "sku_display": "1010-073-922",
+   "name": "PACKOUT 22 in. Modular 4-Drawer Tool Box with Metal Reinforced Corners and 50 lbs. Capacity",
+   "brand": "Milwaukee",
+   "model": null,
+   "retail": 219,
+   "internet_number": "326480385",
+   "reports": 4,
+   "states": {
+    "IL": 1,
+    "FL": 1,
+    "CA": 2
+   },
+   "first_reported": "2026-08-30",
+   "last_seen": "2026-11-30",
+   "image": "https://images.thdstatic.com/productImages/6bd5bd71-f8b4-427c-a48e-2e391475d676/svn/red-milwaukee-modular-tool-storage-systems-48-22-8444-64_1000.jpg",
+   "sources": [
+    {
+     "name": "PennyCentral",
+     "url": "https://www.pennycentral.com/penny-list"
+    },
+    {
+     "name": "Penny Recon",
+     "url": "https://www.pennyrecon.com/item/1010073922/"
+    }
+   ],
+   "upc": "045242752607",
+   "upc_sources": [
+    "Penny Recon",
+    "PennyCentral"
+   ],
+   "upc_verified": true,
+   "upc_alt": [],
+   "home_reports": 0,
+   "state_count": 3,
+   "receipt_verified": null,
+   "notes": "",
+   "store": "home_depot",
+   "id": "hd:1010073922",
+   "price": 0.01
+  },
+  {
    "sku": "1010984010",
    "sku_display": "1010-984-010",
    "name": "3/8 in. x 12 in. SHOCKWAVE Impact Duty Carbide Multi-Material Drill Bit",
@@ -2437,13 +2438,53 @@
    "price": 0.01
   },
   {
+   "sku": "1013045587",
+   "sku_display": "1013-045-587",
+   "name": "Brookhaven Heights Hickory 10 mm T x 7.6 in. W Waterproof Laminate Flooring (21.06 sq. ft./case)",
+   "brand": "Home Decorators Collection",
+   "model": null,
+   "retail": 37.69,
+   "internet_number": "333011374",
+   "reports": 4,
+   "states": {
+    "FL": 1,
+    "NY": 1,
+    "CO": 1,
+    "LA": 1
+   },
+   "first_reported": "2026-11-05",
+   "last_seen": "2026-11-30",
+   "image": "https://images.thdstatic.com/productImages/85f10621-b8c0-4c2e-94de-42b2c79a3068/svn/brookhaven-heights-home-decorators-collection-laminate-wood-flooring-hdc15-64_600.jpg",
+   "sources": [
+    {
+     "name": "PennyCentral",
+     "url": "https://www.pennycentral.com/penny-list"
+    },
+    {
+     "name": "Penny Recon",
+     "url": "https://www.pennyrecon.com/item/1013045587/"
+    }
+   ],
+   "upc": null,
+   "upc_sources": [],
+   "upc_verified": false,
+   "upc_alt": [],
+   "home_reports": 0,
+   "state_count": 4,
+   "receipt_verified": null,
+   "notes": "",
+   "store": "home_depot",
+   "id": "hd:1013045587",
+   "price": 0.01
+  },
+  {
    "sku": "1014778870",
    "sku_display": "1014-778-870",
    "name": "2500 Lumens Dual Power Rechargeable Battery or Solar Powered LED Work Light",
    "brand": "Husky",
-   "model": "7902203011",
+   "model": null,
    "retail": 19.88,
-   "internet_number": "338597441",
+   "internet_number": null,
    "reports": 4,
    "states": {
     "WA": 1,
@@ -2453,12 +2494,8 @@
    },
    "first_reported": "2026-11-17",
    "last_seen": "2026-11-23",
-   "image": "https://images.thdstatic.com/productImages/92bb07f1-1905-4c98-863e-490ee07d612e/svn/husky-work-lights-7902203011-64_1000.jpg",
+   "image": null,
    "sources": [
-    {
-     "name": "PennyCentral",
-     "url": "https://www.pennycentral.com/penny-list"
-    },
     {
      "name": "Penny Recon",
      "url": "https://www.pennyrecon.com/item/1014778870/"
@@ -2466,10 +2503,9 @@
    ],
    "upc": "845473022032",
    "upc_sources": [
-    "Penny Recon",
-    "PennyCentral"
+    "Penny Recon"
    ],
-   "upc_verified": true,
+   "upc_verified": false,
    "upc_alt": [],
    "home_reports": 0,
    "state_count": 4,
@@ -3013,41 +3049,6 @@
    "price": 0.01
   },
   {
-   "sku": "1012554129",
-   "sku_display": "1012-554-129",
-   "name": "Power Flush 0.95/1.28 GPF Dual Flush Elongated Toilet in White",
-   "brand": "$undefined",
-   "model": null,
-   "retail": 0.0,
-   "internet_number": null,
-   "reports": 3,
-   "states": {
-    "NY": 1,
-    "CA": 1,
-    "ME": 1
-   },
-   "first_reported": "2026-09-23",
-   "last_seen": "2026-10-30",
-   "image": null,
-   "sources": [
-    {
-     "name": "Penny Recon",
-     "url": "https://www.pennyrecon.com/item/1012554129/"
-    }
-   ],
-   "upc": null,
-   "upc_sources": [],
-   "upc_verified": false,
-   "upc_alt": [],
-   "home_reports": 0,
-   "state_count": 3,
-   "receipt_verified": null,
-   "notes": "",
-   "store": "home_depot",
-   "id": "hd:1012554129",
-   "price": 0.01
-  },
-  {
    "sku": "1012617244",
    "sku_display": "1012-617-244",
    "name": "Full Length Grill Cover for Flatrock 2 Zone Flat Top",
@@ -3229,9 +3230,10 @@
    ],
    "upc": "840025604469",
    "upc_sources": [
+    "Penny Recon",
     "PennyCentral"
    ],
-   "upc_verified": false,
+   "upc_verified": true,
    "upc_alt": [],
    "home_reports": 0,
    "state_count": 3,
@@ -3348,6 +3350,47 @@
    "notes": "",
    "store": "home_depot",
    "id": "hd:147856",
+   "price": 0.01
+  },
+  {
+   "sku": "485194",
+   "sku_display": "485-194",
+   "name": "12 in. Rough in Two-Piece 1.0 GPF/1.28 GPF Dual Flush Round Toilet in White Seat Included",
+   "brand": "Glacier Bay",
+   "model": "HDBT2061RD",
+   "retail": 99,
+   "internet_number": "331510088",
+   "reports": 3,
+   "states": {
+    "TX": 1,
+    "KY": 1,
+    "CA": 1
+   },
+   "first_reported": "2026-11-01",
+   "last_seen": "2026-11-30",
+   "image": "https://images.thdstatic.com/productImages/e99c0ad7-2834-4b04-b15a-c32596f3d57e/svn/white-glacier-bay-two-piece-toilets-hdbt2061rd-64_1000.jpg",
+   "sources": [
+    {
+     "name": "PennyCentral",
+     "url": "https://www.pennycentral.com/penny-list"
+    },
+    {
+     "name": "Penny Recon",
+     "url": "https://www.pennyrecon.com/item/485194/"
+    }
+   ],
+   "upc": "732291004565",
+   "upc_sources": [
+    "Penny Recon"
+   ],
+   "upc_verified": false,
+   "upc_alt": [],
+   "home_reports": 0,
+   "state_count": 3,
+   "receipt_verified": null,
+   "notes": "",
+   "store": "home_depot",
+   "id": "hd:485194",
    "price": 0.01
   },
   {
@@ -3746,6 +3789,44 @@
    "price": 0.01
   },
   {
+   "sku": "1004482542",
+   "sku_display": "1004-482-542",
+   "name": "28 in.-48 in. Single Curtain Rod in Brushed Nickel with Square Finial",
+   "brand": "StyleWell",
+   "model": null,
+   "retail": 800.99,
+   "internet_number": "335201870",
+   "reports": 2,
+   "states": {
+    "GA": 1,
+    "TX": 1
+   },
+   "first_reported": "2025-12-30",
+   "last_seen": "2026-11-29",
+   "image": "https://images.thdstatic.com/productImages/b85bfe60-d75e-44a9-a719-622973f2b4d8/svn/stylewell-single-curtain-rods-glcb11-64_1000.jpg",
+   "sources": [
+    {
+     "name": "PennyCentral",
+     "url": "https://www.pennycentral.com/penny-list"
+    },
+    {
+     "name": "Penny Recon",
+     "url": "https://www.pennyrecon.com/item/1004482542/"
+    }
+   ],
+   "upc": null,
+   "upc_sources": [],
+   "upc_verified": false,
+   "upc_alt": [],
+   "home_reports": 0,
+   "state_count": 2,
+   "receipt_verified": null,
+   "notes": "",
+   "store": "home_depot",
+   "id": "hd:1004482542",
+   "price": 0.01
+  },
+  {
    "sku": "1004830344",
    "sku_display": "1004-830-344",
    "name": "FLEXiO 4300 Gravity Feed Electric Stand HVLP Paint Sprayer",
@@ -3822,21 +3903,17 @@
    "sku_display": "1004-929-498",
    "name": "Restore Bright White 4 in. x 12 in. Glazed Ceramic Subway Wall Tile (10.64 sq. ft. /case)",
    "brand": "Daltile",
-   "model": "RE15412MODHD1P2",
+   "model": null,
    "retail": 21.8,
-   "internet_number": "311781598",
+   "internet_number": null,
    "reports": 2,
    "states": {
     "GA": 2
    },
    "first_reported": "2026-11-22",
    "last_seen": "2026-11-23",
-   "image": "https://images.thdstatic.com/productImages/d20a0d80-afcf-45c2-8200-6adb83766dbf/svn/bright-white-daltile-ceramic-tile-re15412modhd1p2-64_1000.jpg",
+   "image": null,
    "sources": [
-    {
-     "name": "PennyCentral",
-     "url": "https://www.pennycentral.com/penny-list"
-    },
     {
      "name": "Penny Recon",
      "url": "https://www.pennyrecon.com/item/1004929498/"
@@ -3844,10 +3921,9 @@
    ],
    "upc": "081516859276",
    "upc_sources": [
-    "Penny Recon",
-    "PennyCentral"
+    "Penny Recon"
    ],
-   "upc_verified": true,
+   "upc_verified": false,
    "upc_alt": [],
    "home_reports": 0,
    "state_count": 1,
@@ -4501,42 +4577,6 @@
    "price": 0.01
   },
   {
-   "sku": "1011926601",
-   "sku_display": "1011-926-601",
-   "name": "5 in. Matte Black Plug and Play Lighting Base - Carina",
-   "brand": "SkyPlug",
-   "model": null,
-   "retail": 49.9,
-   "internet_number": null,
-   "reports": 2,
-   "states": {
-    "NY": 1,
-    "FL": 1
-   },
-   "first_reported": "2026-10-30",
-   "last_seen": "2026-10-30",
-   "image": null,
-   "sources": [
-    {
-     "name": "Penny Recon",
-     "url": "https://www.pennyrecon.com/item/1011926601/"
-    }
-   ],
-   "upc": "843535155292",
-   "upc_sources": [
-    "Penny Recon"
-   ],
-   "upc_verified": false,
-   "upc_alt": [],
-   "home_reports": 0,
-   "state_count": 2,
-   "receipt_verified": null,
-   "notes": "",
-   "store": "home_depot",
-   "id": "hd:1011926601",
-   "price": 0.01
-  },
-  {
    "sku": "1012308531",
    "sku_display": "1012-308-531",
    "name": "#10 x 1-3/4 in. Black 6-Lobe Torx Drive Exterior Flat Head Multi-Material Screw 1 lb. -Box (106-Piece)",
@@ -4679,40 +4719,6 @@
    "price": 0.01
   },
   {
-   "sku": "1013045587",
-   "sku_display": "1013-045-587",
-   "name": "Brookhaven Heights Hickory 10 mm T x 7.6 in. W Waterproof Laminate Flooring (21.06 sq. ft./case)",
-   "brand": "Home Decorators Collection",
-   "model": null,
-   "retail": 37.69,
-   "internet_number": null,
-   "reports": 2,
-   "states": {
-    "FL": 1,
-    "NY": 1
-   },
-   "first_reported": "2026-11-05",
-   "last_seen": "2026-11-09",
-   "image": null,
-   "sources": [
-    {
-     "name": "Penny Recon",
-     "url": "https://www.pennyrecon.com/item/1013045587/"
-    }
-   ],
-   "upc": null,
-   "upc_sources": [],
-   "upc_verified": false,
-   "upc_alt": [],
-   "home_reports": 0,
-   "state_count": 2,
-   "receipt_verified": null,
-   "notes": "",
-   "store": "home_depot",
-   "id": "hd:1013045587",
-   "price": 0.01
-  },
-  {
    "sku": "1013962445",
    "sku_display": "1013-962-445",
    "name": "30-Watt 6 Amp White USB Charger for Smartphones and Tablets Type-C/C, 15 Amp Tamper-Resistant Outlet , (2-Pack)",
@@ -4755,7 +4761,7 @@
    "brand": "Blink",
    "model": null,
    "retail": 41.63,
-   "internet_number": "335470309",
+   "internet_number": null,
    "reports": 2,
    "states": {
     "NM": 1,
@@ -4763,12 +4769,8 @@
    },
    "first_reported": "2026-11-23",
    "last_seen": "2026-11-24",
-   "image": "https://images.thdstatic.com/productImages/32437009-5459-485b-8951-6280bb6a3a54/svn/white-blink-doorbell-cameras-b0dgqvd8fg-64_1000.jpg",
+   "image": null,
    "sources": [
-    {
-     "name": "PennyCentral",
-     "url": "https://www.pennycentral.com/penny-list"
-    },
     {
      "name": "Penny Recon",
      "url": "https://www.pennyrecon.com/item/1013994799/"
@@ -4776,10 +4778,9 @@
    ],
    "upc": "840414660892",
    "upc_sources": [
-    "Penny Recon",
-    "PennyCentral"
+    "Penny Recon"
    ],
-   "upc_verified": true,
+   "upc_verified": false,
    "upc_alt": [],
    "home_reports": 0,
    "state_count": 2,
@@ -4933,42 +4934,6 @@
    "price": 0.01
   },
   {
-   "sku": "485194",
-   "sku_display": "485-194",
-   "name": "12 in. Rough in Two-Piece 1.0 GPF/1.28 GPF Dual Flush Round Toilet in White Seat Included",
-   "brand": "Glacier Bay",
-   "model": null,
-   "retail": 99.0,
-   "internet_number": null,
-   "reports": 2,
-   "states": {
-    "TX": 1,
-    "KY": 1
-   },
-   "first_reported": "2026-11-01",
-   "last_seen": "2026-11-05",
-   "image": null,
-   "sources": [
-    {
-     "name": "Penny Recon",
-     "url": "https://www.pennyrecon.com/item/485194/"
-    }
-   ],
-   "upc": "732291004565",
-   "upc_sources": [
-    "Penny Recon"
-   ],
-   "upc_verified": false,
-   "upc_alt": [],
-   "home_reports": 0,
-   "state_count": 2,
-   "receipt_verified": null,
-   "notes": "",
-   "store": "home_depot",
-   "id": "hd:485194",
-   "price": 0.01
-  },
-  {
    "sku": "560520",
    "sku_display": "560-520",
    "name": "5 ft. x 3/4 in. Sticky Back Tape",
@@ -5119,19 +5084,15 @@
    "brand": "Mechanic in a Bottle",
    "model": null,
    "retail": 7.97,
-   "internet_number": "202580655",
+   "internet_number": null,
    "reports": 2,
    "states": {
     "FL": 2
    },
    "first_reported": "2026-11-21",
    "last_seen": "2026-11-24",
-   "image": "https://images.thdstatic.com/productImages/9b54fd22-4a6d-46ab-a1cf-457f2272ac48/svn/mechanic-in-a-bottle-fuel-additives-2-004-1-64_1000.jpg",
+   "image": null,
    "sources": [
-    {
-     "name": "PennyCentral",
-     "url": "https://www.pennycentral.com/penny-list"
-    },
     {
      "name": "Penny Recon",
      "url": "https://www.pennyrecon.com/item/766881/"
@@ -5139,10 +5100,9 @@
    ],
    "upc": "856202002027",
    "upc_sources": [
-    "Penny Recon",
-    "PennyCentral"
+    "Penny Recon"
    ],
-   "upc_verified": true,
+   "upc_verified": false,
    "upc_alt": [],
    "home_reports": 0,
    "state_count": 1,
@@ -5223,30 +5183,24 @@
    "sku_display": "1001-848-471",
    "name": "Cup Dual Mount 2-1/2 or 3 in. (64/76 mm) Classic Cocoa Bronze Cabinet Drawer Cup Pull",
    "brand": "Liberty",
-   "model": "PN1053C-CO-CP",
+   "model": null,
    "retail": 6.67,
-   "internet_number": "207033067",
+   "internet_number": null,
    "reports": 1,
    "states": {
     "IL": 1
    },
    "first_reported": "2026-11-23",
    "last_seen": "2026-11-23",
-   "image": "https://images.thdstatic.com/productImages/7c532f3e-dd53-448b-b362-e12665baebfc/svn/liberty-drawer-pulls-pn1053c-co-cp-64_1000.jpg",
+   "image": null,
    "sources": [
-    {
-     "name": "PennyCentral",
-     "url": "https://www.pennycentral.com/penny-list"
-    },
     {
      "name": "Penny Recon",
      "url": "https://www.pennyrecon.com/item/1001848471/"
     }
    ],
-   "upc": "885785054642",
-   "upc_sources": [
-    "PennyCentral"
-   ],
+   "upc": null,
+   "upc_sources": [],
    "upc_verified": false,
    "upc_alt": [],
    "home_reports": 0,
@@ -5726,6 +5680,41 @@
    "price": 0.01
   },
   {
+   "sku": "1003821834",
+   "sku_display": "1003-821-834",
+   "name": "Weyburn 36 in. 5-Light Bronze Farmhouse Linear Chandelier Light Fixture with Caged Metal Shade",
+   "brand": "Home Decorators Collection",
+   "model": null,
+   "retail": 199,
+   "internet_number": "308058160",
+   "reports": 1,
+   "states": {
+    "NM": 1
+   },
+   "first_reported": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "image": "https://images.thdstatic.com/productImages/109bb97f-3c62-468a-8f67-38d64be1db13/svn/bronze-home-decorators-collection-chandeliers-5-76201-64_1000.jpg",
+   "sources": [
+    {
+     "name": "PennyCentral",
+     "url": "https://www.pennycentral.com/penny-list"
+    }
+   ],
+   "upc": "736916697439",
+   "upc_sources": [
+    "PennyCentral"
+   ],
+   "upc_verified": false,
+   "upc_alt": [],
+   "home_reports": 0,
+   "state_count": 1,
+   "receipt_verified": null,
+   "notes": "",
+   "store": "home_depot",
+   "id": "hd:1003821834",
+   "price": 0.01
+  },
+  {
    "sku": "1003898766",
    "sku_display": "1003-898-766",
    "name": "Toledo Grey 36 in. x 48 in. Commercial Floor Mat",
@@ -5862,30 +5851,24 @@
    "sku_display": "1004-682-323",
    "name": "Artesia 1-3/4 in. (45 mm) Modern Champagne Bronze Cabinet T-Knob",
    "brand": "Liberty",
-   "model": "P17020C-CZ-CP",
+   "model": null,
    "retail": 5.97,
-   "internet_number": "303865960",
+   "internet_number": null,
    "reports": 1,
    "states": {
     "IL": 1
    },
    "first_reported": "2026-11-23",
    "last_seen": "2026-11-23",
-   "image": "https://images.thdstatic.com/productImages/7c6aa0f3-a085-4429-92e3-fd2371f3730a/svn/liberty-cabinet-knobs-p17020c-cz-cp-64_1000.jpg",
+   "image": null,
    "sources": [
-    {
-     "name": "PennyCentral",
-     "url": "https://www.pennycentral.com/penny-list"
-    },
     {
      "name": "Penny Recon",
      "url": "https://www.pennyrecon.com/item/1004682323/"
     }
    ],
-   "upc": "885785841365",
-   "upc_sources": [
-    "PennyCentral"
-   ],
+   "upc": null,
+   "upc_sources": [],
    "upc_verified": false,
    "upc_alt": [],
    "home_reports": 0,
@@ -5993,6 +5976,41 @@
    "notes": "",
    "store": "home_depot",
    "id": "hd:1004921130",
+   "price": 0.01
+  },
+  {
+   "sku": "1005262305",
+   "sku_display": "1005-262-305",
+   "name": "Swirl 30-Watt 1 Light Chrome Modern Integrated LED Pendant Light Fixture for Dining Room or Kitchen",
+   "brand": "Artika",
+   "model": null,
+   "retail": 239,
+   "internet_number": "312950538",
+   "reports": 1,
+   "states": {
+    "NM": 1
+   },
+   "first_reported": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "image": "https://images.thdstatic.com/productImages/b2756ce0-66ce-499c-a34e-6854b8cf70b0/svn/chrome-artika-pendant-lights-pdt-swr-64_1000.jpg",
+   "sources": [
+    {
+     "name": "PennyCentral",
+     "url": "https://www.pennycentral.com/penny-list"
+    }
+   ],
+   "upc": "846979030729",
+   "upc_sources": [
+    "PennyCentral"
+   ],
+   "upc_verified": false,
+   "upc_alt": [],
+   "home_reports": 0,
+   "state_count": 1,
+   "receipt_verified": null,
+   "notes": "",
+   "store": "home_depot",
+   "id": "hd:1005262305",
    "price": 0.01
   },
   {
@@ -6161,39 +6179,6 @@
    "price": 0.01
   },
   {
-   "sku": "1006494586",
-   "sku_display": "1006-494-586",
-   "name": "35.25 in. L x 35.25 in. W x 18 in. H Beige Patio Square Fire Pit Cover",
-   "brand": "Hampton Bay",
-   "model": null,
-   "retail": 34.98,
-   "internet_number": null,
-   "reports": 1,
-   "states": {
-    "GA": 1
-   },
-   "first_reported": "2026-10-30",
-   "last_seen": "2026-10-30",
-   "image": null,
-   "sources": [
-    {
-     "name": "Penny Recon",
-     "url": "https://www.pennyrecon.com/item/1006494586/"
-    }
-   ],
-   "upc": null,
-   "upc_sources": [],
-   "upc_verified": false,
-   "upc_alt": [],
-   "home_reports": 0,
-   "state_count": 1,
-   "receipt_verified": null,
-   "notes": "",
-   "store": "home_depot",
-   "id": "hd:1006494586",
-   "price": 0.01
-  },
-  {
    "sku": "1006544256",
    "sku_display": "1006-544-256",
    "name": "Crystal Bianco 32 in. x 32 in. Polished Porcelain Stone Look Floor and Wall Tile (21.33 sq. ft./Case)",
@@ -6231,30 +6216,24 @@
    "sku_display": "1006-710-224",
    "name": "T-Post Pulsating Sprinkler",
    "brand": "Melnor",
-   "model": "15549HD",
+   "model": null,
    "retail": 8.48,
-   "internet_number": "318061767",
+   "internet_number": null,
    "reports": 1,
    "states": {
     "IL": 1
    },
    "first_reported": "2026-11-22",
    "last_seen": "2026-11-22",
-   "image": "https://images.thdstatic.com/productImages/b74023c2-962c-462b-9586-92ea2834aea5/svn/melnor-pulsating-sprinklers-15549hd-64_1000.jpg",
+   "image": null,
    "sources": [
-    {
-     "name": "PennyCentral",
-     "url": "https://www.pennycentral.com/penny-list"
-    },
     {
      "name": "Penny Recon",
      "url": "https://www.pennyrecon.com/item/1006710224/"
     }
    ],
-   "upc": "042206155412",
-   "upc_sources": [
-    "PennyCentral"
-   ],
+   "upc": null,
+   "upc_sources": [],
    "upc_verified": false,
    "upc_alt": [],
    "home_reports": 0,
@@ -6299,39 +6278,6 @@
    "price": 0.01
   },
   {
-   "sku": "1007194184",
-   "sku_display": "1007-194-184",
-   "name": "40V HP Brushless Whisper Series 190 MPH 730 CFM Leaf Blower and Backpack Battery w/ (2) 6.0 Ah Batteries & Charger",
-   "brand": "RYOBI",
-   "model": null,
-   "retail": 584.53,
-   "internet_number": null,
-   "reports": 1,
-   "states": {
-    "AZ": 1
-   },
-   "first_reported": "2026-10-31",
-   "last_seen": "2026-10-31",
-   "image": null,
-   "sources": [
-    {
-     "name": "Penny Recon",
-     "url": "https://www.pennyrecon.com/item/1007194184/"
-    }
-   ],
-   "upc": null,
-   "upc_sources": [],
-   "upc_verified": false,
-   "upc_alt": [],
-   "home_reports": 0,
-   "state_count": 1,
-   "receipt_verified": null,
-   "notes": "",
-   "store": "home_depot",
-   "id": "hd:1007194184",
-   "price": 0.01
-  },
-  {
    "sku": "1007607449",
    "sku_display": "1007-607-449",
    "name": "10 oz. All Purpose Gloss White Spray Paint",
@@ -6365,6 +6311,47 @@
    "price": 0.01
   },
   {
+   "sku": "1007767243",
+   "sku_display": "1007-767-243",
+   "name": "Power Flush 12 inch Rough In One-Piece 1.28 GPF Single Flush Elongated Toilet in White Seat Included",
+   "brand": "Glacier Bay",
+   "model": null,
+   "retail": 199,
+   "internet_number": "320572352",
+   "reports": 1,
+   "states": {
+    "CA": 1,
+    "FL": 1
+   },
+   "first_reported": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "image": "https://images.thdstatic.com/productImages/d71a22aa-e546-4c4f-a6f3-601ecc10c970/svn/white-glacier-bay-one-piece-toilets-n2451e-64_1000.jpg",
+   "sources": [
+    {
+     "name": "PennyCentral",
+     "url": "https://www.pennycentral.com/penny-list"
+    },
+    {
+     "name": "Penny Recon",
+     "url": "https://www.pennyrecon.com/item/1007767243/"
+    }
+   ],
+   "upc": "732291004008",
+   "upc_sources": [
+    "Penny Recon",
+    "PennyCentral"
+   ],
+   "upc_verified": true,
+   "upc_alt": [],
+   "home_reports": 0,
+   "state_count": 2,
+   "receipt_verified": null,
+   "notes": "",
+   "store": "home_depot",
+   "id": "hd:1007767243",
+   "price": 0.01
+  },
+  {
    "sku": "1007922501",
    "sku_display": "1007-922-501",
    "name": "Metro Gold 12.09 in. x 12.21 in. Textured Stone;Metal Mesh-Mounted Mosaic Tile (1.03 sq. ft./Each)",
@@ -6395,39 +6382,6 @@
    "notes": "",
    "store": "home_depot",
    "id": "hd:1007922501",
-   "price": 0.01
-  },
-  {
-   "sku": "1008004414",
-   "sku_display": "1008-004-414",
-   "name": "1/2 in. x 1-1/2 in. Black Exterior Hex Head Lag Screw (25-Pack)",
-   "brand": "DECKMATE",
-   "model": null,
-   "retail": 36.54,
-   "internet_number": null,
-   "reports": 1,
-   "states": {
-    "GA": 1
-   },
-   "first_reported": "2026-10-31",
-   "last_seen": "2026-10-31",
-   "image": null,
-   "sources": [
-    {
-     "name": "Penny Recon",
-     "url": "https://www.pennyrecon.com/item/1008004414/"
-    }
-   ],
-   "upc": null,
-   "upc_sources": [],
-   "upc_verified": false,
-   "upc_alt": [],
-   "home_reports": 0,
-   "state_count": 1,
-   "receipt_verified": null,
-   "notes": "",
-   "store": "home_depot",
-   "id": "hd:1008004414",
    "price": 0.01
   },
   {
@@ -6635,105 +6589,6 @@
    "price": 0.01
   },
   {
-   "sku": "1008875694",
-   "sku_display": "1008-875-694",
-   "name": "Garrison Venetian Bronze, Large, Steel, Post Mount Mailbox",
-   "brand": "Architectural Mailboxes",
-   "model": null,
-   "retail": 89.97,
-   "internet_number": null,
-   "reports": 1,
-   "states": {
-    "FL": 1
-   },
-   "first_reported": "2026-10-30",
-   "last_seen": "2026-10-30",
-   "image": null,
-   "sources": [
-    {
-     "name": "Penny Recon",
-     "url": "https://www.pennyrecon.com/item/1008875694/"
-    }
-   ],
-   "upc": null,
-   "upc_sources": [],
-   "upc_verified": false,
-   "upc_alt": [],
-   "home_reports": 0,
-   "state_count": 1,
-   "receipt_verified": null,
-   "notes": "",
-   "store": "home_depot",
-   "id": "hd:1008875694",
-   "price": 0.01
-  },
-  {
-   "sku": "1009230569",
-   "sku_display": "1009-230-569",
-   "name": "Amal 34 in W x 72 in. H Frameless Fixed Shower Door Screen in Nickel with Clear Glass",
-   "brand": "Delta",
-   "model": null,
-   "retail": 482.9,
-   "internet_number": null,
-   "reports": 1,
-   "states": {
-    "AZ": 1
-   },
-   "first_reported": "2026-10-31",
-   "last_seen": "2026-10-31",
-   "image": null,
-   "sources": [
-    {
-     "name": "Penny Recon",
-     "url": "https://www.pennyrecon.com/item/1009230569/"
-    }
-   ],
-   "upc": null,
-   "upc_sources": [],
-   "upc_verified": false,
-   "upc_alt": [],
-   "home_reports": 0,
-   "state_count": 1,
-   "receipt_verified": null,
-   "notes": "",
-   "store": "home_depot",
-   "id": "hd:1009230569",
-   "price": 0.01
-  },
-  {
-   "sku": "1009230570",
-   "sku_display": "1009-230-570",
-   "name": "Amal 34 in W x 72 in. H Frameless Fixed Shower Door Screen in Matte Black with Ingot Glass",
-   "brand": "Delta",
-   "model": null,
-   "retail": 504.9,
-   "internet_number": null,
-   "reports": 1,
-   "states": {
-    "AZ": 1
-   },
-   "first_reported": "2026-10-31",
-   "last_seen": "2026-10-31",
-   "image": null,
-   "sources": [
-    {
-     "name": "Penny Recon",
-     "url": "https://www.pennyrecon.com/item/1009230570/"
-    }
-   ],
-   "upc": null,
-   "upc_sources": [],
-   "upc_verified": false,
-   "upc_alt": [],
-   "home_reports": 0,
-   "state_count": 1,
-   "receipt_verified": null,
-   "notes": "",
-   "store": "home_depot",
-   "id": "hd:1009230570",
-   "price": 0.01
-  },
-  {
    "sku": "1009381540",
    "sku_display": "1009-381-540",
    "name": "myQ Smart Wireless Garage Door Video Keypad",
@@ -6764,6 +6619,39 @@
    "notes": "",
    "store": "home_depot",
    "id": "hd:1009381540",
+   "price": 0.01
+  },
+  {
+   "sku": "1010028537",
+   "sku_display": "1010-028-537",
+   "name": "4000 sq. ft. Poly Base Oscillating Sprinkler",
+   "brand": "Husky",
+   "model": null,
+   "retail": 17.82,
+   "internet_number": "325874049",
+   "reports": 1,
+   "states": {
+    "CO": 1
+   },
+   "first_reported": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "image": "https://images.thdstatic.com/productImages/9d6763e8-e79e-4765-806b-c3a7a4c44b87/svn/husky-oscillating-sprinklers-622531-64_1000.jpg",
+   "sources": [
+    {
+     "name": "PennyCentral",
+     "url": "https://www.pennycentral.com/penny-list"
+    }
+   ],
+   "upc": null,
+   "upc_sources": [],
+   "upc_verified": false,
+   "upc_alt": [],
+   "home_reports": 0,
+   "state_count": 1,
+   "receipt_verified": null,
+   "notes": "",
+   "store": "home_depot",
+   "id": "hd:1010028537",
    "price": 0.01
   },
   {
@@ -6965,39 +6853,6 @@
    "price": 0.01
   },
   {
-   "sku": "1010523385",
-   "sku_display": "1010-523-385",
-   "name": "Mystic Medallion Blue 8 ft. x 10 ft. Traditional Area Rug",
-   "brand": "Concord Global Trading",
-   "model": null,
-   "retail": 171.97,
-   "internet_number": null,
-   "reports": 1,
-   "states": {
-    "GA": 1
-   },
-   "first_reported": "2026-10-30",
-   "last_seen": "2026-10-30",
-   "image": null,
-   "sources": [
-    {
-     "name": "Penny Recon",
-     "url": "https://www.pennyrecon.com/item/1010523385/"
-    }
-   ],
-   "upc": null,
-   "upc_sources": [],
-   "upc_verified": false,
-   "upc_alt": [],
-   "home_reports": 0,
-   "state_count": 1,
-   "receipt_verified": null,
-   "notes": "",
-   "store": "home_depot",
-   "id": "hd:1010523385",
-   "price": 0.01
-  },
-  {
    "sku": "1010612667",
    "sku_display": "1010-612-667",
    "name": "27.5in Steel Shingle Stripper Roof Shovel",
@@ -7028,6 +6883,76 @@
    "notes": "",
    "store": "home_depot",
    "id": "hd:1010612667",
+   "price": 0.01
+  },
+  {
+   "sku": "1010861864",
+   "sku_display": "1010-861-864",
+   "name": "Gorilla Outdoor Wrap On Berber Pads Chair Glide",
+   "brand": "Gorilla Floor Protection",
+   "model": null,
+   "retail": 10.94,
+   "internet_number": "328506265",
+   "reports": 1,
+   "states": {
+    "CO": 1
+   },
+   "first_reported": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "image": "https://images.thdstatic.com/productImages/39e2f6b4-f957-4a64-87de-99e648b0f09a/svn/blacks-gorilla-floor-protection-furniture-accessories-h5046-64_1000.jpg",
+   "sources": [
+    {
+     "name": "PennyCentral",
+     "url": "https://www.pennycentral.com/penny-list"
+    }
+   ],
+   "upc": "693920750461",
+   "upc_sources": [
+    "PennyCentral"
+   ],
+   "upc_verified": false,
+   "upc_alt": [],
+   "home_reports": 0,
+   "state_count": 1,
+   "receipt_verified": null,
+   "notes": "",
+   "store": "home_depot",
+   "id": "hd:1010861864",
+   "price": 0.01
+  },
+  {
+   "sku": "1010861870",
+   "sku_display": "1010-861-870",
+   "name": "Gorilla Outdoor Clear Sleeve Rect Small Pads",
+   "brand": "Gorilla Floor Protection",
+   "model": null,
+   "retail": 8.4,
+   "internet_number": "328506197",
+   "reports": 1,
+   "states": {
+    "CO": 1
+   },
+   "first_reported": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "image": "https://images.thdstatic.com/productImages/58eed704-1f43-4cba-b637-2e22a1ccf86a/svn/clear-gorilla-floor-protection-furniture-accessories-h5000-64_1000.jpg",
+   "sources": [
+    {
+     "name": "PennyCentral",
+     "url": "https://www.pennycentral.com/penny-list"
+    }
+   ],
+   "upc": "693920750003",
+   "upc_sources": [
+    "PennyCentral"
+   ],
+   "upc_verified": false,
+   "upc_alt": [],
+   "home_reports": 0,
+   "state_count": 1,
+   "receipt_verified": null,
+   "notes": "",
+   "store": "home_depot",
+   "id": "hd:1010861870",
    "price": 0.01
   },
   {
@@ -7175,39 +7100,6 @@
    "price": 0.01
   },
   {
-   "sku": "1011950697",
-   "sku_display": "1011-950-697",
-   "name": "5 in. Brushed Nickel Smart Plug and Play Lighting Base - Carina",
-   "brand": "SkyPlug",
-   "model": null,
-   "retail": 139.9,
-   "internet_number": null,
-   "reports": 1,
-   "states": {
-    "FL": 1
-   },
-   "first_reported": "2026-10-30",
-   "last_seen": "2026-10-30",
-   "image": null,
-   "sources": [
-    {
-     "name": "Penny Recon",
-     "url": "https://www.pennyrecon.com/item/1011950697/"
-    }
-   ],
-   "upc": null,
-   "upc_sources": [],
-   "upc_verified": false,
-   "upc_alt": [],
-   "home_reports": 0,
-   "state_count": 1,
-   "receipt_verified": null,
-   "notes": "",
-   "store": "home_depot",
-   "id": "hd:1011950697",
-   "price": 0.01
-  },
-  {
    "sku": "1012138078",
    "sku_display": "1012-138-078",
    "name": "Honeycomb Black 35.5 in. x 46.75 in. Recycled Rubber Non-Slip Indoor Outdoor Commercial Floor Mat",
@@ -7238,39 +7130,6 @@
    "notes": "",
    "store": "home_depot",
    "id": "hd:1012138078",
-   "price": 0.01
-  },
-  {
-   "sku": "1012438212",
-   "sku_display": "1012-438-212",
-   "name": "Expandable Marine Grade 3/4 in. x 50 ft. Standard Hose",
-   "brand": "Pocket Hose",
-   "model": null,
-   "retail": 69.98,
-   "internet_number": null,
-   "reports": 1,
-   "states": {
-    "FL": 1
-   },
-   "first_reported": "2026-10-30",
-   "last_seen": "2026-10-30",
-   "image": null,
-   "sources": [
-    {
-     "name": "Penny Recon",
-     "url": "https://www.pennyrecon.com/item/1012438212/"
-    }
-   ],
-   "upc": null,
-   "upc_sources": [],
-   "upc_verified": false,
-   "upc_alt": [],
-   "home_reports": 0,
-   "state_count": 1,
-   "receipt_verified": null,
-   "notes": "",
-   "store": "home_depot",
-   "id": "hd:1012438212",
    "price": 0.01
   },
   {
@@ -7307,39 +7166,6 @@
    "price": 0.01
   },
   {
-   "sku": "1012612080",
-   "sku_display": "1012-612-080",
-   "name": "Torrington Single Handle Single Hole Bathroom Sink Faucet with Pop Up Drain in Vibrant Brushed Nickel",
-   "brand": "KOHLER",
-   "model": null,
-   "retail": 129.0,
-   "internet_number": null,
-   "reports": 1,
-   "states": {
-    "GA": 1
-   },
-   "first_reported": "2026-10-30",
-   "last_seen": "2026-10-30",
-   "image": null,
-   "sources": [
-    {
-     "name": "Penny Recon",
-     "url": "https://www.pennyrecon.com/item/1012612080/"
-    }
-   ],
-   "upc": null,
-   "upc_sources": [],
-   "upc_verified": false,
-   "upc_alt": [],
-   "home_reports": 0,
-   "state_count": 1,
-   "receipt_verified": null,
-   "notes": "",
-   "store": "home_depot",
-   "id": "hd:1012612080",
-   "price": 0.01
-  },
-  {
    "sku": "1012671126",
    "sku_display": "1012-671-126",
    "name": "Boars Night Out Southern Thunder Rub, 11.2 Oz.",
@@ -7370,39 +7196,6 @@
    "notes": "",
    "store": "home_depot",
    "id": "hd:1012671126",
-   "price": 0.01
-  },
-  {
-   "sku": "1012824025",
-   "sku_display": "1012-824-025",
-   "name": "Sundae Single Handle 1-Spray Tub and Shower Faucet 1.75 GPM in. Polished Chrome (Valve Included)",
-   "brand": "KOHLER",
-   "model": null,
-   "retail": 249.0,
-   "internet_number": null,
-   "reports": 1,
-   "states": {
-    "GA": 1
-   },
-   "first_reported": "2026-10-30",
-   "last_seen": "2026-10-30",
-   "image": null,
-   "sources": [
-    {
-     "name": "Penny Recon",
-     "url": "https://www.pennyrecon.com/item/1012824025/"
-    }
-   ],
-   "upc": null,
-   "upc_sources": [],
-   "upc_verified": false,
-   "upc_alt": [],
-   "home_reports": 0,
-   "state_count": 1,
-   "receipt_verified": null,
-   "notes": "",
-   "store": "home_depot",
-   "id": "hd:1012824025",
    "price": 0.01
   },
   {
@@ -7925,28 +7718,22 @@
    "brand": "DIABLO",
    "model": null,
    "retail": 17.88,
-   "internet_number": "342443868",
+   "internet_number": null,
    "reports": 1,
    "states": {
     "NM": 1
    },
    "first_reported": "2026-11-23",
    "last_seen": "2026-11-23",
-   "image": "https://images.thdstatic.com/productImages/32e2da6e-1299-4057-9d4d-83e4d746ffb8/svn/diablo-reciprocating-saw-blades-ds0906cwsap-64_1000.jpg",
+   "image": null,
    "sources": [
-    {
-     "name": "PennyCentral",
-     "url": "https://www.pennycentral.com/penny-list"
-    },
     {
      "name": "Penny Recon",
      "url": "https://www.pennyrecon.com/item/1015665670/"
     }
    ],
-   "upc": "008925177999",
-   "upc_sources": [
-    "PennyCentral"
-   ],
+   "upc": null,
+   "upc_sources": [],
    "upc_verified": false,
    "upc_alt": [],
    "home_reports": 0,
@@ -8061,28 +7848,30 @@
    "price": 0.01
   },
   {
-   "sku": "274917",
-   "sku_display": "274-917",
-   "name": "3 ft. x 100 ft. Galvanized Steel Welded Wire",
-   "brand": "Everbilt",
+   "sku": "307343",
+   "sku_display": "307-343",
+   "name": "Square Pattern Sprinkler",
+   "brand": "Melnor",
    "model": null,
-   "retail": 93.97,
-   "internet_number": null,
+   "retail": 10.99,
+   "internet_number": "203136226",
    "reports": 1,
    "states": {
-    "GA": 1
+    "CO": 1
    },
-   "first_reported": "2026-10-30",
-   "last_seen": "2026-10-30",
-   "image": null,
+   "first_reported": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "image": "https://images.thdstatic.com/productImages/c4b84d2a-3b1d-4dd2-89e1-8e0c27c05066/svn/melnor-revolving-sprinklers-7800-64_1000.jpg",
    "sources": [
     {
-     "name": "Penny Recon",
-     "url": "https://www.pennyrecon.com/item/274917/"
+     "name": "PennyCentral",
+     "url": "https://www.pennycentral.com/penny-list"
     }
    ],
-   "upc": null,
-   "upc_sources": [],
+   "upc": "042206078001",
+   "upc_sources": [
+    "PennyCentral"
+   ],
    "upc_verified": false,
    "upc_alt": [],
    "home_reports": 0,
@@ -8090,7 +7879,7 @@
    "receipt_verified": null,
    "notes": "",
    "store": "home_depot",
-   "id": "hd:274917",
+   "id": "hd:307343",
    "price": 0.01
   },
   {
@@ -8157,39 +7946,6 @@
    "notes": "",
    "store": "home_depot",
    "id": "hd:372856",
-   "price": 0.01
-  },
-  {
-   "sku": "390118",
-   "sku_display": "390-118",
-   "name": "1/2 in. CPVC Inlet x 3/8 in. Compression Outlet Multi-Turn Angle Valve",
-   "brand": "BrassCraft",
-   "model": null,
-   "retail": 13.98,
-   "internet_number": null,
-   "reports": 1,
-   "states": {
-    "GA": 1
-   },
-   "first_reported": "2026-10-30",
-   "last_seen": "2026-10-30",
-   "image": null,
-   "sources": [
-    {
-     "name": "Penny Recon",
-     "url": "https://www.pennyrecon.com/item/390118/"
-    }
-   ],
-   "upc": null,
-   "upc_sources": [],
-   "upc_verified": false,
-   "upc_alt": [],
-   "home_reports": 0,
-   "state_count": 1,
-   "receipt_verified": null,
-   "notes": "",
-   "store": "home_depot",
-   "id": "hd:390118",
    "price": 0.01
   },
   {
