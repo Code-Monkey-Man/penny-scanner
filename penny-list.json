@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "window_days": 30,
  "home_area": {
   "label": "Clarksville / Nashville",
@@ -44,9 +44,9 @@
  "stores": {
   "home_depot": {
    "name": "Home Depot",
-   "as_of": "2026-12-13",
-   "fetched": "2026-12-13",
-   "count": 173,
+   "as_of": "2026-12-14",
+   "fetched": "2026-12-14",
+   "count": 168,
    "sources": [
     {
      "name": "PennyCentral",
@@ -63,7 +63,7 @@
   "lowes": {
    "name": "Lowe's",
    "as_of": "2026-12-03",
-   "fetched": "2026-12-13",
+   "fetched": "2026-12-14",
    "count": 26,
    "sources": [
     {
@@ -80,7 +80,7 @@
   "dollar_general": {
    "name": "Dollar General",
    "as_of": "2026-12-15",
-   "fetched": "2026-12-13",
+   "fetched": "2026-12-14",
    "count": 12,
    "sources": [
     {
@@ -131,16 +131,17 @@
    "model": "N2316",
    "retail": 99,
    "internet_number": "331755742",
-   "reports": 278,
+   "reports": 281,
    "states": {
     "IL": 8,
     "NY": 18,
     "SC": 2,
     "IN": 7,
-    "GA": 15,
+    "MO": 5,
+    "AZ": 16,
+    "GA": 16,
     "CA": 33,
     "CT": 7,
-    "AZ": 15,
     "FL": 22,
     "NV": 3,
     "MI": 9,
@@ -163,7 +164,6 @@
     "NJ": 8,
     "CO": 3,
     "KY": 4,
-    "MO": 4,
     "MN": 3,
     "AL": 1,
     "VA": 4,
@@ -175,7 +175,7 @@
     "PR": 1
    },
    "first_reported": "2026-09-27",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "image": "https://images.thdstatic.com/productImages/6fe20a93-2ab3-453c-b589-a96123a18b20/svn/white-glacier-bay-two-piece-toilets-n2316-64_1000.jpg",
    "sources": [
     {
@@ -277,28 +277,29 @@
    "model": null,
    "retail": 79,
    "internet_number": "100030159",
-   "reports": 173,
+   "reports": 182,
    "states": {
-    "IL": 11,
+    "IL": 12,
     "MI": 6,
     "NJ": 9,
     "OH": 8,
     "TN": 7,
-    "TX": 23,
+    "TX": 25,
     "NC": 4,
-    "FL": 12,
+    "FL": 13,
     "WA": 4,
     "PA": 5,
-    "CA": 25,
+    "CA": 26,
     "MA": 4,
     "MS": 7,
-    "NY": 9,
+    "NY": 10,
     "MN": 2,
     "SC": 2,
     "MD": 7,
+    "NV": 7,
+    "GA": 4,
     "NM": 1,
-    "GA": 3,
-    "NV": 6,
+    "AZ": 1,
     "CT": 4,
     "LA": 1,
     "AL": 3,
@@ -311,7 +312,7 @@
     "OR": 1
    },
    "first_reported": "2026-09-23",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "image": "https://images.thdstatic.com/productImages/49981bea-07e3-4c94-81e8-c65ba9d9ac24/svn/milwaukee-hand-trucks-hd800p-64_1000.jpg",
    "sources": [
     {
@@ -331,7 +332,7 @@
    "upc_verified": true,
    "upc_alt": [],
    "home_reports": 7,
-   "state_count": 30,
+   "state_count": 31,
    "receipt_verified": null,
    "notes": "",
    "store": "home_depot",
@@ -408,9 +409,9 @@
    "model": "HD12000DIM",
    "retail": 69.97,
    "internet_number": "316803941",
-   "reports": 63,
+   "reports": 64,
    "states": {
-    "NJ": 2,
+    "NJ": 3,
     "CA": 9,
     "GA": 4,
     "AK": 1,
@@ -434,7 +435,7 @@
     "OR": 1
    },
    "first_reported": "2026-07-17",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-14",
    "image": "https://images.thdstatic.com/productImages/92caa4dd-f0d0-4991-aa21-07225932f175/svn/husky-jobsite-lighting-hd12000dim-64_1000.jpg",
    "sources": [
     {
@@ -516,6 +517,63 @@
    "price": 0.01
   },
   {
+   "sku": "1008626687",
+   "sku_display": "1008-626-687",
+   "name": "Z320R 42 in. 21.5 HP Dual Hydrostatic Gas V-Twin Zero Turn Riding Lawn Mower",
+   "brand": "John Deere",
+   "model": "BG21302",
+   "retail": 3836.99,
+   "internet_number": "322097771",
+   "reports": 42,
+   "states": {
+    "OH": 2,
+    "FL": 9,
+    "TX": 3,
+    "SC": 3,
+    "CT": 2,
+    "NY": 3,
+    "IL": 1,
+    "OR": 2,
+    "NC": 2,
+    "CA": 5,
+    "TN": 1,
+    "AZ": 3,
+    "WA": 1,
+    "KY": 1,
+    "LA": 1,
+    "AL": 1,
+    "MA": 1,
+    "PA": 1
+   },
+   "first_reported": "2026-11-22",
+   "last_seen": "2026-12-14",
+   "image": "https://images.thdstatic.com/productImages/c138d39f-15f5-437e-b25f-23c769c7485a/svn/john-deere-gas-zero-turn-mowers-bg21302-64_400.jpg",
+   "sources": [
+    {
+     "name": "PennyCentral",
+     "url": "https://www.pennycentral.com/penny-list"
+    },
+    {
+     "name": "Penny Recon",
+     "url": "https://www.pennyrecon.com/item/1008626687/"
+    }
+   ],
+   "upc": "889818049131",
+   "upc_sources": [
+    "Penny Recon",
+    "PennyCentral"
+   ],
+   "upc_verified": true,
+   "upc_alt": [],
+   "home_reports": 1,
+   "state_count": 18,
+   "receipt_verified": null,
+   "notes": "",
+   "store": "home_depot",
+   "id": "hd:1008626687",
+   "price": 0.01
+  },
+  {
    "sku": "1010362919",
    "sku_display": "1010-362-919",
    "name": "20-32 AWG Low Voltage Wire Stripper/Cutter with Dipped Grip",
@@ -572,62 +630,6 @@
    "notes": "",
    "store": "home_depot",
    "id": "hd:1010362919",
-   "price": 0.01
-  },
-  {
-   "sku": "1008626687",
-   "sku_display": "1008-626-687",
-   "name": "Z320R 42 in. 21.5 HP Dual Hydrostatic Gas V-Twin Zero Turn Riding Lawn Mower",
-   "brand": "John Deere",
-   "model": "BG21302",
-   "retail": 3836.99,
-   "internet_number": "322097771",
-   "reports": 39,
-   "states": {
-    "OH": 2,
-    "FL": 8,
-    "TX": 3,
-    "SC": 3,
-    "CT": 2,
-    "OR": 2,
-    "NC": 2,
-    "CA": 5,
-    "TN": 1,
-    "AZ": 3,
-    "WA": 1,
-    "KY": 1,
-    "LA": 1,
-    "NY": 2,
-    "AL": 1,
-    "MA": 1,
-    "PA": 1
-   },
-   "first_reported": "2026-11-22",
-   "last_seen": "2026-12-12",
-   "image": "https://images.thdstatic.com/productImages/c138d39f-15f5-437e-b25f-23c769c7485a/svn/john-deere-gas-zero-turn-mowers-bg21302-64_400.jpg",
-   "sources": [
-    {
-     "name": "PennyCentral",
-     "url": "https://www.pennycentral.com/penny-list"
-    },
-    {
-     "name": "Penny Recon",
-     "url": "https://www.pennyrecon.com/item/1008626687/"
-    }
-   ],
-   "upc": "889818049131",
-   "upc_sources": [
-    "Penny Recon",
-    "PennyCentral"
-   ],
-   "upc_verified": true,
-   "upc_alt": [],
-   "home_reports": 1,
-   "state_count": 17,
-   "receipt_verified": null,
-   "notes": "",
-   "store": "home_depot",
-   "id": "hd:1008626687",
    "price": 0.01
   },
   {
@@ -728,9 +730,10 @@
    ],
    "upc": "6940500321301",
    "upc_sources": [
+    "Penny Recon",
     "PennyCentral"
    ],
-   "upc_verified": false,
+   "upc_verified": true,
    "upc_alt": [],
    "home_reports": 2,
    "state_count": 17,
@@ -1346,18 +1349,18 @@
    "model": "RF422052",
    "retail": 83,
    "internet_number": "338241327",
-   "reports": 10,
+   "reports": 11,
    "states": {
     "NY": 2,
     "PA": 1,
+    "MO": 3,
     "CO": 1,
     "MD": 1,
-    "MO": 2,
     "CA": 2,
     "TX": 1
    },
    "first_reported": "2026-11-29",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "image": "https://images.thdstatic.com/productImages/0c777e21-ac49-4a13-8f94-7ad5ba11f435/svn/stainless-steel-glacier-bay-pull-down-kitchen-faucets-rf422052-64_400.jpg",
    "sources": [
     {
@@ -1463,48 +1466,6 @@
    "notes": "",
    "store": "home_depot",
    "id": "hd:1004372760",
-   "price": 0.01
-  },
-  {
-   "sku": "1009749973",
-   "sku_display": "1009-749-973",
-   "name": "BBQ Daddy Grill Brush - Bristle Free Steam Cleaning Scrubber",
-   "brand": "Scrub Daddy",
-   "model": null,
-   "retail": 29.98,
-   "internet_number": null,
-   "reports": 9,
-   "states": {
-    "VA": 1,
-    "TN": 1,
-    "NY": 1,
-    "SC": 1,
-    "TX": 1,
-    "CO": 1,
-    "GA": 2,
-    "WI": 1
-   },
-   "first_reported": "2026-11-03",
-   "last_seen": "2026-11-13",
-   "image": null,
-   "sources": [
-    {
-     "name": "Penny Recon",
-     "url": "https://www.pennyrecon.com/item/1009749973/"
-    }
-   ],
-   "upc": "810044131147",
-   "upc_sources": [
-    "Penny Recon"
-   ],
-   "upc_verified": false,
-   "upc_alt": [],
-   "home_reports": 1,
-   "state_count": 8,
-   "receipt_verified": null,
-   "notes": "",
-   "store": "home_depot",
-   "id": "hd:1009749973",
    "price": 0.01
   },
   {
@@ -1676,6 +1637,50 @@
    "price": 0.01
   },
   {
+   "sku": "1006423742",
+   "sku_display": "1006-423-742",
+   "name": "Havelock 22.7 in. 1-Light Chrome Integrated LED Bathroom Vanity Light Bar with Clear Seedy Glass",
+   "brand": "Hampton Bay",
+   "model": null,
+   "retail": 99.97,
+   "internet_number": "316704753",
+   "reports": 8,
+   "states": {
+    "NJ": 3,
+    "OH": 2,
+    "NC": 1,
+    "FL": 1,
+    "NY": 1
+   },
+   "first_reported": "2026-11-13",
+   "last_seen": "2026-12-13",
+   "image": "https://images.thdstatic.com/productImages/2c8e9e56-22d3-4eb6-b38d-69431f1c5db4/svn/chrome-hampton-bay-vanity-lighting-kgl1391l-2-cr-64_1000.jpg",
+   "sources": [
+    {
+     "name": "PennyCentral",
+     "url": "https://www.pennycentral.com/penny-list"
+    },
+    {
+     "name": "Penny Recon",
+     "url": "https://www.pennyrecon.com/item/1006423742/"
+    }
+   ],
+   "upc": "6940500321318",
+   "upc_sources": [
+    "Penny Recon",
+    "PennyCentral"
+   ],
+   "upc_verified": true,
+   "upc_alt": [],
+   "home_reports": 0,
+   "state_count": 5,
+   "receipt_verified": null,
+   "notes": "",
+   "store": "home_depot",
+   "id": "hd:1006423742",
+   "price": 0.01
+  },
+  {
    "sku": "1007608689",
    "sku_display": "1007-608-689",
    "name": "Milwaukee PACKOUT M18 Battery Rack",
@@ -1754,42 +1759,47 @@
    "price": 0.01
   },
   {
-   "sku": "1006423742",
-   "sku_display": "1006-423-742",
-   "name": "Havelock 22.7 in. 1-Light Chrome Integrated LED Bathroom Vanity Light Bar with Clear Seedy Glass",
-   "brand": "Hampton Bay",
+   "sku": "317603",
+   "sku_display": "317-603",
+   "name": "Forte 1-Spray 5.5 in. Single Wall Mount Fixed Shower Head in Polished Chrome",
+   "brand": "KOHLER",
    "model": null,
-   "retail": 99.97,
-   "internet_number": null,
-   "reports": 7,
+   "retail": 49.98,
+   "internet_number": "207024459",
+   "reports": 8,
    "states": {
-    "OH": 2,
-    "NJ": 2,
+    "FL": 4,
+    "CA": 1,
+    "TX": 1,
     "NC": 1,
-    "FL": 1,
-    "NY": 1
+    "CT": 1
    },
-   "first_reported": "2026-11-13",
-   "last_seen": "2026-11-17",
-   "image": null,
+   "first_reported": "2026-12-08",
+   "last_seen": "2026-12-14",
+   "image": "https://images.thdstatic.com/productImages/1de59027-580b-457a-8f03-2b5b504c5cef/svn/polished-chrome-kohler-fixed-shower-heads-k-r10282-e-cp-64_1000.jpg",
    "sources": [
     {
+     "name": "PennyCentral",
+     "url": "https://www.pennycentral.com/penny-list"
+    },
+    {
      "name": "Penny Recon",
-     "url": "https://www.pennyrecon.com/item/1006423742/"
+     "url": "https://www.pennyrecon.com/item/317603/"
     }
    ],
-   "upc": "6940500321318",
+   "upc": "885612485670",
    "upc_sources": [
-    "Penny Recon"
+    "Penny Recon",
+    "PennyCentral"
    ],
-   "upc_verified": false,
+   "upc_verified": true,
    "upc_alt": [],
    "home_reports": 0,
    "state_count": 5,
    "receipt_verified": null,
    "notes": "",
    "store": "home_depot",
-   "id": "hd:1006423742",
+   "id": "hd:317603",
    "price": 0.01
   },
   {
@@ -2054,8 +2064,10 @@
      "url": "https://www.pennyrecon.com/item/485194/"
     }
    ],
-   "upc": null,
-   "upc_sources": [],
+   "upc": "732291004565",
+   "upc_sources": [
+    "Penny Recon"
+   ],
    "upc_verified": false,
    "upc_alt": [],
    "home_reports": 0,
@@ -2370,42 +2382,6 @@
    "price": 0.01
   },
   {
-   "sku": "1003185124",
-   "sku_display": "1003-185-124",
-   "name": "Genta Single Handle Single Hole Bathroom Faucet in Brushed Nickel",
-   "brand": "MOEN",
-   "model": null,
-   "retail": 107.44,
-   "internet_number": null,
-   "reports": 4,
-   "states": {
-    "TX": 3,
-    "MA": 1
-   },
-   "first_reported": "2026-06-12",
-   "last_seen": "2026-11-13",
-   "image": null,
-   "sources": [
-    {
-     "name": "Penny Recon",
-     "url": "https://www.pennyrecon.com/item/1003185124/"
-    }
-   ],
-   "upc": "0026508277140",
-   "upc_sources": [
-    "Penny Recon"
-   ],
-   "upc_verified": false,
-   "upc_alt": [],
-   "home_reports": 0,
-   "state_count": 2,
-   "receipt_verified": null,
-   "notes": "",
-   "store": "home_depot",
-   "id": "hd:1003185124",
-   "price": 0.01
-  },
-  {
    "sku": "1005447581",
    "sku_display": "1005-447-581",
    "name": "5-Tier Steel Wire Shelving Unit with Casters in Chrome (48 in. W x 72 in. H x 18 in. D)",
@@ -2670,48 +2646,6 @@
    "price": 0.01
   },
   {
-   "sku": "317603",
-   "sku_display": "317-603",
-   "name": "Forte 1-Spray 5.5 in. Single Wall Mount Fixed Shower Head in Polished Chrome",
-   "brand": "KOHLER",
-   "model": null,
-   "retail": 49.98,
-   "internet_number": "207024459",
-   "reports": 4,
-   "states": {
-    "FL": 2,
-    "NC": 1,
-    "CT": 1
-   },
-   "first_reported": "2026-12-08",
-   "last_seen": "2026-12-13",
-   "image": "https://images.thdstatic.com/productImages/1de59027-580b-457a-8f03-2b5b504c5cef/svn/polished-chrome-kohler-fixed-shower-heads-k-r10282-e-cp-64_1000.jpg",
-   "sources": [
-    {
-     "name": "PennyCentral",
-     "url": "https://www.pennycentral.com/penny-list"
-    },
-    {
-     "name": "Penny Recon",
-     "url": "https://www.pennyrecon.com/item/317603/"
-    }
-   ],
-   "upc": "885612485670",
-   "upc_sources": [
-    "Penny Recon",
-    "PennyCentral"
-   ],
-   "upc_verified": true,
-   "upc_alt": [],
-   "home_reports": 0,
-   "state_count": 3,
-   "receipt_verified": null,
-   "notes": "",
-   "store": "home_depot",
-   "id": "hd:317603",
-   "price": 0.01
-  },
-  {
    "sku": "1001541893",
    "sku_display": "1001-541-893",
    "name": "12.4 in. x 5.5 in. Large Porcelain Coated Heat Tent",
@@ -2782,42 +2716,6 @@
    "notes": "",
    "store": "home_depot",
    "id": "hd:1002580883",
-   "price": 0.01
-  },
-  {
-   "sku": "1004295981",
-   "sku_display": "1004-295-981",
-   "name": "Smart Lighting Black Motion Activated Outdoor Integrated LED Spotlight Battery",
-   "brand": "Ring",
-   "model": null,
-   "retail": 39.99,
-   "internet_number": null,
-   "reports": 3,
-   "states": {
-    "MA": 2,
-    "CT": 1
-   },
-   "first_reported": "2026-11-04",
-   "last_seen": "2026-11-13",
-   "image": null,
-   "sources": [
-    {
-     "name": "Penny Recon",
-     "url": "https://www.pennyrecon.com/item/1004295981/"
-    }
-   ],
-   "upc": "842861105254",
-   "upc_sources": [
-    "Penny Recon"
-   ],
-   "upc_verified": false,
-   "upc_alt": [],
-   "home_reports": 0,
-   "state_count": 2,
-   "receipt_verified": null,
-   "notes": "",
-   "store": "home_depot",
-   "id": "hd:1004295981",
    "price": 0.01
   },
   {
@@ -3022,7 +2920,7 @@
    "brand": "",
    "model": null,
    "retail": 0.0,
-   "internet_number": "327324249",
+   "internet_number": null,
    "reports": 3,
    "states": {
     "FL": 1,
@@ -3031,12 +2929,8 @@
    },
    "first_reported": "2026-12-08",
    "last_seen": "2026-12-09",
-   "image": "https://images.thdstatic.com/productImages/6c732e95-ab52-4612-9902-a50177daddc7/svn/jiffy-hydroponic-seed-starters-j425gs-16h-64_300.jpg",
+   "image": null,
    "sources": [
-    {
-     "name": "PennyCentral",
-     "url": "https://www.pennycentral.com/penny-list"
-    },
     {
      "name": "Penny Recon",
      "url": "https://www.pennyrecon.com/item/1010296587/"
@@ -3044,10 +2938,9 @@
    ],
    "upc": "033349660420",
    "upc_sources": [
-    "Penny Recon",
-    "PennyCentral"
+    "Penny Recon"
    ],
-   "upc_verified": true,
+   "upc_verified": false,
    "upc_alt": [],
    "home_reports": 0,
    "state_count": 3,
@@ -3287,42 +3180,6 @@
    "price": 0.01
   },
   {
-   "sku": "1014126586",
-   "sku_display": "1014-126-586",
-   "name": "Flex Install 32 in. Brushed Nickel LED Oval Panel Recessed Ceiling Light Flush Mount with 5CCT and 2800 Lumens",
-   "brand": "Commercial Electric",
-   "model": null,
-   "retail": 89.97,
-   "internet_number": null,
-   "reports": 3,
-   "states": {
-    "MA": 2,
-    "TX": 1
-   },
-   "first_reported": "2026-11-04",
-   "last_seen": "2026-11-13",
-   "image": null,
-   "sources": [
-    {
-     "name": "Penny Recon",
-     "url": "https://www.pennyrecon.com/item/1014126586/"
-    }
-   ],
-   "upc": "058219552230",
-   "upc_sources": [
-    "Penny Recon"
-   ],
-   "upc_verified": false,
-   "upc_alt": [],
-   "home_reports": 0,
-   "state_count": 2,
-   "receipt_verified": null,
-   "notes": "",
-   "store": "home_depot",
-   "id": "hd:1014126586",
-   "price": 0.01
-  },
-  {
    "sku": "1015344244",
    "sku_display": "1015-344-244",
    "name": "5-Piece Hand Tool Kit",
@@ -3475,42 +3332,6 @@
    "notes": "",
    "store": "home_depot",
    "id": "hd:1001263564",
-   "price": 0.01
-  },
-  {
-   "sku": "1001537658",
-   "sku_display": "1001-537-658",
-   "name": "Stainless Steel Tube Burner",
-   "brand": "Universal",
-   "model": null,
-   "retail": 24.98,
-   "internet_number": null,
-   "reports": 2,
-   "states": {
-    "OH": 1,
-    "TN": 1
-   },
-   "first_reported": "2026-11-12",
-   "last_seen": "2026-11-13",
-   "image": null,
-   "sources": [
-    {
-     "name": "Penny Recon",
-     "url": "https://www.pennyrecon.com/item/1001537658/"
-    }
-   ],
-   "upc": "044376285500",
-   "upc_sources": [
-    "Penny Recon"
-   ],
-   "upc_verified": false,
-   "upc_alt": [],
-   "home_reports": 1,
-   "state_count": 2,
-   "receipt_verified": null,
-   "notes": "",
-   "store": "home_depot",
-   "id": "hd:1001537658",
    "price": 0.01
   },
   {
@@ -3762,6 +3583,46 @@
    "price": 0.01
   },
   {
+   "sku": "1005138294",
+   "sku_display": "1005-138-294",
+   "name": "BBQ Oak Blend All-Natural Wood Grilling Pellets (20 lb. Bag)",
+   "brand": "Unbranded",
+   "model": "PEL344",
+   "retail": 12.99,
+   "internet_number": "312450526",
+   "reports": 2,
+   "states": {
+    "NM": 1,
+    "TX": 1
+   },
+   "first_reported": "2026-12-12",
+   "last_seen": "2026-12-14",
+   "image": "https://images.thdstatic.com/productImages/38f5df3b-1a96-47ef-a1a6-c21c0a27b519/svn/grilling-pellets-pel344-64_1000.jpg",
+   "sources": [
+    {
+     "name": "PennyCentral",
+     "url": "https://www.pennycentral.com/penny-list"
+    },
+    {
+     "name": "Penny Recon",
+     "url": "https://www.pennyrecon.com/item/1005138294/"
+    }
+   ],
+   "upc": "705105397504",
+   "upc_sources": [
+    "PennyCentral"
+   ],
+   "upc_verified": false,
+   "upc_alt": [],
+   "home_reports": 0,
+   "state_count": 2,
+   "receipt_verified": null,
+   "notes": "",
+   "store": "home_depot",
+   "id": "hd:1005138294",
+   "price": 0.01
+  },
+  {
    "sku": "1005469197",
    "sku_display": "1005-469-197",
    "name": "18 in. Black Snap Install Hook Rack with 4 Satin Nickel Pill Top Hooks",
@@ -3840,7 +3701,7 @@
    "brand": "Hampton Bay",
    "model": null,
    "retail": 99.97,
-   "internet_number": "316720475",
+   "internet_number": null,
    "reports": 2,
    "states": {
     "NE": 1,
@@ -3848,12 +3709,8 @@
    },
    "first_reported": "2026-12-03",
    "last_seen": "2026-12-08",
-   "image": "https://images.thdstatic.com/productImages/b87adbaf-c09f-4e56-ad1b-0c679c577a5c/svn/brushed-nickel-hampton-bay-vanity-lighting-21191-64_1000.jpg",
+   "image": null,
    "sources": [
-    {
-     "name": "PennyCentral",
-     "url": "https://www.pennycentral.com/penny-list"
-    },
     {
      "name": "Penny Recon",
      "url": "https://www.pennyrecon.com/item/1006333906/"
@@ -3861,10 +3718,9 @@
    ],
    "upc": "718212211915",
    "upc_sources": [
-    "Penny Recon",
-    "PennyCentral"
+    "Penny Recon"
    ],
-   "upc_verified": true,
+   "upc_verified": false,
    "upc_alt": [],
    "home_reports": 0,
    "state_count": 2,
@@ -3911,21 +3767,20 @@
    "price": 0.01
   },
   {
-   "sku": "1009024341",
-   "sku_display": "1009-024-341",
-   "name": "33 in. Drop-In 60/40 Double Bowl 18 Gauge Stainless Steel Kitchen Sink with Pull-Down Faucet",
+   "sku": "1008815237",
+   "sku_display": "1008-815-237",
+   "name": "Dolancourt Tight Radius 33 in. Drop-In Single Bowl 18 Gauge Stainless Steel Kitchen Sink with Pull-Down Faucet",
    "brand": "Glacier Bay",
    "model": null,
-   "retail": 329,
-   "internet_number": "323933585",
+   "retail": 369,
+   "internet_number": "323275407",
    "reports": 2,
    "states": {
-    "GA": 1,
-    "NY": 1
+    "NY": 2
    },
-   "first_reported": "2025-12-30",
-   "last_seen": "2026-12-08",
-   "image": "https://images.thdstatic.com/productImages/5796d732-21f0-46cc-b29d-078758bbf8f7/svn/stainless-steel-glacier-bay-drop-in-kitchen-sinks-vt3322g2-64_600.jpg",
+   "first_reported": "2026-12-08",
+   "last_seen": "2026-12-13",
+   "image": "https://images.thdstatic.com/productImages/d6a9ab70-0d87-4e07-87bb-566eb3cf03de/svn/stainless-steel-glacier-bay-drop-in-kitchen-sinks-vdr3322a1pa1-64_1000.jpg",
    "sources": [
     {
      "name": "PennyCentral",
@@ -3933,15 +3788,82 @@
     },
     {
      "name": "Penny Recon",
+     "url": "https://www.pennyrecon.com/item/1008815237/"
+    }
+   ],
+   "upc": null,
+   "upc_sources": [],
+   "upc_verified": false,
+   "upc_alt": [],
+   "home_reports": 0,
+   "state_count": 1,
+   "receipt_verified": null,
+   "notes": "",
+   "store": "home_depot",
+   "id": "hd:1008815237",
+   "price": 0.01
+  },
+  {
+   "sku": "1008832285",
+   "sku_display": "1008-832-285",
+   "name": "33 in. Drop-In 50/50 Double Bowl 20 Gauge Stainless Steel Kitchen Sink with Faucet",
+   "brand": "Glacier Bay",
+   "model": null,
+   "retail": 159,
+   "internet_number": "323052494",
+   "reports": 2,
+   "states": {
+    "GA": 1,
+    "NY": 1
+   },
+   "first_reported": "2026-09-03",
+   "last_seen": "2026-12-13",
+   "image": "https://images.thdstatic.com/productImages/485b6522-715d-4239-aa45-083439ee286c/svn/stainless-steel-glacier-bay-drop-in-kitchen-sinks-vt3322a08sha1-2-64_1000.jpg",
+   "sources": [
+    {
+     "name": "PennyCentral",
+     "url": "https://www.pennycentral.com/penny-list"
+    }
+   ],
+   "upc": null,
+   "upc_sources": [],
+   "upc_verified": false,
+   "upc_alt": [],
+   "home_reports": 0,
+   "state_count": 2,
+   "receipt_verified": null,
+   "notes": "",
+   "store": "home_depot",
+   "id": "hd:1008832285",
+   "price": 0.01
+  },
+  {
+   "sku": "1009024341",
+   "sku_display": "1009-024-341",
+   "name": "33 in. Drop-In 60/40 Double Bowl 18 Gauge Stainless Steel Kitchen Sink with Pull-Down Faucet",
+   "brand": "Glacier Bay",
+   "model": null,
+   "retail": 329.0,
+   "internet_number": null,
+   "reports": 2,
+   "states": {
+    "GA": 1,
+    "NY": 1
+   },
+   "first_reported": "2025-12-30",
+   "last_seen": "2026-12-08",
+   "image": null,
+   "sources": [
+    {
+     "name": "Penny Recon",
      "url": "https://www.pennyrecon.com/item/1009024341/"
     }
    ],
    "upc": "8936084972792",
    "upc_sources": [
-    "Penny Recon",
-    "PennyCentral"
+    "Penny Recon"
    ],
-   "upc_verified": true,
+   "upc_verified": false,
    "upc_alt": [],
    "home_reports": 0,
    "state_count": 2,
@@ -4021,42 +3943,6 @@
    "notes": "",
    "store": "home_depot",
    "id": "hd:1009599161",
-   "price": 0.01
-  },
-  {
-   "sku": "1009749974",
-   "sku_display": "1009-749-974",
-   "name": "BBQ Daddy Bristle Free Grill Scrubber Refill",
-   "brand": "Scrub Daddy",
-   "model": null,
-   "retail": 11.53,
-   "internet_number": null,
-   "reports": 2,
-   "states": {
-    "CA": 1,
-    "OH": 1
-   },
-   "first_reported": "2026-11-11",
-   "last_seen": "2026-11-13",
-   "image": null,
-   "sources": [
-    {
-     "name": "Penny Recon",
-     "url": "https://www.pennyrecon.com/item/1009749974/"
-    }
-   ],
-   "upc": "810044131154",
-   "upc_sources": [
-    "Penny Recon"
-   ],
-   "upc_verified": false,
-   "upc_alt": [],
-   "home_reports": 0,
-   "state_count": 2,
-   "receipt_verified": null,
-   "notes": "",
-   "store": "home_depot",
-   "id": "hd:1009749974",
    "price": 0.01
   },
   {
@@ -4324,40 +4210,6 @@
    "price": 0.01
   },
   {
-   "sku": "1012740834",
-   "sku_display": "1012-740-834",
-   "name": "Highland Lake 12 MIL x 7 in. W x 48 in. L Waterproof Click Lock Luxury Vinyl Plank Flooring (23.77 sq. ft./Case)",
-   "brand": "Home Decorators Collection",
-   "model": null,
-   "retail": 59.18,
-   "internet_number": null,
-   "reports": 2,
-   "states": {
-    "IL": 1,
-    "MA": 1
-   },
-   "first_reported": "2026-11-10",
-   "last_seen": "2026-11-13",
-   "image": null,
-   "sources": [
-    {
-     "name": "Penny Recon",
-     "url": "https://www.pennyrecon.com/item/1012740834/"
-    }
-   ],
-   "upc": null,
-   "upc_sources": [],
-   "upc_verified": false,
-   "upc_alt": [],
-   "home_reports": 0,
-   "state_count": 2,
-   "receipt_verified": null,
-   "notes": "",
-   "store": "home_depot",
-   "id": "hd:1012740834",
-   "price": 0.01
-  },
-  {
    "sku": "1013886092",
    "sku_display": "1013-886-092",
    "name": "Pro 33 in. Drop-In / Under Mount Double Bowl 18 Gauge Stainless Steel Kitchen Sink with Stainers",
@@ -4425,40 +4277,6 @@
    "notes": "",
    "store": "home_depot",
    "id": "hd:1013994799",
-   "price": 0.01
-  },
-  {
-   "sku": "168174",
-   "sku_display": "168-174",
-   "name": "SKU 168174",
-   "brand": "",
-   "model": null,
-   "retail": null,
-   "internet_number": null,
-   "reports": 2,
-   "states": {
-    "NJ": 1,
-    "MA": 1
-   },
-   "first_reported": "2026-12-03",
-   "last_seen": "2026-12-08",
-   "image": "/images/hd-product-placeholder.svg",
-   "sources": [
-    {
-     "name": "PennyCentral",
-     "url": "https://www.pennycentral.com/penny-list"
-    }
-   ],
-   "upc": null,
-   "upc_sources": [],
-   "upc_verified": false,
-   "upc_alt": [],
-   "home_reports": 0,
-   "state_count": 2,
-   "receipt_verified": null,
-   "notes": "",
-   "store": "home_depot",
-   "id": "hd:168174",
    "price": 0.01
   },
   {
@@ -4706,6 +4524,41 @@
    "price": 0.01
   },
   {
+   "sku": "1001537917",
+   "sku_display": "1001-537-917",
+   "name": "Grill Topper",
+   "brand": "Nexgrill",
+   "model": "650-0002",
+   "retail": 18.97,
+   "internet_number": "206414837",
+   "reports": 1,
+   "states": {
+    "PA": 1
+   },
+   "first_reported": "2026-12-13",
+   "last_seen": "2026-12-13",
+   "image": "https://images.thdstatic.com/productImages/fdc045b7-a1d6-4e91-97e5-1a80f64e0cb0/svn/nexgrill-grill-pans-650-0002-64_1000.jpg",
+   "sources": [
+    {
+     "name": "PennyCentral",
+     "url": "https://www.pennycentral.com/penny-list"
+    }
+   ],
+   "upc": "044376285326",
+   "upc_sources": [
+    "PennyCentral"
+   ],
+   "upc_verified": false,
+   "upc_alt": [],
+   "home_reports": 0,
+   "state_count": 1,
+   "receipt_verified": null,
+   "notes": "",
+   "store": "home_depot",
+   "id": "hd:1001537917",
+   "price": 0.01
+  },
+  {
    "sku": "1001848471",
    "sku_display": "1001-848-471",
    "name": "Cup Dual Mount 2-1/2 or 3 in. (64/76 mm) Classic Cocoa Bronze Cabinet Drawer Cup Pull",
@@ -4769,39 +4622,6 @@
    "notes": "",
    "store": "home_depot",
    "id": "hd:1001850634",
-   "price": 0.01
-  },
-  {
-   "sku": "1003329983",
-   "sku_display": "1003-329-983",
-   "name": "Affinity Round Soft-Close Easy-Clean Never-Loosens Plastic Toilet Seat in Bone",
-   "brand": "BEMIS",
-   "model": null,
-   "retail": 49.98,
-   "internet_number": null,
-   "reports": 1,
-   "states": {
-    "WA": 1
-   },
-   "first_reported": "2026-11-13",
-   "last_seen": "2026-11-13",
-   "image": null,
-   "sources": [
-    {
-     "name": "Penny Recon",
-     "url": "https://www.pennyrecon.com/item/1003329983/"
-    }
-   ],
-   "upc": null,
-   "upc_sources": [],
-   "upc_verified": false,
-   "upc_alt": [],
-   "home_reports": 0,
-   "state_count": 1,
-   "receipt_verified": null,
-   "notes": "",
-   "store": "home_depot",
-   "id": "hd:1003329983",
    "price": 0.01
   },
   {
@@ -5013,41 +4833,6 @@
    "price": 0.01
   },
   {
-   "sku": "1005138294",
-   "sku_display": "1005-138-294",
-   "name": "BBQ Oak Blend All-Natural Wood Grilling Pellets (20 lb. Bag)",
-   "brand": "Unbranded",
-   "model": "PEL344",
-   "retail": 12.99,
-   "internet_number": "312450526",
-   "reports": 1,
-   "states": {
-    "NM": 1
-   },
-   "first_reported": "2026-12-12",
-   "last_seen": "2026-12-12",
-   "image": "https://images.thdstatic.com/productImages/38f5df3b-1a96-47ef-a1a6-c21c0a27b519/svn/grilling-pellets-pel344-64_1000.jpg",
-   "sources": [
-    {
-     "name": "PennyCentral",
-     "url": "https://www.pennycentral.com/penny-list"
-    }
-   ],
-   "upc": "705105397504",
-   "upc_sources": [
-    "PennyCentral"
-   ],
-   "upc_verified": false,
-   "upc_alt": [],
-   "home_reports": 0,
-   "state_count": 1,
-   "receipt_verified": null,
-   "notes": "",
-   "store": "home_depot",
-   "id": "hd:1005138294",
-   "price": 0.01
-  },
-  {
    "sku": "1005199732",
    "sku_display": "1005-199-732",
    "name": "Easton 14 in. 1-Light Black Barn Hardwired Outdoor Wall Light Lantern Sconce with Steel Shade, with No Bulb Included",
@@ -5090,29 +4875,23 @@
    "name": "12 in. 25.4 cc Gas 2-Stroke X Series Telescoping Power Pole Saw with Loop Handle and Shaft Extending to 12.1 ft.",
    "brand": "ECHO",
    "model": null,
-   "retail": 699,
-   "internet_number": "303711399",
+   "retail": 699.0,
+   "internet_number": null,
    "reports": 1,
    "states": {
     "GA": 1
    },
    "first_reported": "2026-12-08",
    "last_seen": "2026-12-08",
-   "image": "https://images.thdstatic.com/productImages/f951e184-02f7-45ba-b769-394c008abae9/svn/echo-gas-pole-saws-ppt-2620-64_1000.jpg",
+   "image": null,
    "sources": [
-    {
-     "name": "PennyCentral",
-     "url": "https://www.pennycentral.com/penny-list"
-    },
     {
      "name": "Penny Recon",
      "url": "https://www.pennyrecon.com/item/1005261364/"
     }
    ],
-   "upc": "743184013106",
-   "upc_sources": [
-    "PennyCentral"
-   ],
+   "upc": null,
+   "upc_sources": [],
    "upc_verified": false,
    "upc_alt": [],
    "home_reports": 0,
@@ -5251,6 +5030,10 @@
     {
      "name": "PennyCentral",
      "url": "https://www.pennycentral.com/penny-list"
+    },
+    {
+     "name": "Penny Recon",
+     "url": "https://www.pennyrecon.com/item/1005819980/"
     }
    ],
    "upc": "082392521592",
@@ -5444,6 +5227,41 @@
    "notes": "",
    "store": "home_depot",
    "id": "hd:1007607449",
+   "price": 0.01
+  },
+  {
+   "sku": "1007611758",
+   "sku_display": "1007-611-758",
+   "name": "19 in. Outdoor Stainless Steel Wood Burning Black Matte Low Smoke Fire Pit",
+   "brand": "Hampton Bay",
+   "model": "FT-10893",
+   "retail": 260.93,
+   "internet_number": "319986590",
+   "reports": 1,
+   "states": {
+    "TX": 1
+   },
+   "first_reported": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "image": "https://images.thdstatic.com/productImages/a8a61475-3fc9-4618-a879-05211d929262/svn/black-matte-hampton-bay-wood-burning-fire-pits-ft-10893-64_1000.jpg",
+   "sources": [
+    {
+     "name": "PennyCentral",
+     "url": "https://www.pennycentral.com/penny-list"
+    }
+   ],
+   "upc": "6944937605126",
+   "upc_sources": [
+    "PennyCentral"
+   ],
+   "upc_verified": false,
+   "upc_alt": [],
+   "home_reports": 0,
+   "state_count": 1,
+   "receipt_verified": null,
+   "notes": "",
+   "store": "home_depot",
+   "id": "hd:1007611758",
    "price": 0.01
   },
   {
@@ -5700,39 +5518,6 @@
    "price": 0.01
   },
   {
-   "sku": "1008815237",
-   "sku_display": "1008-815-237",
-   "name": "Dolancourt Tight Radius 33 in. Drop-In Single Bowl 18 Gauge Stainless Steel Kitchen Sink with Pull-Down Faucet",
-   "brand": "Glacier Bay",
-   "model": null,
-   "retail": 369.0,
-   "internet_number": null,
-   "reports": 1,
-   "states": {
-    "NY": 1
-   },
-   "first_reported": "2026-12-08",
-   "last_seen": "2026-12-08",
-   "image": null,
-   "sources": [
-    {
-     "name": "Penny Recon",
-     "url": "https://www.pennyrecon.com/item/1008815237/"
-    }
-   ],
-   "upc": null,
-   "upc_sources": [],
-   "upc_verified": false,
-   "upc_alt": [],
-   "home_reports": 0,
-   "state_count": 1,
-   "receipt_verified": null,
-   "notes": "",
-   "store": "home_depot",
-   "id": "hd:1008815237",
-   "price": 0.01
-  },
-  {
    "sku": "1009381540",
    "sku_display": "1009-381-540",
    "name": "myQ Smart Wireless Garage Door Video Keypad",
@@ -5829,6 +5614,41 @@
    "notes": "",
    "store": "home_depot",
    "id": "hd:1010608808",
+   "price": 0.01
+  },
+  {
+   "sku": "1010815584",
+   "sku_display": "1010-815-584",
+   "name": "Lassen 33 in. Drop-in Double Bowl Granite Composite Kitchen Sink in Matte Black",
+   "brand": "KOHLER",
+   "model": null,
+   "retail": 299,
+   "internet_number": "328671790",
+   "reports": 1,
+   "states": {
+    "NY": 1
+   },
+   "first_reported": "2026-12-13",
+   "last_seen": "2026-12-13",
+   "image": "https://images.thdstatic.com/productImages/13206f80-1ba0-4f16-9abf-f35c7b7797f8/svn/matte-black-kohler-drop-in-kitchen-sinks-rh30816-1-cm1-64_1000.jpg",
+   "sources": [
+    {
+     "name": "PennyCentral",
+     "url": "https://www.pennycentral.com/penny-list"
+    }
+   ],
+   "upc": "195711132574",
+   "upc_sources": [
+    "PennyCentral"
+   ],
+   "upc_verified": false,
+   "upc_alt": [],
+   "home_reports": 0,
+   "state_count": 1,
+   "receipt_verified": null,
+   "notes": "",
+   "store": "home_depot",
+   "id": "hd:1010815584",
    "price": 0.01
   },
   {
@@ -5949,6 +5769,10 @@
     {
      "name": "PennyCentral",
      "url": "https://www.pennycentral.com/penny-list"
+    },
+    {
+     "name": "Penny Recon",
+     "url": "https://www.pennyrecon.com/item/1011007014/"
     }
    ],
    "upc": "856625003724",
@@ -6075,19 +5899,15 @@
    "brand": "DEWALT",
    "model": null,
    "retail": 20.97,
-   "internet_number": "331965408",
+   "internet_number": null,
    "reports": 1,
    "states": {
     "GA": 1
    },
    "first_reported": "2026-12-08",
    "last_seen": "2026-12-08",
-   "image": "https://images.thdstatic.com/productImages/c1a16ddb-9299-44c2-863b-1092237885b4/svn/dewalt-hedge-trimmer-attachments-dczht800-64_600.jpg",
+   "image": null,
    "sources": [
-    {
-     "name": "PennyCentral",
-     "url": "https://www.pennycentral.com/penny-list"
-    },
     {
      "name": "Penny Recon",
      "url": "https://www.pennyrecon.com/item/1012707432/"
