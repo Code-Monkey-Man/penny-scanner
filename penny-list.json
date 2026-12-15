@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "window_days": 30,
  "home_area": {
   "label": "Clarksville / Nashville",
@@ -44,9 +44,9 @@
  "stores": {
   "home_depot": {
    "name": "Home Depot",
-   "as_of": "2026-12-14",
-   "fetched": "2026-12-14",
-   "count": 168,
+   "as_of": "2026-12-15",
+   "fetched": "2026-12-15",
+   "count": 178,
    "sources": [
     {
      "name": "PennyCentral",
@@ -63,14 +63,14 @@
   "lowes": {
    "name": "Lowe's",
    "as_of": "2026-12-03",
-   "fetched": "2026-12-14",
-   "count": 26,
+   "fetched": "2026-12-15",
+   "count": 27,
    "sources": [
     {
      "name": "ClearanceFinds Lowe's penny list",
      "url": "https://clearancefinds.com/alerts/lowes-penny-list-december-2026/",
      "date": "2026-12-03",
-     "items": 26,
+     "items": 27,
      "coverage": null
     }
    ],
@@ -80,14 +80,14 @@
   "dollar_general": {
    "name": "Dollar General",
    "as_of": "2026-12-15",
-   "fetched": "2026-12-14",
-   "count": 12,
+   "fetched": "2026-12-15",
+   "count": 62,
    "sources": [
     {
      "name": "Penny General list 2026-12-15",
      "url": "https://pennygeneral.net/lists/2026-12-15",
      "date": "2026-12-15",
-     "items": 12
+     "items": 72
     }
    ],
    "note": "Current DG penny week starting 2026-12-15 (Tuesday).",
@@ -109,7 +109,7 @@
    "name": "ClearanceFinds Lowe's penny list",
    "url": "https://clearancefinds.com/alerts/lowes-penny-list-december-2026/",
    "date": "2026-12-03",
-   "items": 26,
+   "items": 27,
    "coverage": null,
    "store": "lowes"
   },
@@ -117,7 +117,7 @@
    "name": "Penny General list 2026-12-15",
    "url": "https://pennygeneral.net/lists/2026-12-15",
    "date": "2026-12-15",
-   "items": 12,
+   "items": 72,
    "store": "dollar_general"
   }
  ],
@@ -277,27 +277,27 @@
    "model": null,
    "retail": 79,
    "internet_number": "100030159",
-   "reports": 182,
+   "reports": 186,
    "states": {
     "IL": 12,
     "MI": 6,
     "NJ": 9,
     "OH": 8,
     "TN": 7,
-    "TX": 25,
+    "TX": 26,
     "NC": 4,
     "FL": 13,
-    "WA": 4,
+    "WA": 5,
     "PA": 5,
     "CA": 26,
     "MA": 4,
     "MS": 7,
-    "NY": 10,
+    "NY": 11,
     "MN": 2,
     "SC": 2,
     "MD": 7,
     "NV": 7,
-    "GA": 4,
+    "GA": 5,
     "NM": 1,
     "AZ": 1,
     "CT": 4,
@@ -402,6 +402,133 @@
    "price": 0.01
   },
   {
+   "sku": "1007712596",
+   "sku_display": "1007-712-596",
+   "name": "Packout 19.5 in. W x 14.7 in. H x 14.5 in. D Cabinet in Red (1-Piece)",
+   "brand": "Milwaukee",
+   "model": "48-22-8445",
+   "retail": 149,
+   "internet_number": "320324795",
+   "reports": 121,
+   "states": {
+    "CA": 25,
+    "MO": 5,
+    "ID": 1,
+    "NJ": 7,
+    "FL": 10,
+    "NV": 3,
+    "KS": 3,
+    "MI": 11,
+    "NY": 3,
+    "TX": 13,
+    "PA": 6,
+    "AL": 2,
+    "CO": 1,
+    "WI": 2,
+    "OR": 1,
+    "CT": 3,
+    "IN": 1,
+    "AZ": 2,
+    "MS": 3,
+    "OH": 2,
+    "IL": 3,
+    "WA": 1,
+    "MA": 2,
+    "OK": 1,
+    "TN": 3,
+    "UT": 1,
+    "NC": 4,
+    "GA": 1,
+    "AR": 1
+   },
+   "first_reported": "2026-02-01",
+   "last_seen": "2026-12-14",
+   "image": "https://images.thdstatic.com/productImages/59c8271c-b530-4cc3-aa36-648cb2d50bca/svn/red-milwaukee-modular-tool-storage-systems-48-22-8445-64_1000.jpg",
+   "sources": [
+    {
+     "name": "PennyCentral",
+     "url": "https://www.pennycentral.com/penny-list"
+    },
+    {
+     "name": "Penny Recon",
+     "url": "https://www.pennyrecon.com/item/1007712596/"
+    }
+   ],
+   "upc": "0045242617593",
+   "upc_sources": [
+    "Penny Recon",
+    "PennyCentral"
+   ],
+   "upc_verified": true,
+   "upc_alt": [],
+   "home_reports": 3,
+   "state_count": 29,
+   "receipt_verified": null,
+   "notes": "",
+   "store": "home_depot",
+   "id": "hd:1007712596",
+   "price": 0.01
+  },
+  {
+   "sku": "1003565875",
+   "sku_display": "1003-565-875",
+   "name": "Wireless TV Headphones in Black",
+   "brand": "OWN ZONE",
+   "model": null,
+   "retail": 35.98,
+   "internet_number": "306315853",
+   "reports": 66,
+   "states": {
+    "MD": 4,
+    "MA": 3,
+    "IL": 9,
+    "WA": 1,
+    "NY": 3,
+    "CA": 12,
+    "KY": 5,
+    "VA": 2,
+    "FL": 7,
+    "RI": 2,
+    "PA": 4,
+    "WV": 1,
+    "NE": 2,
+    "TX": 3,
+    "MI": 2,
+    "MN": 1,
+    "NJ": 2,
+    "UT": 1,
+    "VT": 1,
+    "AR": 1
+   },
+   "first_reported": "2026-09-09",
+   "last_seen": "2026-12-15",
+   "image": "https://images.thdstatic.com/productImages/63c9889c-576b-463f-8960-b56b3c3a1dd2/svn/own-zone-headphones-wn011112-64_1000.jpg",
+   "sources": [
+    {
+     "name": "PennyCentral",
+     "url": "https://www.pennycentral.com/penny-list"
+    },
+    {
+     "name": "Penny Recon",
+     "url": "https://www.pennyrecon.com/item/1003565875/"
+    }
+   ],
+   "upc": "740275049662",
+   "upc_sources": [
+    "Penny Recon",
+    "PennyCentral"
+   ],
+   "upc_verified": true,
+   "upc_alt": [],
+   "home_reports": 0,
+   "state_count": 20,
+   "receipt_verified": null,
+   "notes": "",
+   "store": "home_depot",
+   "id": "hd:1003565875",
+   "price": 0.01
+  },
+  {
    "sku": "1006374596",
    "sku_display": "1006-374-596",
    "name": "12000 Lumens/6000 Lumens Portable LED Work Light",
@@ -409,17 +536,17 @@
    "model": "HD12000DIM",
    "retail": 69.97,
    "internet_number": "316803941",
-   "reports": 64,
+   "reports": 66,
    "states": {
     "NJ": 3,
-    "CA": 9,
+    "CA": 10,
     "GA": 4,
     "AK": 1,
     "KY": 2,
     "MN": 1,
     "IL": 6,
     "OH": 5,
-    "FL": 6,
+    "FL": 7,
     "VA": 2,
     "MI": 3,
     "AZ": 2,
@@ -435,7 +562,7 @@
     "OR": 1
    },
    "first_reported": "2026-07-17",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "image": "https://images.thdstatic.com/productImages/92caa4dd-f0d0-4991-aa21-07225932f175/svn/husky-jobsite-lighting-hd12000dim-64_1000.jpg",
    "sources": [
     {
@@ -463,60 +590,6 @@
    "price": 0.01
   },
   {
-   "sku": "1003565875",
-   "sku_display": "1003-565-875",
-   "name": "Wireless TV Headphones in Black",
-   "brand": "OWN ZONE",
-   "model": null,
-   "retail": 35.98,
-   "internet_number": null,
-   "reports": 62,
-   "states": {
-    "MD": 4,
-    "MA": 3,
-    "IL": 8,
-    "WA": 1,
-    "NY": 3,
-    "CA": 10,
-    "KY": 5,
-    "VA": 2,
-    "FL": 7,
-    "RI": 2,
-    "PA": 3,
-    "WV": 1,
-    "NE": 2,
-    "TX": 3,
-    "MI": 2,
-    "MN": 1,
-    "NJ": 2,
-    "UT": 1,
-    "VT": 1,
-    "AR": 1
-   },
-   "first_reported": "2026-09-09",
-   "last_seen": "2026-11-19",
-   "image": null,
-   "sources": [
-    {
-     "name": "Penny Recon",
-     "url": "https://www.pennyrecon.com/item/1003565875/"
-    }
-   ],
-   "upc": "740275049662",
-   "upc_sources": [
-    "Penny Recon"
-   ],
-   "upc_verified": false,
-   "upc_alt": [],
-   "home_reports": 0,
-   "state_count": 20,
-   "receipt_verified": null,
-   "notes": "",
-   "store": "home_depot",
-   "id": "hd:1003565875",
-   "price": 0.01
-  },
-  {
    "sku": "1008626687",
    "sku_display": "1008-626-687",
    "name": "Z320R 42 in. 21.5 HP Dual Hydrostatic Gas V-Twin Zero Turn Riding Lawn Mower",
@@ -524,7 +597,7 @@
    "model": "BG21302",
    "retail": 3836.99,
    "internet_number": "322097771",
-   "reports": 42,
+   "reports": 46,
    "states": {
     "OH": 2,
     "FL": 9,
@@ -533,20 +606,20 @@
     "CT": 2,
     "NY": 3,
     "IL": 1,
-    "OR": 2,
+    "CA": 7,
+    "OR": 3,
+    "AL": 2,
     "NC": 2,
-    "CA": 5,
     "TN": 1,
     "AZ": 3,
     "WA": 1,
     "KY": 1,
     "LA": 1,
-    "AL": 1,
     "MA": 1,
     "PA": 1
    },
    "first_reported": "2026-11-22",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "image": "https://images.thdstatic.com/productImages/c138d39f-15f5-437e-b25f-23c769c7485a/svn/john-deere-gas-zero-turn-mowers-bg21302-64_400.jpg",
    "sources": [
     {
@@ -578,9 +651,9 @@
    "sku_display": "1010-362-919",
    "name": "20-32 AWG Low Voltage Wire Stripper/Cutter with Dipped Grip",
    "brand": "Milwaukee",
-   "model": "48-22-3080",
+   "model": null,
    "retail": 21.97,
-   "internet_number": "326839587",
+   "internet_number": null,
    "reports": 40,
    "states": {
     "VA": 3,
@@ -606,12 +679,8 @@
    },
    "first_reported": "2026-10-30",
    "last_seen": "2026-12-09",
-   "image": "https://images.thdstatic.com/productImages/80ae809b-3875-4497-a2f0-095374f17838/svn/milwaukee-wire-strippers-48-22-3080-64_1000.jpg",
+   "image": null,
    "sources": [
-    {
-     "name": "PennyCentral",
-     "url": "https://www.pennycentral.com/penny-list"
-    },
     {
      "name": "Penny Recon",
      "url": "https://www.pennyrecon.com/item/1010362919/"
@@ -619,10 +688,9 @@
    ],
    "upc": "045242847556",
    "upc_sources": [
-    "Penny Recon",
-    "PennyCentral"
+    "Penny Recon"
    ],
-   "upc_verified": true,
+   "upc_verified": false,
    "upc_alt": [],
    "home_reports": 0,
    "state_count": 20,
@@ -633,13 +701,70 @@
    "price": 0.01
   },
   {
+   "sku": "1006423739",
+   "sku_display": "1006-423-739",
+   "name": "Hazel Heights 24 in. 3-Light Black Rustic Farmhouse Bathroom Vanity Light",
+   "brand": "Home Decorators Collection",
+   "model": "KNT1303AX-02",
+   "retail": 69.97,
+   "internet_number": "316704775",
+   "reports": 38,
+   "states": {
+    "CA": 3,
+    "NM": 2,
+    "CT": 3,
+    "NJ": 1,
+    "CO": 2,
+    "PA": 2,
+    "MN": 2,
+    "NC": 3,
+    "TN": 2,
+    "TX": 6,
+    "IL": 2,
+    "OH": 1,
+    "LA": 2,
+    "NV": 1,
+    "VA": 2,
+    "UT": 1,
+    "FL": 2,
+    "SC": 1
+   },
+   "first_reported": "2026-11-12",
+   "last_seen": "2026-12-15",
+   "image": "https://images.thdstatic.com/productImages/e2b8342a-eeef-4664-a047-e4a0a767a33d/svn/black-home-decorators-collection-vanity-lighting-knt1303ax-02-64_1000.jpg",
+   "sources": [
+    {
+     "name": "PennyCentral",
+     "url": "https://www.pennycentral.com/penny-list"
+    },
+    {
+     "name": "Penny Recon",
+     "url": "https://www.pennyrecon.com/item/1006423739/"
+    }
+   ],
+   "upc": "6940500321301",
+   "upc_sources": [
+    "Penny Recon",
+    "PennyCentral"
+   ],
+   "upc_verified": true,
+   "upc_alt": [],
+   "home_reports": 2,
+   "state_count": 18,
+   "receipt_verified": null,
+   "notes": "",
+   "store": "home_depot",
+   "id": "hd:1006423739",
+   "price": 0.01
+  },
+  {
    "sku": "1007473601",
    "sku_display": "1007-473-601",
    "name": "ONE+ HP 18V Cordless Pet Stick Vacuum Cleaner Kit with 4.0 Ah HIGH PERFORMANCE Battery and Charger",
    "brand": "RYOBI",
-   "model": "PBLSV716K",
-   "retail": 199,
-   "internet_number": "319713490",
+   "model": null,
+   "retail": 199.0,
+   "internet_number": null,
    "reports": 36,
    "states": {
     "OH": 3,
@@ -661,12 +786,8 @@
    },
    "first_reported": "2026-09-21",
    "last_seen": "2026-12-10",
-   "image": "https://images.thdstatic.com/productImages/98132532-80b5-452a-b7cf-c100b058225d/svn/ryobi-stick-vacuums-pblsv716k-64_1000.jpg",
+   "image": null,
    "sources": [
-    {
-     "name": "PennyCentral",
-     "url": "https://www.pennycentral.com/penny-list"
-    },
     {
      "name": "Penny Recon",
      "url": "https://www.pennyrecon.com/item/1007473601/"
@@ -674,10 +795,9 @@
    ],
    "upc": "033287206537",
    "upc_sources": [
-    "Penny Recon",
-    "PennyCentral"
+    "Penny Recon"
    ],
-   "upc_verified": true,
+   "upc_verified": false,
    "upc_alt": [],
    "home_reports": 3,
    "state_count": 16,
@@ -685,62 +805,6 @@
    "notes": "",
    "store": "home_depot",
    "id": "hd:1007473601",
-   "price": 0.01
-  },
-  {
-   "sku": "1006423739",
-   "sku_display": "1006-423-739",
-   "name": "Hazel Heights 24 in. 3-Light Black Rustic Farmhouse Bathroom Vanity Light",
-   "brand": "Home Decorators Collection",
-   "model": "KNT1303AX-02",
-   "retail": 69.97,
-   "internet_number": "316704775",
-   "reports": 35,
-   "states": {
-    "CA": 3,
-    "NM": 2,
-    "CT": 3,
-    "MN": 2,
-    "NC": 3,
-    "TN": 2,
-    "TX": 6,
-    "IL": 2,
-    "OH": 1,
-    "PA": 1,
-    "LA": 2,
-    "NV": 1,
-    "VA": 2,
-    "UT": 1,
-    "CO": 1,
-    "FL": 2,
-    "SC": 1
-   },
-   "first_reported": "2026-11-12",
-   "last_seen": "2026-12-12",
-   "image": "https://images.thdstatic.com/productImages/e2b8342a-eeef-4664-a047-e4a0a767a33d/svn/black-home-decorators-collection-vanity-lighting-knt1303ax-02-64_1000.jpg",
-   "sources": [
-    {
-     "name": "PennyCentral",
-     "url": "https://www.pennycentral.com/penny-list"
-    },
-    {
-     "name": "Penny Recon",
-     "url": "https://www.pennyrecon.com/item/1006423739/"
-    }
-   ],
-   "upc": "6940500321301",
-   "upc_sources": [
-    "Penny Recon",
-    "PennyCentral"
-   ],
-   "upc_verified": true,
-   "upc_alt": [],
-   "home_reports": 2,
-   "state_count": 17,
-   "receipt_verified": null,
-   "notes": "",
-   "store": "home_depot",
-   "id": "hd:1006423739",
    "price": 0.01
   },
   {
@@ -1217,9 +1281,9 @@
    "sku_display": "1004-823-256",
    "name": "Profile 27.9 cu. ft. Smart 4-Door French Door Refrigerator with Door-in-Door in Fingerprint resistant, stainless Steel",
    "brand": "GE",
-   "model": "PVD28BYNFS",
-   "retail": 3399,
-   "internet_number": "311411352",
+   "model": null,
+   "retail": 3399.0,
+   "internet_number": null,
    "reports": 12,
    "states": {
     "OH": 1,
@@ -1234,12 +1298,8 @@
    },
    "first_reported": "2026-12-03",
    "last_seen": "2026-12-10",
-   "image": "https://images.thdstatic.com/productImages/97a9204b-73c9-4732-b50b-54750fa23dea/svn/fingerprint-resistant-stainless-steel-ge-french-door-refrigerators-pvd28bynfs-64_1000.jpg",
+   "image": null,
    "sources": [
-    {
-     "name": "PennyCentral",
-     "url": "https://www.pennycentral.com/penny-list"
-    },
     {
      "name": "Penny Recon",
      "url": "https://www.pennyrecon.com/item/1004823256/"
@@ -1247,10 +1307,9 @@
    ],
    "upc": "084691849865",
    "upc_sources": [
-    "Penny Recon",
-    "PennyCentral"
+    "Penny Recon"
    ],
-   "upc_verified": true,
+   "upc_verified": false,
    "upc_alt": [],
    "home_reports": 0,
    "state_count": 9,
@@ -1597,6 +1656,50 @@
    "price": 0.01
   },
   {
+   "sku": "317603",
+   "sku_display": "317-603",
+   "name": "Forte 1-Spray 5.5 in. Single Wall Mount Fixed Shower Head in Polished Chrome",
+   "brand": "KOHLER",
+   "model": null,
+   "retail": 49.98,
+   "internet_number": "207024459",
+   "reports": 9,
+   "states": {
+    "FL": 5,
+    "CA": 1,
+    "TX": 1,
+    "NC": 1,
+    "CT": 1
+   },
+   "first_reported": "2026-12-08",
+   "last_seen": "2026-12-14",
+   "image": "https://images.thdstatic.com/productImages/1de59027-580b-457a-8f03-2b5b504c5cef/svn/polished-chrome-kohler-fixed-shower-heads-k-r10282-e-cp-64_1000.jpg",
+   "sources": [
+    {
+     "name": "PennyCentral",
+     "url": "https://www.pennycentral.com/penny-list"
+    },
+    {
+     "name": "Penny Recon",
+     "url": "https://www.pennyrecon.com/item/317603/"
+    }
+   ],
+   "upc": "885612485670",
+   "upc_sources": [
+    "Penny Recon",
+    "PennyCentral"
+   ],
+   "upc_verified": true,
+   "upc_alt": [],
+   "home_reports": 0,
+   "state_count": 5,
+   "receipt_verified": null,
+   "notes": "",
+   "store": "home_depot",
+   "id": "hd:317603",
+   "price": 0.01
+  },
+  {
    "sku": "1002165889",
    "sku_display": "1002-165-889",
    "name": "Charcoal Grill Rake",
@@ -1634,6 +1737,51 @@
    "notes": "",
    "store": "home_depot",
    "id": "hd:1002165889",
+   "price": 0.01
+  },
+  {
+   "sku": "1005768829",
+   "sku_display": "1005-768-829",
+   "name": "Chelwood 13 in. Chrome Selectable LED Flush Mount",
+   "brand": "Hampton Bay",
+   "model": "IYG8011L-4/CR",
+   "retail": 45.97,
+   "internet_number": "314508941",
+   "reports": 8,
+   "states": {
+    "TX": 1,
+    "GA": 1,
+    "FL": 1,
+    "NY": 3,
+    "PA": 1,
+    "PR": 1
+   },
+   "first_reported": "2026-01-24",
+   "last_seen": "2026-12-15",
+   "image": "https://images.thdstatic.com/productImages/9118193b-5c0f-4ed1-919b-a2f4637f370d/svn/chrome-hampton-bay-flush-mount-ceiling-lights-iyg8011l-4-cr-64_1000.jpg",
+   "sources": [
+    {
+     "name": "PennyCentral",
+     "url": "https://www.pennycentral.com/penny-list"
+    },
+    {
+     "name": "Penny Recon",
+     "url": "https://www.pennyrecon.com/item/1005768829/"
+    }
+   ],
+   "upc": "6940500321134",
+   "upc_sources": [
+    "Penny Recon",
+    "PennyCentral"
+   ],
+   "upc_verified": true,
+   "upc_alt": [],
+   "home_reports": 0,
+   "state_count": 6,
+   "receipt_verified": null,
+   "notes": "",
+   "store": "home_depot",
+   "id": "hd:1005768829",
    "price": 0.01
   },
   {
@@ -1759,24 +1907,24 @@
    "price": 0.01
   },
   {
-   "sku": "317603",
-   "sku_display": "317-603",
-   "name": "Forte 1-Spray 5.5 in. Single Wall Mount Fixed Shower Head in Polished Chrome",
-   "brand": "KOHLER",
+   "sku": "1012951109",
+   "sku_display": "1012-951-109",
+   "name": "Medium Anti-Vibration Work Glove",
+   "brand": "Milwaukee",
    "model": null,
-   "retail": 49.98,
-   "internet_number": "207024459",
+   "retail": 30.97,
+   "internet_number": "331064755",
    "reports": 8,
    "states": {
-    "FL": 4,
-    "CA": 1,
-    "TX": 1,
-    "NC": 1,
-    "CT": 1
+    "NY": 3,
+    "KY": 2,
+    "GA": 1,
+    "FL": 1,
+    "CA": 1
    },
-   "first_reported": "2026-12-08",
+   "first_reported": "2026-09-16",
    "last_seen": "2026-12-14",
-   "image": "https://images.thdstatic.com/productImages/1de59027-580b-457a-8f03-2b5b504c5cef/svn/polished-chrome-kohler-fixed-shower-heads-k-r10282-e-cp-64_1000.jpg",
+   "image": "https://images.thdstatic.com/productImages/ddf5f71f-b80c-467f-ae88-dd4ae3745241/svn/milwaukee-work-gloves-48-73-8771-64_600.jpg",
    "sources": [
     {
      "name": "PennyCentral",
@@ -1784,10 +1932,10 @@
     },
     {
      "name": "Penny Recon",
-     "url": "https://www.pennyrecon.com/item/317603/"
+     "url": "https://www.pennyrecon.com/item/1012951109/"
     }
    ],
-   "upc": "885612485670",
+   "upc": "045242646364",
    "upc_sources": [
     "Penny Recon",
     "PennyCentral"
@@ -1799,7 +1947,7 @@
    "receipt_verified": null,
    "notes": "",
    "store": "home_depot",
-   "id": "hd:317603",
+   "id": "hd:1012951109",
    "price": 0.01
   },
   {
@@ -1839,6 +1987,50 @@
    "notes": "",
    "store": "home_depot",
    "id": "hd:1007077866",
+   "price": 0.01
+  },
+  {
+   "sku": "1010861874",
+   "sku_display": "1010-861-874",
+   "name": "Gorilla Outdoor 1-1/2-in. Wrought Iron Chair Leg Caps, Berber, 8-pack",
+   "brand": "Gorilla Floor Protection",
+   "model": "H5040",
+   "retail": 8.48,
+   "internet_number": "328506257",
+   "reports": 7,
+   "states": {
+    "CO": 1,
+    "IL": 2,
+    "TX": 2,
+    "FL": 1,
+    "WI": 1
+   },
+   "first_reported": "2026-12-02",
+   "last_seen": "2026-12-15",
+   "image": "https://images.thdstatic.com/productImages/12da038a-5c13-4895-910f-f2895ef390d3/svn/blacks-gorilla-floor-protection-furniture-accessories-h5040-64_1000.jpg",
+   "sources": [
+    {
+     "name": "PennyCentral",
+     "url": "https://www.pennycentral.com/penny-list"
+    },
+    {
+     "name": "Penny Recon",
+     "url": "https://www.pennyrecon.com/item/1010861874/"
+    }
+   ],
+   "upc": "693920750409",
+   "upc_sources": [
+    "Penny Recon",
+    "PennyCentral"
+   ],
+   "upc_verified": true,
+   "upc_alt": [],
+   "home_reports": 0,
+   "state_count": 5,
+   "receipt_verified": null,
+   "notes": "",
+   "store": "home_depot",
+   "id": "hd:1010861874",
    "price": 0.01
   },
   {
@@ -1996,44 +2188,6 @@
    "notes": "",
    "store": "home_depot",
    "id": "hd:1010073922",
-   "price": 0.01
-  },
-  {
-   "sku": "1010861874",
-   "sku_display": "1010-861-874",
-   "name": "Gorilla Outdoor 1-1/2-in. Wrought Iron Chair Leg Caps, Berber, 8-pack",
-   "brand": "Gorilla Floor Protection",
-   "model": null,
-   "retail": 8.48,
-   "internet_number": null,
-   "reports": 6,
-   "states": {
-    "IL": 2,
-    "TX": 2,
-    "FL": 1,
-    "WI": 1
-   },
-   "first_reported": "2026-12-02",
-   "last_seen": "2026-12-07",
-   "image": null,
-   "sources": [
-    {
-     "name": "Penny Recon",
-     "url": "https://www.pennyrecon.com/item/1010861874/"
-    }
-   ],
-   "upc": "693920750409",
-   "upc_sources": [
-    "Penny Recon"
-   ],
-   "upc_verified": false,
-   "upc_alt": [],
-   "home_reports": 0,
-   "state_count": 4,
-   "receipt_verified": null,
-   "notes": "",
-   "store": "home_depot",
-   "id": "hd:1010861874",
    "price": 0.01
   },
   {
@@ -2461,9 +2615,9 @@
    "sku_display": "1010-028-536",
    "name": "PRO Thumb Control Adjustable Tip Nozzle",
    "brand": "Husky",
-   "model": "622044",
+   "model": null,
    "retail": 16.28,
-   "internet_number": "325874045",
+   "internet_number": null,
    "reports": 4,
    "states": {
     "NY": 2,
@@ -2472,12 +2626,8 @@
    },
    "first_reported": "2026-12-08",
    "last_seen": "2026-12-09",
-   "image": "https://images.thdstatic.com/productImages/5749c901-d03c-48bd-ac78-207777c02483/svn/husky-hose-nozzles-622044-64_1000.jpg",
+   "image": null,
    "sources": [
-    {
-     "name": "PennyCentral",
-     "url": "https://www.pennycentral.com/penny-list"
-    },
     {
      "name": "Penny Recon",
      "url": "https://www.pennyrecon.com/item/1010028536/"
@@ -2493,6 +2643,46 @@
    "notes": "",
    "store": "home_depot",
    "id": "hd:1010028536",
+   "price": 0.01
+  },
+  {
+   "sku": "1012951111",
+   "sku_display": "1012-951-111",
+   "name": "Large Anti-Vibration Work Glove",
+   "brand": "Milwaukee",
+   "model": null,
+   "retail": 29.97,
+   "internet_number": "331064756",
+   "reports": 4,
+   "states": {
+    "PA": 1,
+    "WA": 1,
+    "NY": 2,
+    "IN": 1
+   },
+   "first_reported": "2026-09-14",
+   "last_seen": "2026-12-14",
+   "image": "https://images.thdstatic.com/productImages/ddf5f71f-b80c-467f-ae88-dd4ae3745241/svn/milwaukee-work-gloves-48-73-8772-64_600.jpg",
+   "sources": [
+    {
+     "name": "PennyCentral",
+     "url": "https://www.pennycentral.com/penny-list"
+    },
+    {
+     "name": "Penny Recon",
+     "url": "https://www.pennyrecon.com/item/1012951111/"
+    }
+   ],
+   "upc": null,
+   "upc_sources": [],
+   "upc_verified": false,
+   "upc_alt": [],
+   "home_reports": 0,
+   "state_count": 4,
+   "receipt_verified": null,
+   "notes": "",
+   "store": "home_depot",
+   "id": "hd:1012951111",
    "price": 0.01
   },
   {
@@ -2759,48 +2949,6 @@
    "price": 0.01
   },
   {
-   "sku": "1005768829",
-   "sku_display": "1005-768-829",
-   "name": "Chelwood 13 in. Chrome Selectable LED Flush Mount",
-   "brand": "Hampton Bay",
-   "model": "IYG8011L-4/CR",
-   "retail": 45.97,
-   "internet_number": "314508941",
-   "reports": 3,
-   "states": {
-    "TX": 1,
-    "GA": 1,
-    "FL": 1
-   },
-   "first_reported": "2026-01-24",
-   "last_seen": "2026-12-11",
-   "image": "https://images.thdstatic.com/productImages/9118193b-5c0f-4ed1-919b-a2f4637f370d/svn/chrome-hampton-bay-flush-mount-ceiling-lights-iyg8011l-4-cr-64_1000.jpg",
-   "sources": [
-    {
-     "name": "PennyCentral",
-     "url": "https://www.pennycentral.com/penny-list"
-    },
-    {
-     "name": "Penny Recon",
-     "url": "https://www.pennyrecon.com/item/1005768829/"
-    }
-   ],
-   "upc": "6940500321134",
-   "upc_sources": [
-    "Penny Recon",
-    "PennyCentral"
-   ],
-   "upc_verified": true,
-   "upc_alt": [],
-   "home_reports": 0,
-   "state_count": 3,
-   "receipt_verified": null,
-   "notes": "",
-   "store": "home_depot",
-   "id": "hd:1005768829",
-   "price": 0.01
-  },
-  {
    "sku": "1006675268",
    "sku_display": "1006-675-268",
    "name": "Tupelo 30 in. W x 19 in. D x 34 in. H Single Sink Bath Vanity in Midnight Blue with White Engineered Stone Top",
@@ -3064,6 +3212,47 @@
    "price": 0.01
   },
   {
+   "sku": "1012707432",
+   "sku_display": "1012-707-432",
+   "name": "Hedge Sweep Accessory",
+   "brand": "DEWALT",
+   "model": null,
+   "retail": 20.97,
+   "internet_number": "331965408",
+   "reports": 3,
+   "states": {
+    "FL": 1,
+    "CO": 1,
+    "GA": 1
+   },
+   "first_reported": "2026-12-08",
+   "last_seen": "2026-12-15",
+   "image": "https://images.thdstatic.com/productImages/c1a16ddb-9299-44c2-863b-1092237885b4/svn/dewalt-hedge-trimmer-attachments-dczht800-64_600.jpg",
+   "sources": [
+    {
+     "name": "PennyCentral",
+     "url": "https://www.pennycentral.com/penny-list"
+    },
+    {
+     "name": "Penny Recon",
+     "url": "https://www.pennyrecon.com/item/1012707432/"
+    }
+   ],
+   "upc": "885911996310",
+   "upc_sources": [
+    "PennyCentral"
+   ],
+   "upc_verified": false,
+   "upc_alt": [],
+   "home_reports": 0,
+   "state_count": 3,
+   "receipt_verified": null,
+   "notes": "",
+   "store": "home_depot",
+   "id": "hd:1012707432",
+   "price": 0.01
+  },
+  {
    "sku": "1013121027",
    "sku_display": "1013-121-027",
    "name": "9 in. 6/9 TPI AMPED Demo Demon Carbide Teeth Reciprocating Saw Blade for General Purpose Cuts (2-Pack)",
@@ -3102,9 +3291,9 @@
    "sku_display": "1013-675-286",
    "name": "PACKOUT 19 in. Rolling Drawer Tool Box",
    "brand": "Milwaukee",
-   "model": "48-22-8420",
-   "retail": 269,
-   "internet_number": "334615696",
+   "model": null,
+   "retail": 269.0,
+   "internet_number": null,
    "reports": 3,
    "states": {
     "MI": 2,
@@ -3112,12 +3301,8 @@
    },
    "first_reported": "2026-07-10",
    "last_seen": "2026-12-10",
-   "image": "https://images.thdstatic.com/productImages/451a2b33-a30f-45f3-a7b7-c83b997d171a/svn/red-black-milwaukee-portable-tool-boxes-48-22-8420-64_400.jpg",
+   "image": null,
    "sources": [
-    {
-     "name": "PennyCentral",
-     "url": "https://www.pennycentral.com/penny-list"
-    },
     {
      "name": "Penny Recon",
      "url": "https://www.pennyrecon.com/item/1013675286/"
@@ -3125,10 +3310,9 @@
    ],
    "upc": "045242277568",
    "upc_sources": [
-    "Penny Recon",
-    "PennyCentral"
+    "Penny Recon"
    ],
-   "upc_verified": true,
+   "upc_verified": false,
    "upc_alt": [],
    "home_reports": 0,
    "state_count": 2,
@@ -3145,7 +3329,7 @@
    "brand": "Vigoro",
    "model": null,
    "retail": 79.97,
-   "internet_number": "335087336",
+   "internet_number": null,
    "reports": 3,
    "states": {
     "NY": 1,
@@ -3153,12 +3337,8 @@
    },
    "first_reported": "2026-10-11",
    "last_seen": "2026-12-11",
-   "image": "https://images.thdstatic.com/productImages/161d69d9-c5c5-4fb9-b36e-3e3d9e36176f/svn/stone-vigoro-plant-pots-hd1476p-038-64_1000.jpg",
+   "image": null,
    "sources": [
-    {
-     "name": "PennyCentral",
-     "url": "https://www.pennycentral.com/penny-list"
-    },
     {
      "name": "Penny Recon",
      "url": "https://www.pennyrecon.com/item/1013986442/"
@@ -3166,10 +3346,9 @@
    ],
    "upc": "810147282098",
    "upc_sources": [
-    "Penny Recon",
-    "PennyCentral"
+    "Penny Recon"
    ],
-   "upc_verified": true,
+   "upc_verified": false,
    "upc_alt": [],
    "home_reports": 0,
    "state_count": 2,
@@ -3610,9 +3789,10 @@
    ],
    "upc": "705105397504",
    "upc_sources": [
+    "Penny Recon",
     "PennyCentral"
    ],
-   "upc_verified": false,
+   "upc_verified": true,
    "upc_alt": [],
    "home_reports": 0,
    "state_count": 2,
@@ -3620,42 +3800,6 @@
    "notes": "",
    "store": "home_depot",
    "id": "hd:1005138294",
-   "price": 0.01
-  },
-  {
-   "sku": "1005469197",
-   "sku_display": "1005-469-197",
-   "name": "18 in. Black Snap Install Hook Rack with 4 Satin Nickel Pill Top Hooks",
-   "brand": "Home Decorators Collection",
-   "model": null,
-   "retail": 23.12,
-   "internet_number": null,
-   "reports": 2,
-   "states": {
-    "IL": 1,
-    "TX": 1
-   },
-   "first_reported": "2026-11-13",
-   "last_seen": "2026-11-14",
-   "image": null,
-   "sources": [
-    {
-     "name": "Penny Recon",
-     "url": "https://www.pennyrecon.com/item/1005469197/"
-    }
-   ],
-   "upc": "030699630950",
-   "upc_sources": [
-    "Penny Recon"
-   ],
-   "upc_verified": false,
-   "upc_alt": [],
-   "home_reports": 0,
-   "state_count": 2,
-   "receipt_verified": null,
-   "notes": "",
-   "store": "home_depot",
-   "id": "hd:1005469197",
    "price": 0.01
   },
   {
@@ -3695,6 +3839,46 @@
    "price": 0.01
   },
   {
+   "sku": "1006024055",
+   "sku_display": "1006-024-055",
+   "name": "15 Amp 120/277-Volt Decora LED Illuminated Rocker Single-Pole AC Quiet Switch Residential Grade Grounding, Light Almond",
+   "brand": "Leviton",
+   "model": "R08-L5611-2LT",
+   "retail": 10.88,
+   "internet_number": "315717575",
+   "reports": 2,
+   "states": {
+    "FL": 1,
+    "NC": 1
+   },
+   "first_reported": "2026-12-12",
+   "last_seen": "2026-12-15",
+   "image": "https://images.thdstatic.com/productImages/4b5fa64e-73e6-46d7-98df-5bc54b114ec2/svn/light-almond-leviton-light-switches-r08-l5611-2lt-64_1000.jpg",
+   "sources": [
+    {
+     "name": "PennyCentral",
+     "url": "https://www.pennycentral.com/penny-list"
+    },
+    {
+     "name": "Penny Recon",
+     "url": "https://www.pennyrecon.com/item/1006024055/"
+    }
+   ],
+   "upc": "078477681855",
+   "upc_sources": [
+    "PennyCentral"
+   ],
+   "upc_verified": false,
+   "upc_alt": [],
+   "home_reports": 0,
+   "state_count": 2,
+   "receipt_verified": null,
+   "notes": "",
+   "store": "home_depot",
+   "id": "hd:1006024055",
+   "price": 0.01
+  },
+  {
    "sku": "1006333906",
    "sku_display": "1006-333-906",
    "name": "Eldridge 24 in. 1-Light Brushed Nickel LED Bathroom Vanity Light Bar",
@@ -3731,6 +3915,44 @@
    "price": 0.01
   },
   {
+   "sku": "1006681849",
+   "sku_display": "1006-681-849",
+   "name": "14 in. H x 20 ft. L Green Rolled Metal Garden Fence",
+   "brand": "Vigoro",
+   "model": null,
+   "retail": 18.97,
+   "internet_number": "317884968",
+   "reports": 2,
+   "states": {
+    "FL": 1,
+    "NY": 1
+   },
+   "first_reported": "2026-12-11",
+   "last_seen": "2026-12-14",
+   "image": "https://images.thdstatic.com/productImages/6131a9fd-9071-4f60-b270-bd3b3f46ca1f/svn/powder-coated-green-vigoro-garden-fencing-89311hd-64_600.jpg",
+   "sources": [
+    {
+     "name": "PennyCentral",
+     "url": "https://www.pennycentral.com/penny-list"
+    },
+    {
+     "name": "Penny Recon",
+     "url": "https://www.pennyrecon.com/item/1006681849/"
+    }
+   ],
+   "upc": null,
+   "upc_sources": [],
+   "upc_verified": false,
+   "upc_alt": [],
+   "home_reports": 0,
+   "state_count": 2,
+   "receipt_verified": null,
+   "notes": "",
+   "store": "home_depot",
+   "id": "hd:1006681849",
+   "price": 0.01
+  },
+  {
    "sku": "1008718547",
    "sku_display": "1008-718-547",
    "name": "1500VA 10-Outlet UPS RJ45 COAX USB Charging",
@@ -3764,6 +3986,42 @@
    "notes": "",
    "store": "home_depot",
    "id": "hd:1008718547",
+   "price": 0.01
+  },
+  {
+   "sku": "1008730918",
+   "sku_display": "1008-730-918",
+   "name": "Universal Fit 0.080 in. x 175 ft. Evo-Twist Trimmer Line for Gas, Corded and Cordless String Grass Trimmer/Lawn Edger",
+   "brand": "Rino-Tuff",
+   "model": null,
+   "retail": 9.97,
+   "internet_number": "323223299",
+   "reports": 2,
+   "states": {
+    "NC": 1,
+    "CO": 1
+   },
+   "first_reported": "2026-12-14",
+   "last_seen": "2026-12-15",
+   "image": "https://images.thdstatic.com/productImages/00b28f24-aa2f-46b5-a78a-026707b65098/svn/rino-tuff-string-trimmer-line-17679-64_1000.jpg",
+   "sources": [
+    {
+     "name": "PennyCentral",
+     "url": "https://www.pennycentral.com/penny-list"
+    }
+   ],
+   "upc": "015221176793",
+   "upc_sources": [
+    "PennyCentral"
+   ],
+   "upc_verified": false,
+   "upc_alt": [],
+   "home_reports": 0,
+   "state_count": 2,
+   "receipt_verified": null,
+   "notes": "",
+   "store": "home_depot",
+   "id": "hd:1008730918",
    "price": 0.01
   },
   {
@@ -3823,6 +4081,10 @@
     {
      "name": "PennyCentral",
      "url": "https://www.pennycentral.com/penny-list"
+    },
+    {
+     "name": "Penny Recon",
+     "url": "https://www.pennyrecon.com/item/1008832285/"
     }
    ],
    "upc": null,
@@ -3950,9 +4212,9 @@
    "sku_display": "1010-073-920",
    "name": "PACKOUT 22 in. Modular 3-Drawer Multi Drawer Tool Box with Metal Reinforced Corners and 50 lbs. Capacity",
    "brand": "Milwaukee",
-   "model": "48-22-8447",
-   "retail": 199,
-   "internet_number": "326479354",
+   "model": null,
+   "retail": 199.0,
+   "internet_number": null,
    "reports": 2,
    "states": {
     "WA": 1,
@@ -3960,12 +4222,8 @@
    },
    "first_reported": "2026-12-03",
    "last_seen": "2026-12-11",
-   "image": "https://images.thdstatic.com/productImages/5bc27486-382e-4b8d-9bb3-4aa808f60563/svn/red-milwaukee-modular-tool-storage-systems-48-22-8447-64_1000.jpg",
+   "image": null,
    "sources": [
-    {
-     "name": "PennyCentral",
-     "url": "https://www.pennycentral.com/penny-list"
-    },
     {
      "name": "Penny Recon",
      "url": "https://www.pennyrecon.com/item/1010073920/"
@@ -3973,10 +4231,9 @@
    ],
    "upc": "045242753130",
    "upc_sources": [
-    "Penny Recon",
-    "PennyCentral"
+    "Penny Recon"
    ],
-   "upc_verified": true,
+   "upc_verified": false,
    "upc_alt": [],
    "home_reports": 0,
    "state_count": 2,
@@ -4063,9 +4320,9 @@
    "sku_display": "1011-627-706",
    "name": "Scalloped 1-5/8 in. (42 mm) Modern Gold T-Knob Cabinet Knob",
    "brand": "Liberty",
-   "model": "P48856C-117-C",
+   "model": null,
    "retail": 2.97,
-   "internet_number": "330280068",
+   "internet_number": null,
    "reports": 2,
    "states": {
     "OH": 1,
@@ -4073,12 +4330,8 @@
    },
    "first_reported": "2026-12-07",
    "last_seen": "2026-12-10",
-   "image": "https://images.thdstatic.com/productImages/300c5a7e-51d9-4057-abc3-2cf76b49d4a3/svn/liberty-cabinet-knobs-p48856c-117-c-64_400.jpg",
+   "image": null,
    "sources": [
-    {
-     "name": "PennyCentral",
-     "url": "https://www.pennycentral.com/penny-list"
-    },
     {
      "name": "Penny Recon",
      "url": "https://www.pennyrecon.com/item/1011627706/"
@@ -4086,10 +4339,9 @@
    ],
    "upc": "885785328620",
    "upc_sources": [
-    "Penny Recon",
-    "PennyCentral"
+    "Penny Recon"
    ],
-   "upc_verified": true,
+   "upc_verified": false,
    "upc_alt": [],
    "home_reports": 0,
    "state_count": 2,
@@ -4277,6 +4529,42 @@
    "notes": "",
    "store": "home_depot",
    "id": "hd:1013994799",
+   "price": 0.01
+  },
+  {
+   "sku": "1015305214",
+   "sku_display": "1015-305-214",
+   "name": "Craft Home Filtered Handheld Shower w/ Massage Brush, 15-Stage Chlorine Filtration, 3-Spray Settings, 60 in. Hose Silver",
+   "brand": "Unbranded",
+   "model": null,
+   "retail": 40.13,
+   "internet_number": "340159289",
+   "reports": 2,
+   "states": {
+    "SC": 1,
+    "CO": 1
+   },
+   "first_reported": "2026-12-14",
+   "last_seen": "2026-12-15",
+   "image": "https://images.thdstatic.com/productImages/18376422-a8ee-4678-9187-3c0a001a73c8/svn/silver-handheld-shower-heads-30760hd-64_1000.jpg",
+   "sources": [
+    {
+     "name": "PennyCentral",
+     "url": "https://www.pennycentral.com/penny-list"
+    }
+   ],
+   "upc": "840372307600",
+   "upc_sources": [
+    "PennyCentral"
+   ],
+   "upc_verified": false,
+   "upc_alt": [],
+   "home_reports": 0,
+   "state_count": 2,
+   "receipt_verified": null,
+   "notes": "",
+   "store": "home_depot",
+   "id": "hd:1015305214",
    "price": 0.01
   },
   {
@@ -4542,6 +4830,10 @@
     {
      "name": "PennyCentral",
      "url": "https://www.pennycentral.com/penny-list"
+    },
+    {
+     "name": "Penny Recon",
+     "url": "https://www.pennyrecon.com/item/1001537917/"
     }
    ],
    "upc": "044376285326",
@@ -4625,25 +4917,56 @@
    "price": 0.01
   },
   {
+   "sku": "1002225134",
+   "sku_display": "1002-225-134",
+   "name": "Pressure Washer Foam Blaster",
+   "brand": "RYOBI",
+   "model": null,
+   "retail": 33.47,
+   "internet_number": "300701619",
+   "reports": 1,
+   "states": {
+    "CO": 1
+   },
+   "first_reported": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "image": "https://images.thdstatic.com/productImages/83693e20-b4f5-4601-9695-da92b2b201bf/svn/ryobi-pressure-washer-accessories-ry31f04-64_1000.jpg",
+   "sources": [
+    {
+     "name": "PennyCentral",
+     "url": "https://www.pennycentral.com/penny-list"
+    }
+   ],
+   "upc": "046396018342",
+   "upc_sources": [
+    "PennyCentral"
+   ],
+   "upc_verified": false,
+   "upc_alt": [],
+   "home_reports": 0,
+   "state_count": 1,
+   "receipt_verified": null,
+   "notes": "",
+   "store": "home_depot",
+   "id": "hd:1002225134",
+   "price": 0.01
+  },
+  {
    "sku": "1003422458",
    "sku_display": "1003-422-458",
    "name": "15 in. Giselle Cream Decorative Plastic Planter (15 in. D x 10 in. H) with Drainage Hole",
    "brand": "Vigoro",
    "model": null,
    "retail": 34.97,
-   "internet_number": "330542407",
+   "internet_number": null,
    "reports": 1,
    "states": {
     "NY": 1
    },
    "first_reported": "2026-12-11",
    "last_seen": "2026-12-11",
-   "image": "https://images.thdstatic.com/productImages/7f5ecd83-3643-416c-a4c2-e5161e0d9db6/svn/cream-vigoro-plant-pots-hd1454p-854r-64_600.jpg",
+   "image": null,
    "sources": [
-    {
-     "name": "PennyCentral",
-     "url": "https://www.pennycentral.com/penny-list"
-    },
     {
      "name": "Penny Recon",
      "url": "https://www.pennyrecon.com/item/1003422458/"
@@ -4799,29 +5122,23 @@
    "name": "Elmbrook 60 in. x 30.25 in. Soaking Bathtub with Right-Hand Drain in White",
    "brand": "KOHLER",
    "model": null,
-   "retail": 439,
-   "internet_number": "311699666",
+   "retail": 439.0,
+   "internet_number": null,
    "reports": 1,
    "states": {
     "GA": 1
    },
    "first_reported": "2026-12-10",
    "last_seen": "2026-12-10",
-   "image": "https://images.thdstatic.com/productImages/b208fca1-97ef-4ef4-ae6a-a712867c7398/svn/white-kohler-alcove-bathtubs-k-r23217-ra-0-64_1000.jpg",
+   "image": null,
    "sources": [
-    {
-     "name": "PennyCentral",
-     "url": "https://www.pennycentral.com/penny-list"
-    },
     {
      "name": "Penny Recon",
      "url": "https://www.pennyrecon.com/item/1004869210/"
     }
    ],
-   "upc": "885612835055",
-   "upc_sources": [
-    "PennyCentral"
-   ],
+   "upc": null,
+   "upc_sources": [],
    "upc_verified": false,
    "upc_alt": [],
    "home_reports": 0,
@@ -4839,19 +5156,15 @@
    "brand": "Hampton Bay",
    "model": null,
    "retail": 74.97,
-   "internet_number": "312094555",
+   "internet_number": null,
    "reports": 1,
    "states": {
     "LA": 1
    },
    "first_reported": "2026-12-09",
    "last_seen": "2026-12-09",
-   "image": "https://images.thdstatic.com/productImages/bc09b90e-e536-465d-a0b6-8e8f6c4fb380/svn/glossy-black-hampton-bay-outdoor-sconces-khc1691a-3-64_1000.jpg",
+   "image": null,
    "sources": [
-    {
-     "name": "PennyCentral",
-     "url": "https://www.pennycentral.com/penny-list"
-    },
     {
      "name": "Penny Recon",
      "url": "https://www.pennyrecon.com/item/1005199732/"
@@ -5051,31 +5364,27 @@
    "price": 0.01
   },
   {
-   "sku": "1006024055",
-   "sku_display": "1006-024-055",
-   "name": "15 Amp 120/277-Volt Decora LED Illuminated Rocker Single-Pole AC Quiet Switch Residential Grade Grounding, Light Almond",
-   "brand": "Leviton",
-   "model": null,
-   "retail": 10.88,
-   "internet_number": "315717575",
+   "sku": "1005902947",
+   "sku_display": "1005-902-947",
+   "name": "16 in. Chainsaw Bar and Chain Combo, 043",
+   "brand": "Powercare",
+   "model": "B14316561041PC3",
+   "retail": 31.99,
+   "internet_number": "332440714",
    "reports": 1,
    "states": {
-    "FL": 1
+    "CO": 1
    },
-   "first_reported": "2026-12-12",
-   "last_seen": "2026-12-12",
-   "image": "https://images.thdstatic.com/productImages/4b5fa64e-73e6-46d7-98df-5bc54b114ec2/svn/light-almond-leviton-light-switches-r08-l5611-2lt-64_1000.jpg",
+   "first_reported": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "image": "https://images.thdstatic.com/productImages/c67e841f-6da1-4e75-9122-f0b722607c0d/svn/powercare-chainsaw-bar-chain-combo-b14316561041pc3-64_400.jpg",
    "sources": [
     {
      "name": "PennyCentral",
      "url": "https://www.pennycentral.com/penny-list"
-    },
-    {
-     "name": "Penny Recon",
-     "url": "https://www.pennyrecon.com/item/1006024055/"
     }
    ],
-   "upc": "078477681855",
+   "upc": "850066272039",
    "upc_sources": [
     "PennyCentral"
    ],
@@ -5086,36 +5395,34 @@
    "receipt_verified": null,
    "notes": "",
    "store": "home_depot",
-   "id": "hd:1006024055",
+   "id": "hd:1005902947",
    "price": 0.01
   },
   {
-   "sku": "1006681849",
-   "sku_display": "1006-681-849",
-   "name": "14 in. H x 20 ft. L Green Rolled Metal Garden Fence",
-   "brand": "Vigoro",
+   "sku": "1006608514",
+   "sku_display": "1006-608-514",
+   "name": "S56 Chainsaw Chain for 16 in. Bar, Fits Makita, Echo, Husqvarna, Craftsman, Poulan and More (2-Pack)",
+   "brand": "Oregon",
    "model": null,
-   "retail": 18.97,
-   "internet_number": "317884968",
+   "retail": 23.73,
+   "internet_number": "317597000",
    "reports": 1,
    "states": {
     "FL": 1
    },
-   "first_reported": "2026-12-11",
-   "last_seen": "2026-12-11",
-   "image": "https://images.thdstatic.com/productImages/6131a9fd-9071-4f60-b270-bd3b3f46ca1f/svn/powder-coated-green-vigoro-garden-fencing-89311hd-64_600.jpg",
+   "first_reported": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "image": "https://images.thdstatic.com/productImages/b042dcc8-50ac-4e06-8f24-1b70f6177263/svn/oregon-chainsaw-chains-s56t-21-64_1000.jpg",
    "sources": [
     {
      "name": "PennyCentral",
      "url": "https://www.pennycentral.com/penny-list"
-    },
-    {
-     "name": "Penny Recon",
-     "url": "https://www.pennyrecon.com/item/1006681849/"
     }
    ],
-   "upc": null,
-   "upc_sources": [],
+   "upc": "036577642985",
+   "upc_sources": [
+    "PennyCentral"
+   ],
    "upc_verified": false,
    "upc_alt": [],
    "home_reports": 0,
@@ -5123,7 +5430,7 @@
    "receipt_verified": null,
    "notes": "",
    "store": "home_depot",
-   "id": "hd:1006681849",
+   "id": "hd:1006608514",
    "price": 0.01
   },
   {
@@ -5160,25 +5467,56 @@
    "price": 0.01
   },
   {
+   "sku": "1006891538",
+   "sku_display": "1006-891-538",
+   "name": "H78 2-Pack Chainsaw Chain for 20in. Bar Fits Echo, Husqvarna, John Deere, Poulan, Jonsered, Craftsman, Makita and others",
+   "brand": "Oregon",
+   "model": null,
+   "retail": 36.23,
+   "internet_number": "318457977",
+   "reports": 1,
+   "states": {
+    "FL": 1
+   },
+   "first_reported": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "image": "https://images.thdstatic.com/productImages/d9253ec1-5410-4479-845d-b74a51529e2d/svn/oregon-chainsaw-chains-h78t-21-64_1000.jpg",
+   "sources": [
+    {
+     "name": "PennyCentral",
+     "url": "https://www.pennycentral.com/penny-list"
+    }
+   ],
+   "upc": "036577645887",
+   "upc_sources": [
+    "PennyCentral"
+   ],
+   "upc_verified": false,
+   "upc_alt": [],
+   "home_reports": 0,
+   "state_count": 1,
+   "receipt_verified": null,
+   "notes": "",
+   "store": "home_depot",
+   "id": "hd:1006891538",
+   "price": 0.01
+  },
+  {
    "sku": "1007316006",
    "sku_display": "1007-316-006",
    "name": "Havenridge 23.2 in. 3-Light Espresso Bronze Hardwired Outdoor Wall Light Lantern Sconce with Clear Glass (1-Pack)",
    "brand": "Home Decorators Collection",
    "model": null,
    "retail": 79.97,
-   "internet_number": "319393100",
+   "internet_number": null,
    "reports": 1,
    "states": {
     "FL": 1
    },
    "first_reported": "2026-12-09",
    "last_seen": "2026-12-09",
-   "image": "https://images.thdstatic.com/productImages/1311b678-77e3-4c55-8a44-d41466ff566d/svn/espresso-bronze-home-decorators-collection-outdoor-sconces-ksz1603ax-01-br-64_1000.jpg",
+   "image": null,
    "sources": [
-    {
-     "name": "PennyCentral",
-     "url": "https://www.pennycentral.com/penny-list"
-    },
     {
      "name": "Penny Recon",
      "url": "https://www.pennyrecon.com/item/1007316006/"
@@ -5248,6 +5586,10 @@
     {
      "name": "PennyCentral",
      "url": "https://www.pennycentral.com/penny-list"
+    },
+    {
+     "name": "Penny Recon",
+     "url": "https://www.pennyrecon.com/item/1007611758/"
     }
    ],
    "upc": "6944937605126",
@@ -5374,28 +5716,22 @@
    "brand": "Nexgrill",
    "model": null,
    "retail": 22.24,
-   "internet_number": "320994234",
+   "internet_number": null,
    "reports": 1,
    "states": {
     "TN": 1
    },
    "first_reported": "2026-12-09",
    "last_seen": "2026-12-09",
-   "image": "https://images.thdstatic.com/productImages/e8ce5a9c-83e5-4958-b8f7-1b6761f3ecff/svn/nexgrill-deck-grill-mats-530-0043g-64_1000.jpg",
+   "image": null,
    "sources": [
-    {
-     "name": "PennyCentral",
-     "url": "https://www.pennycentral.com/penny-list"
-    },
     {
      "name": "Penny Recon",
      "url": "https://www.pennyrecon.com/item/1008106386/"
     }
    ],
-   "upc": "044376297312",
-   "upc_sources": [
-    "PennyCentral"
-   ],
+   "upc": null,
+   "upc_sources": [],
    "upc_verified": false,
    "upc_alt": [],
    "home_reports": 1,
@@ -5446,6 +5782,41 @@
    "price": 0.01
   },
   {
+   "sku": "1008346718",
+   "sku_display": "1008-346-718",
+   "name": "0.095 in. x 20 ft. Pre-Cut Trimmer Line (5-Pack)",
+   "brand": "Milwaukee",
+   "model": null,
+   "retail": 21.97,
+   "internet_number": "321555908",
+   "reports": 1,
+   "states": {
+    "NY": 1
+   },
+   "first_reported": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "image": "https://images.thdstatic.com/productImages/3933d704-cdf9-41c8-969c-463ecdc0c512/svn/milwaukee-string-trimmer-line-49-16-2782-64_1000.jpg",
+   "sources": [
+    {
+     "name": "PennyCentral",
+     "url": "https://www.pennycentral.com/penny-list"
+    }
+   ],
+   "upc": "045242770434",
+   "upc_sources": [
+    "PennyCentral"
+   ],
+   "upc_verified": false,
+   "upc_alt": [],
+   "home_reports": 0,
+   "state_count": 1,
+   "receipt_verified": null,
+   "notes": "",
+   "store": "home_depot",
+   "id": "hd:1008346718",
+   "price": 0.01
+  },
+  {
    "sku": "1008568658",
    "sku_display": "1008-568-658",
    "name": "3000 Series 36 in. x 80 in. Charcoal Gray Left-Hand Full View Interchangeable Aluminum Storm Door",
@@ -5479,34 +5850,63 @@
    "price": 0.01
   },
   {
+   "sku": "1008589516",
+   "sku_display": "1008-589-516",
+   "name": "Multi-Adjustable Garden Watering Set",
+   "brand": "Melnor",
+   "model": null,
+   "retail": 42.98,
+   "internet_number": "322694683",
+   "reports": 1,
+   "states": {
+    "NJ": 1
+   },
+   "first_reported": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "image": "https://images.thdstatic.com/productImages/a1ce042a-46d7-460f-9d66-e6cbe4ed8384/svn/melnor-oscillating-sprinklers-85568hd-64_1000.jpg",
+   "sources": [
+    {
+     "name": "PennyCentral",
+     "url": "https://www.pennycentral.com/penny-list"
+    }
+   ],
+   "upc": "042206161680",
+   "upc_sources": [
+    "PennyCentral"
+   ],
+   "upc_verified": false,
+   "upc_alt": [],
+   "home_reports": 0,
+   "state_count": 1,
+   "receipt_verified": null,
+   "notes": "",
+   "store": "home_depot",
+   "id": "hd:1008589516",
+   "price": 0.01
+  },
+  {
    "sku": "1008620162",
    "sku_display": "1008-620-162",
    "name": "Rinse and Refresh Odor Remover Fresh Lavender Scent Liquid Fabric Softener, 70-Loads, 48 oz.",
    "brand": "Downy",
-   "model": "003700088981",
+   "model": null,
    "retail": 14.36,
-   "internet_number": "322737135",
+   "internet_number": null,
    "reports": 1,
    "states": {
     "TN": 1
    },
    "first_reported": "2026-12-09",
    "last_seen": "2026-12-09",
-   "image": "https://images.thdstatic.com/productImages/a58fbe64-a95f-4925-a597-d722781e84f9/svn/downy-fabric-softeners-003700088981-64_100.jpg",
+   "image": null,
    "sources": [
-    {
-     "name": "PennyCentral",
-     "url": "https://www.pennycentral.com/penny-list"
-    },
     {
      "name": "Penny Recon",
      "url": "https://www.pennyrecon.com/item/1008620162/"
     }
    ],
-   "upc": "037000889816",
-   "upc_sources": [
-    "PennyCentral"
-   ],
+   "upc": null,
+   "upc_sources": [],
    "upc_verified": false,
    "upc_alt": [],
    "home_reports": 1,
@@ -5548,39 +5948,6 @@
    "notes": "",
    "store": "home_depot",
    "id": "hd:1009381540",
-   "price": 0.01
-  },
-  {
-   "sku": "1010070419",
-   "sku_display": "1010-070-419",
-   "name": "Dylan 60 in. W x 75.98 in. H Sliding Frameless Shower Door in Brushed Nickel Finish with Clear Glass",
-   "brand": "Home Decorators Collection",
-   "model": null,
-   "retail": 719.0,
-   "internet_number": null,
-   "reports": 1,
-   "states": {
-    "CA": 1
-   },
-   "first_reported": "2026-11-14",
-   "last_seen": "2026-11-14",
-   "image": null,
-   "sources": [
-    {
-     "name": "Penny Recon",
-     "url": "https://www.pennyrecon.com/item/1010070419/"
-    }
-   ],
-   "upc": null,
-   "upc_sources": [],
-   "upc_verified": false,
-   "upc_alt": [],
-   "home_reports": 0,
-   "state_count": 1,
-   "receipt_verified": null,
-   "notes": "",
-   "store": "home_depot",
-   "id": "hd:1010070419",
    "price": 0.01
   },
   {
@@ -5635,6 +6002,10 @@
     {
      "name": "PennyCentral",
      "url": "https://www.pennycentral.com/penny-list"
+    },
+    {
+     "name": "Penny Recon",
+     "url": "https://www.pennyrecon.com/item/1010815584/"
     }
    ],
    "upc": "195711132574",
@@ -5893,39 +6264,6 @@
    "price": 0.01
   },
   {
-   "sku": "1012707432",
-   "sku_display": "1012-707-432",
-   "name": "Hedge Sweep Accessory",
-   "brand": "DEWALT",
-   "model": null,
-   "retail": 20.97,
-   "internet_number": null,
-   "reports": 1,
-   "states": {
-    "GA": 1
-   },
-   "first_reported": "2026-12-08",
-   "last_seen": "2026-12-08",
-   "image": null,
-   "sources": [
-    {
-     "name": "Penny Recon",
-     "url": "https://www.pennyrecon.com/item/1012707432/"
-    }
-   ],
-   "upc": null,
-   "upc_sources": [],
-   "upc_verified": false,
-   "upc_alt": [],
-   "home_reports": 0,
-   "state_count": 1,
-   "receipt_verified": null,
-   "notes": "",
-   "store": "home_depot",
-   "id": "hd:1012707432",
-   "price": 0.01
-  },
-  {
    "sku": "1013662637",
    "sku_display": "1013-662-637",
    "name": "36 in. H Aluminum Mid Post Kit in Matte Black for Cable Deck Railing",
@@ -5963,30 +6301,24 @@
    "sku_display": "1013-748-572",
    "name": "(3-Pack) 10-Year Battery Powered Mini Smoke and Fire Detector with Photoelectric Sensor",
    "brand": "Universal Security Instruments",
-   "model": "USI/SM/10YR/MINI/3",
+   "model": null,
    "retail": 79.97,
-   "internet_number": "334547688",
+   "internet_number": null,
    "reports": 1,
    "states": {
     "FL": 1
    },
    "first_reported": "2026-12-10",
    "last_seen": "2026-12-10",
-   "image": "https://images.thdstatic.com/productImages/e6fcc063-e9ac-4abe-8664-6dc921ace68e/svn/universal-security-instruments-smoke-detectors-usi-sm-10yr-mini-3-64_400.jpg",
+   "image": null,
    "sources": [
-    {
-     "name": "PennyCentral",
-     "url": "https://www.pennycentral.com/penny-list"
-    },
     {
      "name": "Penny Recon",
      "url": "https://www.pennyrecon.com/item/1013748572/"
     }
    ],
-   "upc": "017801703184",
-   "upc_sources": [
-    "PennyCentral"
-   ],
+   "upc": null,
+   "upc_sources": [],
    "upc_verified": false,
    "upc_alt": [],
    "home_reports": 0,
@@ -6298,6 +6630,41 @@
    "notes": "",
    "store": "home_depot",
    "id": "hd:1015235917",
+   "price": 0.01
+  },
+  {
+   "sku": "1015540917",
+   "sku_display": "1015-540-917",
+   "name": "Large Green Waterproof Double Dip Latex Gloves",
+   "brand": "FIRM GRIP",
+   "model": null,
+   "retail": 7.88,
+   "internet_number": "341965233",
+   "reports": 1,
+   "states": {
+    "WI": 1
+   },
+   "first_reported": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "image": "https://images.thdstatic.com/productImages/ef0bee83-58d4-4766-88d6-d2e032cfd243/svn/firm-grip-work-gloves-67882-30sc-64_1000.jpg",
+   "sources": [
+    {
+     "name": "PennyCentral",
+     "url": "https://www.pennycentral.com/penny-list"
+    }
+   ],
+   "upc": "731919678829",
+   "upc_sources": [
+    "PennyCentral"
+   ],
+   "upc_verified": false,
+   "upc_alt": [],
+   "home_reports": 0,
+   "state_count": 1,
+   "receipt_verified": null,
+   "notes": "",
+   "store": "home_depot",
+   "id": "hd:1015540917",
    "price": 0.01
   },
   {
@@ -6646,9 +7013,9 @@
    "price": 0.03,
    "retail": null,
    "first_reported": "2026-12-02",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-13",
    "listed": "2026-12-03",
-   "reports": 65,
+   "reports": 122,
    "states": {},
    "state_count": 0,
    "home_reports": 0,
@@ -6656,16 +7023,19 @@
    "all_stores": [
     "Allen Park, MI (#1859)",
     "Amherst, NH (#2526)",
+    "Athens, GA (#506)",
     "Auburn, WA (#1089)",
     "Augusta, GA (#482)",
     "Banner Elk, NC (#1834)",
     "Beavercreek, OH (#89)",
+    "Bellefontaine, OH (#9)",
     "Billings, MT (#319)",
     "Bremerton, WA (#1534)",
     "Brockport, NY (#2434)",
     "Brookings, SD (#2435)",
     "Centennial Hills, NV (#2844)",
     "Central Omaha, NE (#1159)",
+    "Dover, DE (#587)",
     "E. Chandler, AZ (#1032)",
     "E. Knoxville, TN (#1544)",
     "Egg Harbor Township, NJ (#1034)",
@@ -6682,6 +7052,7 @@
     "Highland, CA (#2856)",
     "Jackson, TN (#496)",
     "Johnson City, TN (#737)",
+    "La Plata, MD (#2354)",
     "Lake Park, FL (#1720)",
     "Lilburn, GA (#640)",
     "Littleton, NH (#2321)",
@@ -6697,6 +7068,7 @@
     "N. Bentonville, AR (#2230)",
     "N. Seattle, WA (#252)",
     "N. Winchester, VA (#2724)",
+    "N.E. Philadelphia, PA (#1848)",
     "Newburgh, NY (#1584)",
     "O'fallon, MO (#753)",
     "Redmond, OR (#2865)",
@@ -6705,13 +7077,16 @@
     "S. Jacksonville, NC (#2737)",
     "S.E. Lexington County, SC (#2967)",
     "ST. Joseph, MO (#305)",
+    "San Angelo, TX (#90)",
     "Searcy, AR (#1775)",
     "Sedalia, MO (#1067)",
     "Severn, MD (#2594)",
     "Simi Valley, CA (#1971)",
     "Spokane, WA (#3045)",
+    "State College, PA (#2355)",
     "Sylva, NC (#2257)",
     "Tappahannock, VA (#2624)",
+    "Toms River, NJ (#1608)",
     "W. Cape Coral, FL (#2361)",
     "W. Davie, FL (#725)",
     "West Hills, CA (#1162)",
@@ -6741,9 +7116,9 @@
    "price": 0.04,
    "retail": null,
    "first_reported": "2026-12-01",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-14",
    "listed": "2026-12-03",
-   "reports": 29,
+   "reports": 39,
    "states": {},
    "state_count": 0,
    "home_reports": 0,
@@ -6752,6 +7127,8 @@
     "Lisbon, CT (#2938)",
     "Manchester, CT (#763)",
     "Milford, CT (#2658)",
+    "N.E. Tallahassee, FL (#417)",
+    "Turlock, CA (#2334)",
     "Wallingford, CT (#2288)"
    ],
    "image": "https://clearancefinds.com/alerts/lowes-penny-list-december-2026/images/4283827.webp",
@@ -6777,9 +7154,9 @@
    "price": 0.02,
    "retail": null,
    "first_reported": "2026-12-01",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-13",
    "listed": "2026-12-03",
-   "reports": 8,
+   "reports": 9,
    "states": {},
    "state_count": 0,
    "home_reports": 0,
@@ -6788,6 +7165,39 @@
     "Hoover, AL (#620)"
    ],
    "image": "https://clearancefinds.com/alerts/lowes-penny-list-december-2026/images/50078724.webp",
+   "user_reported": false,
+   "sources": [
+    {
+     "name": "ClearanceFinds Lowe's penny list (published 2026-12-03)",
+     "url": "https://clearancefinds.com/alerts/lowes-penny-list-december-2026/",
+     "date": "2026-12-03"
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "store": "lowes",
+   "id": "lw:1359842",
+   "sku": "1359842",
+   "sku_display": "1359842",
+   "name": "Satori Hudson Brilliant White and Gray 12-in x 12-in Matte Porcelain Patterned Basketweave Mosaic Floor and Wall Tile ( 0.91-sq ft / Piece )",
+   "model": "1001-0226-2",
+   "upc": null,
+   "category": "Flooring & tile",
+   "price": 0.02,
+   "retail": null,
+   "first_reported": "2026-12-02",
+   "last_seen": "2026-12-13",
+   "listed": "2026-12-03",
+   "reports": 3,
+   "states": {},
+   "state_count": 0,
+   "home_reports": 0,
+   "home_stores": [],
+   "all_stores": [
+    "Waxhaw, NC (#2638)"
+   ],
+   "image": "https://clearancefinds.com/alerts/lowes-penny-list-december-2026/images/5013913887.webp",
    "user_reported": false,
    "sources": [
     {
@@ -7132,6 +7542,72 @@
   },
   {
    "store": "lowes",
+   "id": "lw:828487",
+   "sku": "828487",
+   "sku_display": "828487",
+   "name": "NeatHeat 3-in Slip-On Baseboard Heater Inside corner",
+   "model": "IC90 30/07 BW",
+   "upc": null,
+   "category": "Heating, cooling & filters",
+   "price": 0.02,
+   "retail": null,
+   "first_reported": "2026-12-06",
+   "last_seen": "2026-12-13",
+   "listed": "2026-12-03",
+   "reports": 2,
+   "states": {},
+   "state_count": 0,
+   "home_reports": 0,
+   "home_stores": [],
+   "all_stores": [
+    "West St. Paul, MN (#2313)"
+   ],
+   "image": "https://clearancefinds.com/alerts/lowes-penny-list-december-2026/images/1000194361.webp",
+   "user_reported": false,
+   "sources": [
+    {
+     "name": "ClearanceFinds Lowe's penny list (published 2026-12-03)",
+     "url": "https://clearancefinds.com/alerts/lowes-penny-list-december-2026/",
+     "date": "2026-12-03"
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "store": "lowes",
+   "id": "lw:828488",
+   "sku": "828488",
+   "sku_display": "828488",
+   "name": "NeatHeat 3-in Slip-On Baseboard Heater Outside corner",
+   "model": "OC90 30/07 BW",
+   "upc": null,
+   "category": "Heating, cooling & filters",
+   "price": 0.02,
+   "retail": null,
+   "first_reported": "2026-12-06",
+   "last_seen": "2026-12-13",
+   "listed": "2026-12-03",
+   "reports": 2,
+   "states": {},
+   "state_count": 0,
+   "home_reports": 0,
+   "home_stores": [],
+   "all_stores": [
+    "S. Reading, PA (#1717)"
+   ],
+   "image": "https://clearancefinds.com/alerts/lowes-penny-list-december-2026/images/1000194363.webp",
+   "user_reported": false,
+   "sources": [
+    {
+     "name": "ClearanceFinds Lowe's penny list (published 2026-12-03)",
+     "url": "https://clearancefinds.com/alerts/lowes-penny-list-december-2026/",
+     "date": "2026-12-03"
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "store": "lowes",
    "id": "lw:1223171",
    "sku": "1223171",
    "sku_display": "1223171",
@@ -7231,39 +7707,6 @@
   },
   {
    "store": "lowes",
-   "id": "lw:1359842",
-   "sku": "1359842",
-   "sku_display": "1359842",
-   "name": "Satori Hudson Brilliant White and Gray 12-in x 12-in Matte Porcelain Patterned Basketweave Mosaic Floor and Wall Tile ( 0.91-sq ft / Piece )",
-   "model": "1001-0226-2",
-   "upc": null,
-   "category": "Flooring & tile",
-   "price": 0.02,
-   "retail": null,
-   "first_reported": "2026-12-02",
-   "last_seen": "2026-12-02",
-   "listed": "2026-12-03",
-   "reports": 1,
-   "states": {},
-   "state_count": 0,
-   "home_reports": 0,
-   "home_stores": [],
-   "all_stores": [
-    "Waxhaw, NC (#2638)"
-   ],
-   "image": "https://clearancefinds.com/alerts/lowes-penny-list-december-2026/images/5013913887.webp",
-   "user_reported": false,
-   "sources": [
-    {
-     "name": "ClearanceFinds Lowe's penny list (published 2026-12-03)",
-     "url": "https://clearancefinds.com/alerts/lowes-penny-list-december-2026/",
-     "date": "2026-12-03"
-    }
-   ],
-   "notes": ""
-  },
-  {
-   "store": "lowes",
    "id": "lw:1359867",
    "sku": "1359867",
    "sku_display": "1359867",
@@ -7351,6 +7794,39 @@
     "Camden County, GA (#2489)"
    ],
    "image": "https://clearancefinds.com/alerts/lowes-penny-list-december-2026/images/1002550250.webp",
+   "user_reported": false,
+   "sources": [
+    {
+     "name": "ClearanceFinds Lowe's penny list (published 2026-12-03)",
+     "url": "https://clearancefinds.com/alerts/lowes-penny-list-december-2026/",
+     "date": "2026-12-03"
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "store": "lowes",
+   "id": "lw:2133276",
+   "sku": "2133276",
+   "sku_display": "2133276",
+   "name": "Siemens PN 125-Amp 12-Space 24-Circuit Outdoor Convertible Main Lug Plug-On Neutral Load Center",
+   "model": "PNW1224L1125C",
+   "upc": null,
+   "category": "Electrical & lighting",
+   "price": 0.02,
+   "retail": null,
+   "first_reported": "2026-12-12",
+   "last_seen": "2026-12-12",
+   "listed": "2026-12-03",
+   "reports": 1,
+   "states": {},
+   "state_count": 0,
+   "home_reports": 0,
+   "home_stores": [],
+   "all_stores": [
+    "Coral Springs, FL (#704)"
+   ],
+   "image": "https://clearancefinds.com/alerts/lowes-penny-list-december-2026/images/1001862010.webp",
    "user_reported": false,
    "sources": [
     {
@@ -7494,75 +7970,35 @@
    "notes": ""
   },
   {
-   "store": "lowes",
-   "id": "lw:828487",
-   "sku": "828487",
-   "sku_display": "828487",
-   "name": "NeatHeat 3-in Slip-On Baseboard Heater Inside corner",
-   "model": "IC90 30/07 BW",
-   "upc": null,
-   "category": "Heating, cooling & filters",
-   "price": 0.02,
+   "store": "dollar_general",
+   "name": "Clear Eyes Redness Eye Relief Lubricant Eye Drops, 0.5 oz",
+   "aka": [],
+   "upc": "678112254156",
+   "sku": "00611701",
+   "price": 0.01,
    "retail": null,
-   "first_reported": "2026-12-06",
-   "last_seen": "2026-12-06",
-   "listed": "2026-12-03",
-   "reports": 1,
-   "states": {},
-   "state_count": 0,
-   "home_reports": 0,
-   "home_stores": [],
-   "all_stores": [
-    "West St. Paul, MN (#2313)"
-   ],
-   "image": "https://clearancefinds.com/alerts/lowes-penny-list-december-2026/images/1000194361.webp",
-   "user_reported": false,
+   "first_reported": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "image": "https://s7d1.scene7.com/is/image/dolgen/dg-00611701-1",
    "sources": [
     {
-     "name": "ClearanceFinds Lowe's penny list (published 2026-12-03)",
-     "url": "https://clearancefinds.com/alerts/lowes-penny-list-december-2026/",
-     "date": "2026-12-03"
+     "name": "Penny General list 2026-12-15",
+     "url": "https://pennygeneral.net/lists/2026-12-15",
+     "date": "2026-12-15"
     }
    ],
-   "notes": ""
-  },
-  {
-   "store": "lowes",
-   "id": "lw:828488",
-   "sku": "828488",
-   "sku_display": "828488",
-   "name": "NeatHeat 3-in Slip-On Baseboard Heater Outside corner",
-   "model": "OC90 30/07 BW",
-   "upc": null,
-   "category": "Heating, cooling & filters",
-   "price": 0.02,
-   "retail": null,
-   "first_reported": "2026-12-06",
-   "last_seen": "2026-12-06",
-   "listed": "2026-12-03",
-   "reports": 1,
-   "states": {},
-   "state_count": 0,
-   "home_reports": 0,
-   "home_stores": [],
-   "all_stores": [
-    "S. Reading, PA (#1717)"
-   ],
-   "image": "https://clearancefinds.com/alerts/lowes-penny-list-december-2026/images/1000194363.webp",
-   "user_reported": false,
-   "sources": [
-    {
-     "name": "ClearanceFinds Lowe's penny list (published 2026-12-03)",
-     "url": "https://clearancefinds.com/alerts/lowes-penny-list-december-2026/",
-     "date": "2026-12-03"
-    }
-   ],
-   "notes": ""
+   "source_count": 1,
+   "id": "dg:678112254156",
+   "sku_display": "00611701",
+   "notes": "",
+   "home_reports": 0
   },
   {
    "store": "dollar_general",
    "name": "Jolly Rancher Gummies Very Berry 3.4 oz",
-   "aka": [],
+   "aka": [
+    "Jolly Rancher Very Berry Gummies, 3.4 oz"
+   ],
    "upc": "010700702975",
    "sku": null,
    "price": 0.01,
@@ -7609,15 +8045,17 @@
   },
   {
    "store": "dollar_general",
-   "name": "Shaq-A-Licious XL Gummies Original Flavor 6.2 oz",
-   "aka": [],
+   "name": "Shaq-A-Licious Original Gummies, 6.2 oz",
+   "aka": [
+    "Shaq-A-Licious XL Gummies Original Flavor 6.2 oz"
+   ],
    "upc": "010700703651",
    "sku": null,
    "price": 0.01,
    "retail": null,
    "first_reported": "2026-12-15",
    "last_seen": "2026-12-15",
-   "image": "https://pennypinchinmom.com/wp-content/uploads/2026/12/Shaq-A-Licious-XL-Gummies-Original-Flavor-6.2-oz.png",
+   "image": "https://pics.walgreens.com/prodimg/672933/450.jpg",
    "sources": [
     {
      "name": "Penny General list 2026-12-15",
@@ -7634,7 +8072,9 @@
   {
    "store": "dollar_general",
    "name": "Jolly Rancher Gummies Original Fruit 3.7 oz",
-   "aka": [],
+   "aka": [
+    "Jolly Rancher Gummies, 3.7 oz"
+   ],
    "upc": "010700858375",
    "sku": null,
    "price": 0.01,
@@ -7652,6 +8092,150 @@
    "source_count": 1,
    "id": "dg:010700858375",
    "sku_display": "",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "Children’s Tylenol Cold + Flu Oral Suspension, 4 oz (Alternate)",
+   "aka": [],
+   "upc": "300450304148",
+   "sku": "01220276",
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "image": "https://s7d1.scene7.com/is/image/dolgen/dg-05411401-1",
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-15",
+     "url": "https://pennygeneral.net/lists/2026-12-15",
+     "date": "2026-12-15"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:300450304148",
+   "sku_display": "01220276",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "Lucky Charms Berry Swirl Cereal, 10.9 oz",
+   "aka": [],
+   "upc": "016000209299",
+   "sku": null,
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "image": "https://i5.walmartimages.com/asr/cc4271a5-9910-403b-b847-55723e294338.c3170594719a1a5fffe4ca31127667b3.jpeg?odnHeight=450&odnWidth=450&odnBg=ffffff",
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-15",
+     "url": "https://pennygeneral.net/lists/2026-12-15",
+     "date": "2026-12-15"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:016000209299",
+   "sku_display": "",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "Trick Marshmallows Trix Cereal, 9.9 oz",
+   "aka": [],
+   "upc": "016000220386",
+   "sku": null,
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "image": null,
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-15",
+     "url": "https://pennygeneral.net/lists/2026-12-15",
+     "date": "2026-12-15"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:016000220386",
+   "sku_display": "",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "Bluey Cereal, 12 oz",
+   "aka": [],
+   "upc": "016000227835",
+   "sku": null,
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "image": "https://i5.walmartimages.com/asr/70a87471-0238-4a5e-bc9e-3824c25aeefe.cfa24d6a4943c4609955f25b7e91cc13.png?odnHeight=450&odnWidth=450&odnBg=ffffff",
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-15",
+     "url": "https://pennygeneral.net/lists/2026-12-15",
+     "date": "2026-12-15"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:016000227835",
+   "sku_display": "",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "Lucky Charms Rainbow Sprinkles Cereal, 10.9 oz",
+   "aka": [],
+   "upc": "016000228450",
+   "sku": null,
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "image": null,
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-15",
+     "url": "https://pennygeneral.net/lists/2026-12-15",
+     "date": "2026-12-15"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:016000228450",
+   "sku_display": "",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "Aveeno Baby Daily Moisture Body Wash & Shampoo, Oat Extract, 8 fl oz",
+   "aka": [],
+   "upc": "381370036654",
+   "sku": "02020742",
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "image": "https://s7d1.scene7.com/is/image/dolgen/dg-05339401-1",
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-15",
+     "url": "https://pennygeneral.net/lists/2026-12-15",
+     "date": "2026-12-15"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:381370036654",
+   "sku_display": "02020742",
    "notes": "",
    "home_reports": 0
   },
@@ -7681,15 +8265,17 @@
   },
   {
    "store": "dollar_general",
-   "name": "Hershey’s Milk Chocolate with Almonds Giant Bar 7.37 oz",
-   "aka": [],
+   "name": "Hershey’s Almond Giant Bar, 7.37 oz",
+   "aka": [
+    "Hershey’s Milk Chocolate with Almonds Giant Bar 7.37 oz"
+   ],
    "upc": "034000191482",
    "sku": null,
    "price": 0.01,
    "retail": null,
    "first_reported": "2026-12-15",
    "last_seen": "2026-12-15",
-   "image": "https://pennypinchinmom.com/wp-content/uploads/2026/12/Hersheys-Milk-Chocolate-with-Almonds-Giant-Bar-7.37-oz.png",
+   "image": "https://pics.walgreens.com/prodimg/653481/450.jpg",
    "sources": [
     {
      "name": "Penny General list 2026-12-15",
@@ -7706,7 +8292,9 @@
   {
    "store": "dollar_general",
    "name": "Kit Kat Milk Chocolate Wafer Snack Size 4.41 oz",
-   "aka": [],
+   "aka": [
+    "Kit Kat Snack Size, 4.4 oz"
+   ],
    "upc": "034000451685",
    "sku": null,
    "price": 0.01,
@@ -7729,8 +8317,634 @@
   },
   {
    "store": "dollar_general",
-   "name": "DG Health Allergy Relief Loratadine ODT, 30 ct – 370030169849DG Health Children’s Allergy Relief Loratadine ODT, 10 ct 370030169856DG Health Children’s Allergy Relief Nasal Spray, 0.34 fl oz",
+   "name": "Hershey’s SUP Bark, 6 oz",
    "aka": [],
+   "upc": "034000454683",
+   "sku": null,
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "image": null,
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-15",
+     "url": "https://pennygeneral.net/lists/2026-12-15",
+     "date": "2026-12-15"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:034000454683",
+   "sku_display": "",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "DG Health Variety Pack E-Lyte Powder, 6 ct",
+   "aka": [],
+   "upc": "037600114226",
+   "sku": null,
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "image": null,
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-15",
+     "url": "https://pennygeneral.net/lists/2026-12-15",
+     "date": "2026-12-15"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:037600114226",
+   "sku_display": "",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "Nasacort 24HR Allergy Nasal Spray, 0.37 oz",
+   "aka": [],
+   "upc": "041116758035",
+   "sku": null,
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "image": null,
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-15",
+     "url": "https://pennygeneral.net/lists/2026-12-15",
+     "date": "2026-12-15"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:041116758035",
+   "sku_display": "",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "DG Health Vitamin C Drops, 30 ct",
+   "aka": [],
+   "upc": "072084069006",
+   "sku": null,
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "image": null,
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-15",
+     "url": "https://pennygeneral.net/lists/2026-12-15",
+     "date": "2026-12-15"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:072084069006",
+   "sku_display": "",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "Golden Crisp Cereal, 14.75 oz",
+   "aka": [],
+   "upc": "884912117625",
+   "sku": "10605401",
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "image": "https://s7d1.scene7.com/is/image/dolgen/dg-10605401-1",
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-15",
+     "url": "https://pennygeneral.net/lists/2026-12-15",
+     "date": "2026-12-15"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:884912117625",
+   "sku_display": "10605401",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "Visine Red Eye Total Comfort Multi-Symptom Eye Drops, 0.5 oz",
+   "aka": [],
+   "upc": "312547493864",
+   "sku": "11016902",
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "image": "https://s7d1.scene7.com/is/image/dolgen/dg-11016902-1",
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-15",
+     "url": "https://pennygeneral.net/lists/2026-12-15",
+     "date": "2026-12-15"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:312547493864",
+   "sku_display": "11016902",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "Claritin Children’s 24-Hour Non-Drowsy Allergy Relief Grape Chewable Tablets, 10 ct",
+   "aka": [],
+   "upc": "041100598776",
+   "sku": "12594404",
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "image": "https://pics.walgreens.com/prodimg/660464/450.jpg",
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-15",
+     "url": "https://pennygeneral.net/lists/2026-12-15",
+     "date": "2026-12-15"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:041100598776",
+   "sku_display": "12594404",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "Trick Marshmallows Trix Cereal",
+   "aka": [],
+   "upc": null,
+   "sku": "16000221888",
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "image": null,
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-15",
+     "url": "https://pennygeneral.net/lists/2026-12-15",
+     "date": "2026-12-15"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:16000221888",
+   "sku_display": "16000221888",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "Children’s Robitussin Nighttime Cough Long-Acting DM, 4 oz",
+   "aka": [],
+   "upc": "300318692134",
+   "sku": "16005601",
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "image": "https://s7d1.scene7.com/is/image/dolgen/dg-16005601-1",
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-15",
+     "url": "https://pennygeneral.net/lists/2026-12-15",
+     "date": "2026-12-15"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:300318692134",
+   "sku_display": "16005601",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "Alka-Seltzer Plus Fizzy Chews Cold & Flu Orange, 16 ct",
+   "aka": [],
+   "upc": null,
+   "sku": "16500601685",
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "image": null,
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-15",
+     "url": "https://pennygeneral.net/lists/2026-12-15",
+     "date": "2026-12-15"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:16500601685",
+   "sku_display": "16500601685",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "Alka-Seltzer Plus Fizzy Chews Cough & Sore Throat, Raspberry, 16 ct",
+   "aka": [],
+   "upc": null,
+   "sku": "16500601708",
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "image": null,
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-15",
+     "url": "https://pennygeneral.net/lists/2026-12-15",
+     "date": "2026-12-15"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:16500601708",
+   "sku_display": "16500601708",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "Pedia-Lax Laxative Chewable Tablets for Kids, 30 ct",
+   "aka": [],
+   "upc": "301320006551",
+   "sku": "17278201",
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "image": "https://s7d1.scene7.com/is/image/dolgen/dg-17278201-1",
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-15",
+     "url": "https://pennygeneral.net/lists/2026-12-15",
+     "date": "2026-12-15"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:301320006551",
+   "sku_display": "17278201",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "Vicks VapoRub Topical Chest Rub, Lavender Scent, 1.76 oz",
+   "aka": [],
+   "upc": "323900039209",
+   "sku": "21465001",
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "image": "https://s7d1.scene7.com/is/image/dolgen/dg-21465001-1",
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-15",
+     "url": "https://pennygeneral.net/lists/2026-12-15",
+     "date": "2026-12-15"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:323900039209",
+   "sku_display": "21465001",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "Summer’s Eve Cleansing Wash Sheer Floral, 9 oz",
+   "aka": [],
+   "upc": "041608002706",
+   "sku": "24405401",
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "image": "https://i5.walmartimages.com/asr/79e7a972-221c-4f82-8f49-f55dd128c9a8_1.78f9fd5cd77434a57abbf8c2eb3bb24a.jpeg?odnHeight=450&odnWidth=450&odnBg=ffffff",
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-15",
+     "url": "https://pennygeneral.net/lists/2026-12-15",
+     "date": "2026-12-15"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:041608002706",
+   "sku_display": "24405401",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "Vicks VapoInhaler Portable Nasal Inhaler, 2 ct",
+   "aka": [],
+   "upc": "323900039247",
+   "sku": "25019701",
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "image": "https://s7d1.scene7.com/is/image/dolgen/dg-25019701-1",
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-15",
+     "url": "https://pennygeneral.net/lists/2026-12-15",
+     "date": "2026-12-15"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:323900039247",
+   "sku_display": "25019701",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "Vicks VapoCOOL Sore Throat Spray, Cooling, 6 oz",
+   "aka": [],
+   "upc": "323900040632",
+   "sku": "25021801",
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "image": "https://s7d1.scene7.com/is/image/dolgen/dg-25021801-1",
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-15",
+     "url": "https://pennygeneral.net/lists/2026-12-15",
+     "date": "2026-12-15"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:323900040632",
+   "sku_display": "25021801",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "Children’s Tylenol Cold + Flu Oral Suspension, Grape, 4 oz",
+   "aka": [],
+   "upc": "300450391056",
+   "sku": null,
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "image": "https://pics.walgreens.com/prodimg/158142/450.jpg",
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-15",
+     "url": "https://pennygeneral.net/lists/2026-12-15",
+     "date": "2026-12-15"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:300450391056",
+   "sku_display": "",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "Halls Menthol Cough Drops, 30 ct",
+   "aka": [],
+   "upc": "312546629363",
+   "sku": null,
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "image": null,
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-15",
+     "url": "https://pennygeneral.net/lists/2026-12-15",
+     "date": "2026-12-15"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:312546629363",
+   "sku_display": "",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "NyQuil Intense Flu Liquid, Black Cherry, 12 oz",
+   "aka": [],
+   "upc": "323900041868",
+   "sku": null,
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "image": "https://pics.walgreens.com/prodimg/682988/450.jpg",
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-15",
+     "url": "https://pennygeneral.net/lists/2026-12-15",
+     "date": "2026-12-15"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:323900041868",
+   "sku_display": "",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "DayQuil Intense Flu Liquid, Black Cherry, 12 oz",
+   "aka": [],
+   "upc": "323900041875",
+   "sku": null,
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "image": "https://pics.walgreens.com/prodimg/683005/450.jpg",
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-15",
+     "url": "https://pennygeneral.net/lists/2026-12-15",
+     "date": "2026-12-15"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:323900041875",
+   "sku_display": "",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "Alka-Seltzer Plus Cough & Chest Congestion Cool Blueberry Pomegranate Effervescent Tablets, 20 ct",
+   "aka": [],
+   "upc": "016500596165",
+   "sku": "32597301",
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "image": "https://pics.walgreens.com/prodimg/656401/450.jpg",
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-15",
+     "url": "https://pennygeneral.net/lists/2026-12-15",
+     "date": "2026-12-15"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:016500596165",
+   "sku_display": "32597301",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "Zyrtec Children’s Allergy Relief Tablets",
+   "aka": [],
+   "upc": "300450664075",
+   "sku": "32920301",
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "image": "https://s7d1.scene7.com/is/image/dolgen/dg-32920301-1",
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-15",
+     "url": "https://pennygeneral.net/lists/2026-12-15",
+     "date": "2026-12-15"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:300450664075",
+   "sku_display": "32920301",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "Vicks Kids NyQuil Honey Cold & Cough, 8 oz",
+   "aka": [],
+   "upc": "323900042704",
+   "sku": "33130401",
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "image": "https://s7d1.scene7.com/is/image/dolgen/dg-33130401-1",
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-15",
+     "url": "https://pennygeneral.net/lists/2026-12-15",
+     "date": "2026-12-15"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:323900042704",
+   "sku_display": "33130401",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "Rexall Mini Allergy Relief Tablets, 60 ct",
+   "aka": [],
+   "upc": "350844329929",
+   "sku": null,
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "image": null,
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-15",
+     "url": "https://pennygeneral.net/lists/2026-12-15",
+     "date": "2026-12-15"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:350844329929",
+   "sku_display": "",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "Johnson’s Sensitive Care Baby Wash & Shampoo, Light Scent, 13.6 oz",
+   "aka": [],
+   "upc": "381372021078",
+   "sku": "36212601",
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "image": "https://s7d1.scene7.com/is/image/dolgen/dg-36212601-1",
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-15",
+     "url": "https://pennygeneral.net/lists/2026-12-15",
+     "date": "2026-12-15"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:381372021078",
+   "sku_display": "36212601",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "DG Health Infants’ Ibuprofen Oral Suspension, Berry, 0.5 oz",
+   "aka": [],
+   "upc": "370030167609",
+   "sku": null,
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "image": null,
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-15",
+     "url": "https://pennygeneral.net/lists/2026-12-15",
+     "date": "2026-12-15"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:370030167609",
+   "sku_display": "",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "DG Health Allergy Relief Loratadine ODT, 30 ct – 370030169849DG Health Children’s Allergy Relief Loratadine ODT, 10 ct 370030169856DG Health Children’s Allergy Relief Nasal Spray, 0.34 fl oz",
+   "aka": [
+    "DG Health Children’s Allergy Relief Nasal Spray, 0.34 fl oz"
+   ],
    "upc": "370030169184",
    "sku": null,
    "price": 0.01,
@@ -7753,8 +8967,106 @@
   },
   {
    "store": "dollar_general",
-   "name": "Hershey’s Milk Chocolate Candy Bars Snack Size 4.5 oz",
+   "name": "DG Health Allergy Relief Loratadine ODT, 30 ct",
    "aka": [],
+   "upc": "370030169849",
+   "sku": null,
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "image": null,
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-15",
+     "url": "https://pennygeneral.net/lists/2026-12-15",
+     "date": "2026-12-15"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:370030169849",
+   "sku_display": "",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "DG Health Children’s Allergy Relief Loratadine ODT, 10 ct",
+   "aka": [],
+   "upc": "370030169856",
+   "sku": null,
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "image": "https://i5.walmartimages.com/asr/ae097580-d699-42eb-b8e0-bc224cf3eb83.8f0f9b8dc381684922ce596c407b5c19.jpeg?odnHeight=450&odnWidth=450&odnBg=ffffff",
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-15",
+     "url": "https://pennygeneral.net/lists/2026-12-15",
+     "date": "2026-12-15"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:370030169856",
+   "sku_display": "",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "DG Health Daytime Multi-Symptom Severe Cold, Green Tea & Honey Lemon, 6 ct",
+   "aka": [],
+   "upc": "370030640997",
+   "sku": null,
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "image": null,
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-15",
+     "url": "https://pennygeneral.net/lists/2026-12-15",
+     "date": "2026-12-15"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:370030640997",
+   "sku_display": "",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "DG Health Nighttime Flu & Severe Cough, Honey Lemon, 6 pk",
+   "aka": [],
+   "upc": "370030657780",
+   "sku": null,
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "image": null,
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-15",
+     "url": "https://pennygeneral.net/lists/2026-12-15",
+     "date": "2026-12-15"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:370030657780",
+   "sku_display": "",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "Hershey’s Milk Chocolate Candy Bars Snack Size 4.5 oz",
+   "aka": [
+    "Hershey’s Snack Size Candy, 4.5 oz"
+   ],
    "upc": "034000071029",
    "sku": "38290501",
    "price": 0.01,
@@ -7777,8 +9089,10 @@
   },
   {
    "store": "dollar_general",
-   "name": "Hershey’s, Kit Kat & Reese’s Assorted Chocolate Snack Size 3.98 oz",
-   "aka": [],
+   "name": "Hershey’s All Time Greats, 3.96 oz",
+   "aka": [
+    "Hershey’s, Kit Kat & Reese’s Assorted Chocolate Snack Size 3.98 oz"
+   ],
    "upc": "034000290505",
    "sku": "38290801",
    "price": 0.01,
@@ -7796,6 +9110,78 @@
    "source_count": 1,
    "id": "dg:034000290505",
    "sku_display": "38290801",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "Robitussin Soft Chews Tablets, Long-Acting Cough Relief, Berry, 10 ct",
+   "aka": [],
+   "upc": "300310340774",
+   "sku": "38876601",
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "image": "https://s7d1.scene7.com/is/image/dolgen/dg-38876601-1",
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-15",
+     "url": "https://pennygeneral.net/lists/2026-12-15",
+     "date": "2026-12-15"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:300310340774",
+   "sku_display": "38876601",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "Vicks VapoCOOL Severe Medicated Sore Throat Drops, Black Cherry, 16 ct",
+   "aka": [],
+   "upc": "323900043404",
+   "sku": "39065701",
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "image": "https://s7d1.scene7.com/is/image/dolgen/dg-39065701-1",
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-15",
+     "url": "https://pennygeneral.net/lists/2026-12-15",
+     "date": "2026-12-15"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:323900043404",
+   "sku_display": "39065701",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "Force Factor Smarter Greens Daily Wellness Powder, 10 servings",
+   "aka": [],
+   "upc": "810126661746",
+   "sku": "39434101",
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "image": "https://s7d1.scene7.com/is/image/dolgen/dg-39434101-1",
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-15",
+     "url": "https://pennygeneral.net/lists/2026-12-15",
+     "date": "2026-12-15"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:810126661746",
+   "sku_display": "39434101",
    "notes": "",
    "home_reports": 0
   },
@@ -7826,7 +9212,9 @@
   {
    "store": "dollar_general",
    "name": "Reese’s Pieces Bark Milk Chocolate with Mini Reese’s Pieces and Peanuts 6 oz",
-   "aka": [],
+   "aka": [
+    "Reese’s SUP Bark, 6 oz"
+   ],
    "upc": "034000455027",
    "sku": "41018801",
    "price": 0.01,
@@ -7844,6 +9232,246 @@
    "source_count": 1,
    "id": "dg:034000455027",
    "sku_display": "41018801",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "Astepro Allergy Antihistamine Nasal Spray, 60 doses",
+   "aka": [],
+   "upc": null,
+   "sku": "41100589927",
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "image": null,
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-15",
+     "url": "https://pennygeneral.net/lists/2026-12-15",
+     "date": "2026-12-15"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:41100589927",
+   "sku_display": "41100589927",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "Allegra Children’s 12-Hour Allergy Relief Liquid, 4 oz",
+   "aka": [],
+   "upc": null,
+   "sku": "41167424445",
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "image": null,
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-15",
+     "url": "https://pennygeneral.net/lists/2026-12-15",
+     "date": "2026-12-15"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:41167424445",
+   "sku_display": "41167424445",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "Kellogg’s Frosted Flakes Strawberry Milkshake Cereal, 11.6 oz",
+   "aka": [],
+   "upc": null,
+   "sku": "41192100536",
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "image": null,
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-15",
+     "url": "https://pennygeneral.net/lists/2026-12-15",
+     "date": "2026-12-15"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:41192100536",
+   "sku_display": "41192100536",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "Sweet Smiles USA Patriotic Cherry-Raspberry Chewy Candy Sticks, 11 ct",
+   "aka": [],
+   "upc": "754177876325",
+   "sku": "44095101",
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "image": "https://s7d1.scene7.com/is/image/dolgen/dg-44095101-1",
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-15",
+     "url": "https://pennygeneral.net/lists/2026-12-15",
+     "date": "2026-12-15"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:754177876325",
+   "sku_display": "44095101",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "Sweet Smiles Patriotic Lollipop Bouquet, 1.2 oz",
+   "aka": [],
+   "upc": "199284740006",
+   "sku": "44184101",
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "image": "https://s7d1.scene7.com/is/image/dolgen/dg-44184101-1",
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-15",
+     "url": "https://pennygeneral.net/lists/2026-12-15",
+     "date": "2026-12-15"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:199284740006",
+   "sku_display": "44184101",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "Cookie Dough Bites Chocolate Chip, 2.6 oz",
+   "aka": [],
+   "upc": "655956025654",
+   "sku": null,
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "image": "https://target.scene7.com/is/image/Target/GUEST_1f1dd929-b1db-4101-91cd-683b55ed968c?wid=1000&hei=1000",
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-15",
+     "url": "https://pennygeneral.net/lists/2026-12-15",
+     "date": "2026-12-15"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:655956025654",
+   "sku_display": "",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "Cookie Dough Bites Cookies N’ Cream, 2.6 oz",
+   "aka": [],
+   "upc": "655956025678",
+   "sku": null,
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "image": "https://target.scene7.com/is/image/Target/GUEST_c596890f-7094-4d34-9720-96bef6605110?wid=1000&hei=1000",
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-15",
+     "url": "https://pennygeneral.net/lists/2026-12-15",
+     "date": "2026-12-15"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:655956025678",
+   "sku_display": "",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "Clear Eyes Triple Relief Lubricant Eye Drops, 0.5 oz",
+   "aka": [],
+   "upc": "678112254338",
+   "sku": null,
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "image": null,
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-15",
+     "url": "https://pennygeneral.net/lists/2026-12-15",
+     "date": "2026-12-15"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:678112254338",
+   "sku_display": "",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "DG Health Menthol Drops, 80 ct",
+   "aka": [],
+   "upc": null,
+   "sku": "72084068085",
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "image": null,
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-15",
+     "url": "https://pennygeneral.net/lists/2026-12-15",
+     "date": "2026-12-15"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:72084068085",
+   "sku_display": "72084068085",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "Emergen-C Immune+ Triple Action Powder, Super Orange, 30 ct",
+   "aka": [],
+   "upc": "885898330251",
+   "sku": null,
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "image": "https://pics.walgreens.com/prodimg/664682/450.jpg",
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-15",
+     "url": "https://pennygeneral.net/lists/2026-12-15",
+     "date": "2026-12-15"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:885898330251",
+   "sku_display": "",
    "notes": "",
    "home_reports": 0
   }
