@@ -46,7 +46,7 @@
    "name": "Home Depot",
    "as_of": "2026-12-16",
    "fetched": "2026-12-16",
-   "count": 179,
+   "count": 181,
    "sources": [
     {
      "name": "PennyCentral",
@@ -611,7 +611,7 @@
    "model": "BG21302",
    "retail": 3836.99,
    "internet_number": "322097771",
-   "reports": 50,
+   "reports": 51,
    "states": {
     "OH": 2,
     "FL": 9,
@@ -626,7 +626,7 @@
     "PR": 1,
     "MD": 1,
     "MI": 1,
-    "NC": 2,
+    "NC": 3,
     "TN": 1,
     "AZ": 3,
     "WA": 1,
@@ -3235,10 +3235,11 @@
    "states": {
     "FL": 1,
     "CO": 1,
-    "GA": 1
+    "GA": 1,
+    "CA": 1
    },
    "first_reported": "2026-12-08",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "image": "https://images.thdstatic.com/productImages/c1a16ddb-9299-44c2-863b-1092237885b4/svn/dewalt-hedge-trimmer-attachments-dczht800-64_600.jpg",
    "sources": [
     {
@@ -3258,7 +3259,7 @@
    "upc_verified": true,
    "upc_alt": [],
    "home_reports": 0,
-   "state_count": 3,
+   "state_count": 4,
    "receipt_verified": null,
    "notes": "",
    "store": "home_depot",
@@ -3993,9 +3994,10 @@
    ],
    "upc": "036577645887",
    "upc_sources": [
+    "Penny Recon",
     "PennyCentral"
    ],
-   "upc_verified": false,
+   "upc_verified": true,
    "upc_alt": [],
    "home_reports": 0,
    "state_count": 1,
@@ -4033,9 +4035,10 @@
    ],
    "upc": "042206161680",
    "upc_sources": [
+    "Penny Recon",
     "PennyCentral"
    ],
-   "upc_verified": false,
+   "upc_verified": true,
    "upc_alt": [],
    "home_reports": 0,
    "state_count": 2,
@@ -4632,6 +4635,44 @@
    "notes": "",
    "store": "home_depot",
    "id": "hd:1015305214",
+   "price": 0.01
+  },
+  {
+   "sku": "503977",
+   "sku_display": "503-977",
+   "name": "Deluxe Riding Mower Cover",
+   "brand": "John Deere",
+   "model": null,
+   "retail": 87.45,
+   "internet_number": "100348777",
+   "reports": 2,
+   "states": {
+    "NC": 1,
+    "PA": 1
+   },
+   "first_reported": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "image": "https://images.thdstatic.com/productImages/a8306cee-380d-4e13-bbae-85ed55c09c43/svn/john-deere-lawn-mower-covers-93617-64_600.jpg",
+   "sources": [
+    {
+     "name": "PennyCentral",
+     "url": "https://www.pennycentral.com/penny-list"
+    },
+    {
+     "name": "Penny Recon",
+     "url": "https://www.pennyrecon.com/item/503977/"
+    }
+   ],
+   "upc": null,
+   "upc_sources": [],
+   "upc_verified": false,
+   "upc_alt": [],
+   "home_reports": 0,
+   "state_count": 2,
+   "receipt_verified": null,
+   "notes": "",
+   "store": "home_depot",
+   "id": "hd:503977",
    "price": 0.01
   },
   {
@@ -5365,19 +5406,15 @@
    "brand": "Hampton Bay",
    "model": null,
    "retail": 34.97,
-   "internet_number": "314009704",
+   "internet_number": null,
    "reports": 1,
    "states": {
     "FL": 1
    },
    "first_reported": "2026-12-11",
    "last_seen": "2026-12-11",
-   "image": "https://images.thdstatic.com/productImages/c02e4b42-21e5-4db2-b7b4-a24127e8e02c/svn/oil-rubbed-bronze-hampton-bay-flush-mount-ceiling-lights-cg2aa021er1q25-64_600.jpg",
+   "image": null,
    "sources": [
-    {
-     "name": "PennyCentral",
-     "url": "https://www.pennycentral.com/penny-list"
-    },
     {
      "name": "Penny Recon",
      "url": "https://www.pennyrecon.com/item/1005702807/"
@@ -5471,6 +5508,41 @@
    "notes": "",
    "store": "home_depot",
    "id": "hd:1005902947",
+   "price": 0.01
+  },
+  {
+   "sku": "1006354999",
+   "sku_display": "1006-354-999",
+   "name": "Alberson 5.1 in. W 4-Light Brushed Nickel Integrated LED Bathroom Vanity Light Bar with Bubble Glass",
+   "brand": "Home Decorators Collection",
+   "model": "28025-HBNS",
+   "retail": 129,
+   "internet_number": "316720052",
+   "reports": 1,
+   "states": {
+    "NJ": 1
+   },
+   "first_reported": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "image": "https://images.thdstatic.com/productImages/109fbb00-7e55-4c4d-af9f-b639a5b47a57/svn/brushed-nickel-with-bubble-glass-home-decorators-collection-vanity-lighting-28025-hbns-64_1000.jpg",
+   "sources": [
+    {
+     "name": "PennyCentral",
+     "url": "https://www.pennycentral.com/penny-list"
+    }
+   ],
+   "upc": "773546311182",
+   "upc_sources": [
+    "PennyCentral"
+   ],
+   "upc_verified": false,
+   "upc_alt": [],
+   "home_reports": 0,
+   "state_count": 1,
+   "receipt_verified": null,
+   "notes": "",
+   "store": "home_depot",
+   "id": "hd:1006354999",
    "price": 0.01
   },
   {
@@ -6173,20 +6245,16 @@
    "name": "17.63 in. 3-Light Black Flush Mount Ceiling Light with Opal Glass Globe Shades",
    "brand": "Monteaux Lighting",
    "model": null,
-   "retail": 79,
-   "internet_number": "329521100",
+   "retail": 79.0,
+   "internet_number": null,
    "reports": 1,
    "states": {
     "FL": 1
    },
    "first_reported": "2026-12-11",
    "last_seen": "2026-12-11",
-   "image": "https://images.thdstatic.com/productImages/e26ebc07-5e5a-45ab-9da2-b984be8ff1f5/svn/black-monteaux-lighting-flush-mount-ceiling-lights-b11613-bk-64_600.jpg",
+   "image": null,
    "sources": [
-    {
-     "name": "PennyCentral",
-     "url": "https://www.pennycentral.com/penny-list"
-    },
     {
      "name": "Penny Recon",
      "url": "https://www.pennyrecon.com/item/1011690479/"
@@ -6256,6 +6324,10 @@
     {
      "name": "PennyCentral",
      "url": "https://www.pennycentral.com/penny-list"
+    },
+    {
+     "name": "Penny Recon",
+     "url": "https://www.pennyrecon.com/item/1012440024/"
     }
    ],
    "upc": null,
@@ -6421,6 +6493,10 @@
     {
      "name": "PennyCentral",
      "url": "https://www.pennycentral.com/penny-list"
+    },
+    {
+     "name": "Penny Recon",
+     "url": "https://www.pennyrecon.com/item/1014356326/"
     }
    ],
    "upc": "634868952593",
@@ -6774,28 +6850,30 @@
    "price": 0.01
   },
   {
-   "sku": "503977",
-   "sku_display": "503-977",
-   "name": "Deluxe Riding Mower Cover",
-   "brand": "John Deere",
-   "model": null,
-   "retail": 87.45,
-   "internet_number": "100348777",
+   "sku": "412662",
+   "sku_display": "412-662",
+   "name": "Banbury Pivoting Double Post Toilet Paper Holder in Spot Resist Brushed Nickel",
+   "brand": "MOEN",
+   "model": "Y2608BN",
+   "retail": 24.98,
+   "internet_number": "100652596",
    "reports": 1,
    "states": {
-    "NC": 1
+    "NJ": 1
    },
    "first_reported": "2026-12-16",
    "last_seen": "2026-12-16",
-   "image": "https://images.thdstatic.com/productImages/a8306cee-380d-4e13-bbae-85ed55c09c43/svn/john-deere-lawn-mower-covers-93617-64_600.jpg",
+   "image": "https://images.thdstatic.com/productImages/724a2e05-e06c-4146-9f11-f1741048da0c/svn/spot-resist-brushed-nickel-moen-toilet-paper-holders-y2608bn-64_1000.jpg",
    "sources": [
     {
      "name": "PennyCentral",
      "url": "https://www.pennycentral.com/penny-list"
     }
    ],
-   "upc": null,
-   "upc_sources": [],
+   "upc": "034584012654",
+   "upc_sources": [
+    "PennyCentral"
+   ],
    "upc_verified": false,
    "upc_alt": [],
    "home_reports": 0,
@@ -6803,7 +6881,7 @@
    "receipt_verified": null,
    "notes": "",
    "store": "home_depot",
-   "id": "hd:503977",
+   "id": "hd:412662",
    "price": 0.01
   },
   {
