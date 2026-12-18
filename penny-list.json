@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "window_days": 30,
  "home_area": {
   "label": "Clarksville / Nashville",
@@ -44,9 +44,9 @@
  "stores": {
   "home_depot": {
    "name": "Home Depot",
-   "as_of": "2026-12-17",
-   "fetched": "2026-12-17",
-   "count": 158,
+   "as_of": "2026-12-18",
+   "fetched": "2026-12-18",
+   "count": 149,
    "sources": [
     {
      "name": "PennyCentral",
@@ -75,12 +75,13 @@
     }
    ],
    "note": "Lowe's has no official penny list; at Lowe's most 'penny' items ring up at 2¢.",
-   "stale": false
+   "stale": true,
+   "last_error": "2026-12-18: FetchError: ClearanceFinds guide: no monthly Lowe's penny list link found"
   },
   "dollar_general": {
    "name": "Dollar General",
    "as_of": "2026-12-15",
-   "fetched": "2026-12-17",
+   "fetched": "2026-12-18",
    "count": 183,
    "sources": [
     {
@@ -1338,46 +1339,6 @@
    "price": 0.01
   },
   {
-   "sku": "1007984718",
-   "sku_display": "1007-984-718",
-   "name": "Milwaukee 18 in. Red 4-Way Stretch Cut 3 Resistant Protective Arm Sleeves",
-   "brand": "Milwaukee",
-   "model": null,
-   "retail": 16.47,
-   "internet_number": null,
-   "reports": 8,
-   "states": {
-    "FL": 1,
-    "MA": 2,
-    "MS": 1,
-    "SC": 1,
-    "DE": 2,
-    "TX": 1
-   },
-   "first_reported": "2026-11-04",
-   "last_seen": "2026-11-17",
-   "image": null,
-   "sources": [
-    {
-     "name": "Penny Recon",
-     "url": "https://www.pennyrecon.com/item/1007984718/"
-    }
-   ],
-   "upc": "045242597536",
-   "upc_sources": [
-    "Penny Recon"
-   ],
-   "upc_verified": false,
-   "upc_alt": [],
-   "home_reports": 0,
-   "state_count": 6,
-   "receipt_verified": null,
-   "notes": "",
-   "store": "home_depot",
-   "id": "hd:1007984718",
-   "price": 0.01
-  },
-  {
    "sku": "1012951109",
    "sku_display": "1012-951-109",
    "name": "Medium Anti-Vibration Work Glove",
@@ -1880,44 +1841,6 @@
    "price": 0.01
   },
   {
-   "sku": "1015399905",
-   "sku_display": "1015-399-905",
-   "name": "Black Cut Level 1 Nitrile Dipped Gloves-L",
-   "brand": "Milwaukee",
-   "model": null,
-   "retail": 24.88,
-   "internet_number": null,
-   "reports": 5,
-   "states": {
-    "CO": 1,
-    "FL": 2,
-    "LA": 1,
-    "SC": 1
-   },
-   "first_reported": "2026-11-04",
-   "last_seen": "2026-11-17",
-   "image": null,
-   "sources": [
-    {
-     "name": "Penny Recon",
-     "url": "https://www.pennyrecon.com/item/1015399905/"
-    }
-   ],
-   "upc": "045242945207",
-   "upc_sources": [
-    "Penny Recon"
-   ],
-   "upc_verified": false,
-   "upc_alt": [],
-   "home_reports": 0,
-   "state_count": 4,
-   "receipt_verified": null,
-   "notes": "",
-   "store": "home_depot",
-   "id": "hd:1015399905",
-   "price": 0.01
-  },
-  {
    "sku": "735996",
    "sku_display": "735-996",
    "name": "36 in. Floating Shelf",
@@ -2136,44 +2059,6 @@
    "notes": "",
    "store": "home_depot",
    "id": "hd:1014778870",
-   "price": 0.01
-  },
-  {
-   "sku": "1015399906",
-   "sku_display": "1015-399-906",
-   "name": "Black Cut Level 1 Nitrile Dipped Gloves-XL",
-   "brand": "Milwaukee",
-   "model": null,
-   "retail": 24.88,
-   "internet_number": null,
-   "reports": 4,
-   "states": {
-    "TN": 1,
-    "FL": 1,
-    "NV": 1,
-    "CO": 1
-   },
-   "first_reported": "2026-11-04",
-   "last_seen": "2026-11-17",
-   "image": null,
-   "sources": [
-    {
-     "name": "Penny Recon",
-     "url": "https://www.pennyrecon.com/item/1015399906/"
-    }
-   ],
-   "upc": "045242945191",
-   "upc_sources": [
-    "Penny Recon"
-   ],
-   "upc_verified": false,
-   "upc_alt": [],
-   "home_reports": 1,
-   "state_count": 4,
-   "receipt_verified": null,
-   "notes": "",
-   "store": "home_depot",
-   "id": "hd:1015399906",
    "price": 0.01
   },
   {
@@ -2791,41 +2676,6 @@
    "notes": "",
    "store": "home_depot",
    "id": "hd:1001263564",
-   "price": 0.01
-  },
-  {
-   "sku": "1001685761",
-   "sku_display": "1001-685-761",
-   "name": "1-1/2 in. x 5 in. Nail Plate Bulk (100-Pack)",
-   "brand": "Halex",
-   "model": null,
-   "retail": 65.76,
-   "internet_number": null,
-   "reports": 2,
-   "states": {
-    "PA": 2
-   },
-   "first_reported": "2026-11-15",
-   "last_seen": "2026-11-17",
-   "image": null,
-   "sources": [
-    {
-     "name": "Penny Recon",
-     "url": "https://www.pennyrecon.com/item/1001685761/"
-    }
-   ],
-   "upc": "051411628512",
-   "upc_sources": [
-    "Penny Recon"
-   ],
-   "upc_verified": false,
-   "upc_alt": [],
-   "home_reports": 0,
-   "state_count": 1,
-   "receipt_verified": null,
-   "notes": "",
-   "store": "home_depot",
-   "id": "hd:1001685761",
    "price": 0.01
   },
   {
@@ -3574,42 +3424,6 @@
    "price": 0.01
   },
   {
-   "sku": "1011373998",
-   "sku_display": "1011-373-998",
-   "name": "Aiden 17.7 in. Matte Black Downrod Mount Fandelier 8-Step CCT Ceiling Fan with Integrated LED with Remote Included",
-   "brand": "Artika",
-   "model": null,
-   "retail": 129.0,
-   "internet_number": null,
-   "reports": 2,
-   "states": {
-    "ID": 1,
-    "CT": 1
-   },
-   "first_reported": "2026-11-03",
-   "last_seen": "2026-11-17",
-   "image": null,
-   "sources": [
-    {
-     "name": "Penny Recon",
-     "url": "https://www.pennyrecon.com/item/1011373998/"
-    }
-   ],
-   "upc": "846979045273",
-   "upc_sources": [
-    "Penny Recon"
-   ],
-   "upc_verified": false,
-   "upc_alt": [],
-   "home_reports": 0,
-   "state_count": 2,
-   "receipt_verified": null,
-   "notes": "",
-   "store": "home_depot",
-   "id": "hd:1011373998",
-   "price": 0.01
-  },
-  {
    "sku": "1011627706",
    "sku_display": "1011-627-706",
    "name": "Scalloped 1-5/8 in. (42 mm) Modern Gold T-Knob Cabinet Knob",
@@ -4093,39 +3907,6 @@
    "notes": "",
    "store": "home_depot",
    "id": "hd:1001848471",
-   "price": 0.01
-  },
-  {
-   "sku": "1001850634",
-   "sku_display": "1001-850-634",
-   "name": "Chicago 1-Piece 24 in L MDF Decorative Floating Shelf",
-   "brand": "Home Decorators Collection",
-   "model": null,
-   "retail": 33.48,
-   "internet_number": null,
-   "reports": 1,
-   "states": {
-    "PA": 1
-   },
-   "first_reported": "2026-11-17",
-   "last_seen": "2026-11-17",
-   "image": null,
-   "sources": [
-    {
-     "name": "Penny Recon",
-     "url": "https://www.pennyrecon.com/item/1001850634/"
-    }
-   ],
-   "upc": null,
-   "upc_sources": [],
-   "upc_verified": false,
-   "upc_alt": [],
-   "home_reports": 0,
-   "state_count": 1,
-   "receipt_verified": null,
-   "notes": "",
-   "store": "home_depot",
-   "id": "hd:1001850634",
    "price": 0.01
   },
   {
@@ -4687,39 +4468,6 @@
    "notes": "",
    "store": "home_depot",
    "id": "hd:1007316006",
-   "price": 0.01
-  },
-  {
-   "sku": "1007607449",
-   "sku_display": "1007-607-449",
-   "name": "10 oz. All Purpose Gloss White Spray Paint",
-   "brand": "HDX",
-   "model": null,
-   "retail": 2.88,
-   "internet_number": null,
-   "reports": 1,
-   "states": {
-    "FL": 1
-   },
-   "first_reported": "2026-11-17",
-   "last_seen": "2026-11-17",
-   "image": null,
-   "sources": [
-    {
-     "name": "Penny Recon",
-     "url": "https://www.pennyrecon.com/item/1007607449/"
-    }
-   ],
-   "upc": null,
-   "upc_sources": [],
-   "upc_verified": false,
-   "upc_alt": [],
-   "home_reports": 0,
-   "state_count": 1,
-   "receipt_verified": null,
-   "notes": "",
-   "store": "home_depot",
-   "id": "hd:1007607449",
    "price": 0.01
   },
   {
@@ -5581,39 +5329,6 @@
    "price": 0.01
   },
   {
-   "sku": "1015028835",
-   "sku_display": "1015-028-835",
-   "name": "Scale White 3 in. x 8.5 in. Matte Rectangle Ceramic Wall Tile (5.70 sq. ft. /Case)",
-   "brand": "Jeffrey Court",
-   "model": null,
-   "retail": 45.53,
-   "internet_number": null,
-   "reports": 1,
-   "states": {
-    "CO": 1
-   },
-   "first_reported": "2026-11-17",
-   "last_seen": "2026-11-17",
-   "image": null,
-   "sources": [
-    {
-     "name": "Penny Recon",
-     "url": "https://www.pennyrecon.com/item/1015028835/"
-    }
-   ],
-   "upc": null,
-   "upc_sources": [],
-   "upc_verified": false,
-   "upc_alt": [],
-   "home_reports": 0,
-   "state_count": 1,
-   "receipt_verified": null,
-   "notes": "",
-   "store": "home_depot",
-   "id": "hd:1015028835",
-   "price": 0.01
-  },
-  {
    "sku": "1015125935",
    "sku_display": "1015-125-935",
    "name": "50-Watt Equivalent PAR20 Dimmable Adjustable Beam Angle LED Light Bulb With Seletable White (1-Pack)",
@@ -5776,39 +5491,6 @@
    "notes": "",
    "store": "home_depot",
    "id": "hd:503977",
-   "price": 0.01
-  },
-  {
-   "sku": "735600",
-   "sku_display": "735-600",
-   "name": "24 in. L x 8 in. W Profile White Shelf",
-   "brand": "Home Decorators Collection",
-   "model": null,
-   "retail": 37.98,
-   "internet_number": null,
-   "reports": 1,
-   "states": {
-    "PA": 1
-   },
-   "first_reported": "2026-11-17",
-   "last_seen": "2026-11-17",
-   "image": null,
-   "sources": [
-    {
-     "name": "Penny Recon",
-     "url": "https://www.pennyrecon.com/item/735600/"
-    }
-   ],
-   "upc": null,
-   "upc_sources": [],
-   "upc_verified": false,
-   "upc_alt": [],
-   "home_reports": 0,
-   "state_count": 1,
-   "receipt_verified": null,
-   "notes": "",
-   "store": "home_depot",
-   "id": "hd:735600",
    "price": 0.01
   },
   {
