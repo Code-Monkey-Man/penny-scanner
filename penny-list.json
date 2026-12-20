@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "window_days": 30,
  "home_area": {
   "label": "Clarksville / Nashville",
@@ -44,9 +44,9 @@
  "stores": {
   "home_depot": {
    "name": "Home Depot",
-   "as_of": "2026-12-19",
-   "fetched": "2026-12-19",
-   "count": 143,
+   "as_of": "2026-12-20",
+   "fetched": "2026-12-20",
+   "count": 137,
    "sources": [
     {
      "name": "PennyCentral",
@@ -63,7 +63,7 @@
   "lowes": {
    "name": "Lowe's",
    "as_of": "2026-12-03",
-   "fetched": "2026-12-19",
+   "fetched": "2026-12-20",
    "count": 27,
    "sources": [
     {
@@ -80,7 +80,7 @@
   "dollar_general": {
    "name": "Dollar General",
    "as_of": "2026-12-22",
-   "fetched": "2026-12-19",
+   "fetched": "2026-12-20",
    "count": 613,
    "sources": [
     {
@@ -663,51 +663,6 @@
    "price": 0.01
   },
   {
-   "sku": "1015053805",
-   "sku_display": "1015-053-805",
-   "name": "5/8 in. dia. x 100 ft. Contractor Grade Garden Hose",
-   "brand": "Flexon",
-   "model": null,
-   "retail": 24.98,
-   "internet_number": null,
-   "reports": 21,
-   "states": {
-    "GA": 3,
-    "FL": 4,
-    "NY": 1,
-    "VA": 3,
-    "WA": 1,
-    "LA": 1,
-    "PA": 2,
-    "IL": 3,
-    "TN": 1,
-    "IN": 1,
-    "MD": 1
-   },
-   "first_reported": "2026-09-10",
-   "last_seen": "2026-11-19",
-   "image": null,
-   "sources": [
-    {
-     "name": "Penny Recon",
-     "url": "https://www.pennyrecon.com/item/1015053805/"
-    }
-   ],
-   "upc": "0044882106467",
-   "upc_sources": [
-    "Penny Recon"
-   ],
-   "upc_verified": false,
-   "upc_alt": [],
-   "home_reports": 1,
-   "state_count": 11,
-   "receipt_verified": null,
-   "notes": "",
-   "store": "home_depot",
-   "id": "hd:1015053805",
-   "price": 0.01
-  },
-  {
    "sku": "1014175343",
    "sku_display": "1014-175-343",
    "name": "Monaco Oak 22 MIL x 9.06 in. W x 48.03 in. L Click Lock Waterproof Vinyl Plank Flooring (21.15 sq. ft. /Case)",
@@ -794,50 +749,6 @@
    "notes": "",
    "store": "home_depot",
    "id": "hd:1004296682",
-   "price": 0.01
-  },
-  {
-   "sku": "527997",
-   "sku_display": "527-997",
-   "name": "Instant-Read Grill Thermometer",
-   "brand": "Weber",
-   "model": null,
-   "retail": 16.99,
-   "internet_number": null,
-   "reports": 14,
-   "states": {
-    "TX": 1,
-    "MS": 1,
-    "WA": 2,
-    "CA": 3,
-    "GA": 1,
-    "MO": 1,
-    "LA": 2,
-    "PA": 1,
-    "MI": 1,
-    "FL": 1
-   },
-   "first_reported": "2026-11-03",
-   "last_seen": "2026-11-19",
-   "image": null,
-   "sources": [
-    {
-     "name": "Penny Recon",
-     "url": "https://www.pennyrecon.com/item/527997/"
-    }
-   ],
-   "upc": "077924048395",
-   "upc_sources": [
-    "Penny Recon"
-   ],
-   "upc_verified": false,
-   "upc_alt": [],
-   "home_reports": 0,
-   "state_count": 10,
-   "receipt_verified": null,
-   "notes": "",
-   "store": "home_depot",
-   "id": "hd:527997",
    "price": 0.01
   },
   {
@@ -2588,78 +2499,6 @@
    "price": 0.01
   },
   {
-   "sku": "1002719695",
-   "sku_display": "1002-719-695",
-   "name": "Char-Griller Texas Trio 4-Burner Dual Fuel Grill with Smoker in Black",
-   "brand": "Char-Griller",
-   "model": null,
-   "retail": 665.0,
-   "internet_number": null,
-   "reports": 2,
-   "states": {
-    "TX": 1,
-    "VA": 1
-   },
-   "first_reported": "2026-11-15",
-   "last_seen": "2026-11-19",
-   "image": null,
-   "sources": [
-    {
-     "name": "Penny Recon",
-     "url": "https://www.pennyrecon.com/item/1002719695/"
-    }
-   ],
-   "upc": "789792030708",
-   "upc_sources": [
-    "Penny Recon"
-   ],
-   "upc_verified": false,
-   "upc_alt": [],
-   "home_reports": 0,
-   "state_count": 2,
-   "receipt_verified": null,
-   "notes": "",
-   "store": "home_depot",
-   "id": "hd:1002719695",
-   "price": 0.01
-  },
-  {
-   "sku": "1004043727",
-   "sku_display": "1004-043-727",
-   "name": "450VA 120-Volt 8-Outlet UPS Battery Backup",
-   "brand": "CyberPower",
-   "model": null,
-   "retail": 64.99,
-   "internet_number": null,
-   "reports": 2,
-   "states": {
-    "WA": 1,
-    "VA": 1
-   },
-   "first_reported": "2026-11-16",
-   "last_seen": "2026-11-19",
-   "image": null,
-   "sources": [
-    {
-     "name": "Penny Recon",
-     "url": "https://www.pennyrecon.com/item/1004043727/"
-    }
-   ],
-   "upc": "649532621330",
-   "upc_sources": [
-    "Penny Recon"
-   ],
-   "upc_verified": false,
-   "upc_alt": [],
-   "home_reports": 0,
-   "state_count": 2,
-   "receipt_verified": null,
-   "notes": "",
-   "store": "home_depot",
-   "id": "hd:1004043727",
-   "price": 0.01
-  },
-  {
    "sku": "1004153623",
    "sku_display": "1004-153-623",
    "name": "TRINITY Black Anthracite 5-Tier Steel Wire Shelving Unit (48 in. W x 72 in. H x 18 in. D)",
@@ -3189,42 +3028,6 @@
    "price": 0.01
   },
   {
-   "sku": "1009429109",
-   "sku_display": "1009-429-109",
-   "name": "Tonebridge Satin Nickel Single Cylinder Combo Pack with Square Rose",
-   "brand": "Defiant",
-   "model": null,
-   "retail": 35.47,
-   "internet_number": null,
-   "reports": 2,
-   "states": {
-    "TN": 1,
-    "MD": 1
-   },
-   "first_reported": "2026-11-10",
-   "last_seen": "2026-11-19",
-   "image": null,
-   "sources": [
-    {
-     "name": "Penny Recon",
-     "url": "https://www.pennyrecon.com/item/1009429109/"
-    }
-   ],
-   "upc": "050134008472",
-   "upc_sources": [
-    "Penny Recon"
-   ],
-   "upc_verified": false,
-   "upc_alt": [],
-   "home_reports": 1,
-   "state_count": 2,
-   "receipt_verified": null,
-   "notes": "",
-   "store": "home_depot",
-   "id": "hd:1009429109",
-   "price": 0.01
-  },
-  {
    "sku": "1009599161",
    "sku_display": "1009-599-161",
    "name": "Genesis Grill 300 Series Rust-Resistant Griddle Insert",
@@ -3542,42 +3345,6 @@
    "notes": "",
    "store": "home_depot",
    "id": "hd:633453",
-   "price": 0.01
-  },
-  {
-   "sku": "735567",
-   "sku_display": "735-567",
-   "name": "24 in. L x 8 in. W Profile Espresso Shelf",
-   "brand": "Home Decorators Collection",
-   "model": null,
-   "retail": 37.98,
-   "internet_number": null,
-   "reports": 2,
-   "states": {
-    "PA": 1,
-    "CT": 1
-   },
-   "first_reported": "2026-11-17",
-   "last_seen": "2026-11-19",
-   "image": null,
-   "sources": [
-    {
-     "name": "Penny Recon",
-     "url": "https://www.pennyrecon.com/item/735567/"
-    }
-   ],
-   "upc": "048037860488",
-   "upc_sources": [
-    "Penny Recon"
-   ],
-   "upc_verified": false,
-   "upc_alt": [],
-   "home_reports": 0,
-   "state_count": 2,
-   "receipt_verified": null,
-   "notes": "",
-   "store": "home_depot",
-   "id": "hd:735567",
    "price": 0.01
   },
   {
