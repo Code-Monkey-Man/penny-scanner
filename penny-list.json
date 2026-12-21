@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "window_days": 30,
  "home_area": {
   "label": "Clarksville / Nashville",
@@ -44,9 +44,9 @@
  "stores": {
   "home_depot": {
    "name": "Home Depot",
-   "as_of": "2026-12-20",
-   "fetched": "2026-12-20",
-   "count": 137,
+   "as_of": "2026-12-21",
+   "fetched": "2026-12-21",
+   "count": 136,
    "sources": [
     {
      "name": "PennyCentral",
@@ -63,14 +63,14 @@
   "lowes": {
    "name": "Lowe's",
    "as_of": "2026-12-03",
-   "fetched": "2026-12-20",
-   "count": 27,
+   "fetched": "2026-12-21",
+   "count": 47,
    "sources": [
     {
      "name": "ClearanceFinds Lowe's penny list",
      "url": "https://clearancefinds.com/alerts/lowes-penny-list-december-2026/",
      "date": "2026-12-03",
-     "items": 27,
+     "items": 47,
      "coverage": null
     }
    ],
@@ -80,7 +80,7 @@
   "dollar_general": {
    "name": "Dollar General",
    "as_of": "2026-12-22",
-   "fetched": "2026-12-20",
+   "fetched": "2026-12-21",
    "count": 613,
    "sources": [
     {
@@ -109,7 +109,7 @@
    "name": "ClearanceFinds Lowe's penny list",
    "url": "https://clearancefinds.com/alerts/lowes-penny-list-december-2026/",
    "date": "2026-12-03",
-   "items": 27,
+   "items": 47,
    "coverage": null,
    "store": "lowes"
   },
@@ -3028,42 +3028,6 @@
    "price": 0.01
   },
   {
-   "sku": "1009599161",
-   "sku_display": "1009-599-161",
-   "name": "Genesis Grill 300 Series Rust-Resistant Griddle Insert",
-   "brand": "Weber",
-   "model": null,
-   "retail": 269.99,
-   "internet_number": null,
-   "reports": 2,
-   "states": {
-    "TX": 1,
-    "OH": 1
-   },
-   "first_reported": "2026-11-07",
-   "last_seen": "2026-11-20",
-   "image": null,
-   "sources": [
-    {
-     "name": "Penny Recon",
-     "url": "https://www.pennyrecon.com/item/1009599161/"
-    }
-   ],
-   "upc": "077924193750",
-   "upc_sources": [
-    "Penny Recon"
-   ],
-   "upc_verified": false,
-   "upc_alt": [],
-   "home_reports": 0,
-   "state_count": 2,
-   "receipt_verified": null,
-   "notes": "",
-   "store": "home_depot",
-   "id": "hd:1009599161",
-   "price": 0.01
-  },
-  {
    "sku": "1010073920",
    "sku_display": "1010-073-920",
    "name": "PACKOUT 22 in. Modular 3-Drawer Multi Drawer Tool Box with Metal Reinforced Corners and 50 lbs. Capacity",
@@ -5279,9 +5243,9 @@
    "price": 0.04,
    "retail": null,
    "first_reported": "2026-12-01",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-20",
    "listed": "2026-12-03",
-   "reports": 39,
+   "reports": 55,
    "states": {},
    "state_count": 0,
    "home_reports": 0,
@@ -5317,9 +5281,9 @@
    "price": 0.02,
    "retail": null,
    "first_reported": "2026-12-01",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-18",
    "listed": "2026-12-03",
-   "reports": 9,
+   "reports": 13,
    "states": {},
    "state_count": 0,
    "home_reports": 0,
@@ -5328,6 +5292,47 @@
     "Hoover, AL (#620)"
    ],
    "image": "https://clearancefinds.com/alerts/lowes-penny-list-december-2026/images/50078724.webp",
+   "user_reported": false,
+   "sources": [
+    {
+     "name": "ClearanceFinds Lowe's penny list (published 2026-12-03)",
+     "url": "https://clearancefinds.com/alerts/lowes-penny-list-december-2026/",
+     "date": "2026-12-03"
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "store": "lowes",
+   "id": "lw:1289865",
+   "sku": "1289865",
+   "sku_display": "1289865",
+   "name": "0.1875-in Braided Nylon Rope (By-the-Foot)",
+   "model": "AC1190R",
+   "upc": null,
+   "category": "Tools & hardware",
+   "price": 0.06,
+   "retail": null,
+   "first_reported": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "listed": "2026-12-03",
+   "reports": 9,
+   "states": {},
+   "state_count": 0,
+   "home_reports": 0,
+   "home_stores": [],
+   "all_stores": [
+    "Bowie, MD (#452)",
+    "Carson City, NV (#1024)",
+    "E. Plano, TX (#505)",
+    "Lindale, TX (#1965)",
+    "Mckinney, TX (#2825)",
+    "Norwood, OH (#1585)",
+    "Tilton, NH (#2610)",
+    "Toms River, NJ (#1608)",
+    "W. Philadelphia, PA (#2378)"
+   ],
+   "image": "https://clearancefinds.com/alerts/lowes-penny-list-december-2026/images/1000759894.webp",
    "user_reported": false,
    "sources": [
     {
@@ -5350,9 +5355,9 @@
    "price": 0.02,
    "retail": null,
    "first_reported": "2026-12-02",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-20",
    "listed": "2026-12-03",
-   "reports": 3,
+   "reports": 4,
    "states": {},
    "state_count": 0,
    "home_reports": 0,
@@ -5383,9 +5388,9 @@
    "price": 0.02,
    "retail": null,
    "first_reported": "2026-12-04",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-18",
    "listed": "2026-12-03",
-   "reports": 3,
+   "reports": 4,
    "states": {},
    "state_count": 0,
    "home_reports": 0,
@@ -5394,6 +5399,308 @@
     "Marlboro, NJ (#1567)"
    ],
    "image": "https://clearancefinds.com/alerts/lowes-penny-list-december-2026/images/1001325492.webp",
+   "user_reported": false,
+   "sources": [
+    {
+     "name": "ClearanceFinds Lowe's penny list (published 2026-12-03)",
+     "url": "https://clearancefinds.com/alerts/lowes-penny-list-december-2026/",
+     "date": "2026-12-03"
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "store": "lowes",
+   "id": "lw:4980592",
+   "sku": "4980592",
+   "sku_display": "4980592",
+   "name": "RELIABILT 1/2-in x 5-1/4-in x 8-ft Craftsman Primed Finger Jointed Pine 431 Baseboard Moulding",
+   "model": "1692480",
+   "upc": null,
+   "category": "Home & furniture",
+   "price": 0.02,
+   "retail": null,
+   "first_reported": "2026-12-04",
+   "last_seen": "2026-12-18",
+   "listed": "2026-12-03",
+   "reports": 4,
+   "states": {},
+   "state_count": 0,
+   "home_reports": 0,
+   "home_stores": [],
+   "all_stores": [
+    "Farmville, VA (#2810)"
+   ],
+   "image": "https://clearancefinds.com/alerts/lowes-penny-list-december-2026/images/5013107479.webp",
+   "user_reported": false,
+   "sources": [
+    {
+     "name": "ClearanceFinds Lowe's penny list (published 2026-12-03)",
+     "url": "https://clearancefinds.com/alerts/lowes-penny-list-december-2026/",
+     "date": "2026-12-03"
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "store": "lowes",
+   "id": "lw:5052227",
+   "sku": "5052227",
+   "sku_display": "5052227",
+   "name": "Sta-Green Slow Release 20-lb 4000-sq ft 16-0-10 Natural All Purpose Lawn Fertilizer",
+   "model": "904820",
+   "upc": null,
+   "category": "Lawn, garden & outdoor",
+   "price": 0.02,
+   "retail": null,
+   "first_reported": "2026-12-04",
+   "last_seen": "2026-12-18",
+   "listed": "2026-12-03",
+   "reports": 4,
+   "states": {},
+   "state_count": 0,
+   "home_reports": 0,
+   "home_stores": [],
+   "all_stores": [
+    "Gadsden, AL (#1640)"
+   ],
+   "image": "https://clearancefinds.com/alerts/lowes-penny-list-december-2026/images/5019534423.webp",
+   "user_reported": false,
+   "sources": [
+    {
+     "name": "ClearanceFinds Lowe's penny list (published 2026-12-03)",
+     "url": "https://clearancefinds.com/alerts/lowes-penny-list-december-2026/",
+     "date": "2026-12-03"
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "store": "lowes",
+   "id": "lw:5622902",
+   "sku": "5622902",
+   "sku_display": "5622902",
+   "name": "BRINKS COMMERCIAL Commercial Satin Stainless Steel Hanging Storage/Utility hook 125-lb Capacity",
+   "model": "BC40119",
+   "upc": null,
+   "category": "Storage & organization",
+   "price": 0.02,
+   "retail": null,
+   "first_reported": "2026-12-04",
+   "last_seen": "2026-12-18",
+   "listed": "2026-12-03",
+   "reports": 4,
+   "states": {},
+   "state_count": 0,
+   "home_reports": 0,
+   "home_stores": [],
+   "all_stores": [
+    "Collierville, TN (#2543)",
+    "S. Asheville, NC (#2201)"
+   ],
+   "image": "https://clearancefinds.com/alerts/lowes-penny-list-december-2026/images/5014633611.webp",
+   "user_reported": false,
+   "sources": [
+    {
+     "name": "ClearanceFinds Lowe's penny list (published 2026-12-03)",
+     "url": "https://clearancefinds.com/alerts/lowes-penny-list-december-2026/",
+     "date": "2026-12-03"
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "store": "lowes",
+   "id": "lw:645220",
+   "sku": "645220",
+   "sku_display": "645220",
+   "name": "SmartStraps Seat back organizer for Car",
+   "model": "4093",
+   "upc": null,
+   "category": "Storage & organization",
+   "price": 0.02,
+   "retail": null,
+   "first_reported": "2026-12-04",
+   "last_seen": "2026-12-18",
+   "listed": "2026-12-03",
+   "reports": 4,
+   "states": {},
+   "state_count": 0,
+   "home_reports": 0,
+   "home_stores": [],
+   "all_stores": [
+    "Collierville, TN (#2543)"
+   ],
+   "image": "https://clearancefinds.com/alerts/lowes-penny-list-december-2026/images/5000085899.webp",
+   "user_reported": false,
+   "sources": [
+    {
+     "name": "ClearanceFinds Lowe's penny list (published 2026-12-03)",
+     "url": "https://clearancefinds.com/alerts/lowes-penny-list-december-2026/",
+     "date": "2026-12-03"
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "store": "lowes",
+   "id": "lw:828487",
+   "sku": "828487",
+   "sku_display": "828487",
+   "name": "NeatHeat 3-in Slip-On Baseboard Heater Inside corner",
+   "model": "IC90 30/07 BW",
+   "upc": null,
+   "category": "Heating, cooling & filters",
+   "price": 0.02,
+   "retail": null,
+   "first_reported": "2026-12-06",
+   "last_seen": "2026-12-20",
+   "listed": "2026-12-03",
+   "reports": 4,
+   "states": {},
+   "state_count": 0,
+   "home_reports": 0,
+   "home_stores": [],
+   "all_stores": [
+    "West St. Paul, MN (#2313)"
+   ],
+   "image": "https://clearancefinds.com/alerts/lowes-penny-list-december-2026/images/1000194361.webp",
+   "user_reported": false,
+   "sources": [
+    {
+     "name": "ClearanceFinds Lowe's penny list (published 2026-12-03)",
+     "url": "https://clearancefinds.com/alerts/lowes-penny-list-december-2026/",
+     "date": "2026-12-03"
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "store": "lowes",
+   "id": "lw:828488",
+   "sku": "828488",
+   "sku_display": "828488",
+   "name": "NeatHeat 3-in Slip-On Baseboard Heater Outside corner",
+   "model": "OC90 30/07 BW",
+   "upc": null,
+   "category": "Heating, cooling & filters",
+   "price": 0.02,
+   "retail": null,
+   "first_reported": "2026-12-06",
+   "last_seen": "2026-12-20",
+   "listed": "2026-12-03",
+   "reports": 4,
+   "states": {},
+   "state_count": 0,
+   "home_reports": 0,
+   "home_stores": [],
+   "all_stores": [
+    "S. Reading, PA (#1717)"
+   ],
+   "image": "https://clearancefinds.com/alerts/lowes-penny-list-december-2026/images/1000194363.webp",
+   "user_reported": false,
+   "sources": [
+    {
+     "name": "ClearanceFinds Lowe's penny list (published 2026-12-03)",
+     "url": "https://clearancefinds.com/alerts/lowes-penny-list-december-2026/",
+     "date": "2026-12-03"
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "store": "lowes",
+   "id": "lw:1097103",
+   "sku": "1097103",
+   "sku_display": "1097103",
+   "name": "Statuario Crema Bullnose 3-in x 12-in Polished Porcelain Marble Look Floor and, Wall Tile ( 0.234-sq ft / Piece )",
+   "model": "LW21041101",
+   "upc": null,
+   "category": "Flooring & tile",
+   "price": 0.02,
+   "retail": null,
+   "first_reported": "2026-12-20",
+   "last_seen": "2026-12-20",
+   "listed": "2026-12-03",
+   "reports": 3,
+   "states": {},
+   "state_count": 0,
+   "home_reports": 0,
+   "home_stores": [],
+   "all_stores": [
+    "E. Plano, TX (#505)",
+    "East Peoria, IL (#1193)",
+    "Garland, TX (#611)"
+   ],
+   "image": "https://clearancefinds.com/alerts/lowes-penny-list-december-2026/images/5013799489.webp",
+   "user_reported": false,
+   "sources": [
+    {
+     "name": "ClearanceFinds Lowe's penny list (published 2026-12-03)",
+     "url": "https://clearancefinds.com/alerts/lowes-penny-list-december-2026/",
+     "date": "2026-12-03"
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "store": "lowes",
+   "id": "lw:1223171",
+   "sku": "1223171",
+   "sku_display": "1223171",
+   "name": "Deckorators Pre-Assembled 6-ft x 36-in Textured white Aluminum Deck Stair Rail Kit Hardware Included",
+   "model": "346955",
+   "upc": null,
+   "category": "Decking & railing",
+   "price": 0.02,
+   "retail": null,
+   "first_reported": "2026-12-11",
+   "last_seen": "2026-12-18",
+   "listed": "2026-12-03",
+   "reports": 3,
+   "states": {},
+   "state_count": 0,
+   "home_reports": 0,
+   "home_stores": [],
+   "all_stores": [
+    "Lewisburg, WV (#2507)"
+   ],
+   "image": "https://clearancefinds.com/alerts/lowes-penny-list-december-2026/images/1000796276.webp",
+   "user_reported": false,
+   "sources": [
+    {
+     "name": "ClearanceFinds Lowe's penny list (published 2026-12-03)",
+     "url": "https://clearancefinds.com/alerts/lowes-penny-list-december-2026/",
+     "date": "2026-12-03"
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "store": "lowes",
+   "id": "lw:1289871",
+   "sku": "1289871",
+   "sku_display": "1289871",
+   "name": "0.375-in Twisted Polypropylene Rope (By-the-Foot)",
+   "model": "AC1186R",
+   "upc": null,
+   "category": "Tools & hardware",
+   "price": 0.06,
+   "retail": null,
+   "first_reported": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "listed": "2026-12-03",
+   "reports": 3,
+   "states": {},
+   "state_count": 0,
+   "home_reports": 0,
+   "home_stores": [],
+   "all_stores": [
+    "E. Virginia Beach, VA (#1546)",
+    "Fayetteville, GA (#686)",
+    "Rosedale, NY (#2664)"
+   ],
+   "image": "https://clearancefinds.com/alerts/lowes-penny-list-december-2026/images/1000760488.webp",
    "user_reported": false,
    "sources": [
     {
@@ -5439,17 +5746,17 @@
   },
   {
    "store": "lowes",
-   "id": "lw:5622902",
-   "sku": "5622902",
-   "sku_display": "5622902",
-   "name": "BRINKS COMMERCIAL Commercial Satin Stainless Steel Hanging Storage/Utility hook 125-lb Capacity",
-   "model": "BC40119",
+   "id": "lw:4872790",
+   "sku": "4872790",
+   "sku_display": "4872790",
+   "name": "Project Source 11-in L x 6-in Dia Traditional Steel Lamp harp",
+   "model": "LPH12HOSB",
    "upc": null,
-   "category": "Storage & organization",
+   "category": "Electrical & lighting",
    "price": 0.02,
    "retail": null,
    "first_reported": "2026-12-04",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-18",
    "listed": "2026-12-03",
    "reports": 3,
    "states": {},
@@ -5457,10 +5764,9 @@
    "home_reports": 0,
    "home_stores": [],
    "all_stores": [
-    "Collierville, TN (#2543)",
-    "S. Asheville, NC (#2201)"
+    "S. Morgantown, WV (#1671)"
    ],
-   "image": "https://clearancefinds.com/alerts/lowes-penny-list-december-2026/images/5014633611.webp",
+   "image": "https://clearancefinds.com/alerts/lowes-penny-list-december-2026/images/5005544365.webp",
    "user_reported": false,
    "sources": [
     {
@@ -5473,27 +5779,27 @@
   },
   {
    "store": "lowes",
-   "id": "lw:645220",
-   "sku": "645220",
-   "sku_display": "645220",
-   "name": "SmartStraps Seat back organizer for Car",
-   "model": "4093",
+   "id": "lw:1348636",
+   "sku": "1348636",
+   "sku_display": "1348636",
+   "name": "Satori Ikon Mica 12-in x 24-in Matte Porcelain Subway Floor and Wall Tile ( 1.94-sq ft / Piece )",
+   "model": "1001-0159-0",
    "upc": null,
-   "category": "Storage & organization",
+   "category": "Flooring & tile",
    "price": 0.02,
    "retail": null,
-   "first_reported": "2026-12-04",
-   "last_seen": "2026-12-11",
+   "first_reported": "2026-12-02",
+   "last_seen": "2026-12-20",
    "listed": "2026-12-03",
-   "reports": 3,
+   "reports": 2,
    "states": {},
    "state_count": 0,
    "home_reports": 0,
    "home_stores": [],
    "all_stores": [
-    "Collierville, TN (#2543)"
+    "Lacamas Lake, WA (#2954)"
    ],
-   "image": "https://clearancefinds.com/alerts/lowes-penny-list-december-2026/images/5000085899.webp",
+   "image": "https://clearancefinds.com/alerts/lowes-penny-list-december-2026/images/1001043540.webp",
    "user_reported": false,
    "sources": [
     {
@@ -5573,17 +5879,17 @@
   },
   {
    "store": "lowes",
-   "id": "lw:4872790",
-   "sku": "4872790",
-   "sku_display": "4872790",
-   "name": "Project Source 11-in L x 6-in Dia Traditional Steel Lamp harp",
-   "model": "LPH12HOSB",
+   "id": "lw:5081759",
+   "sku": "5081759",
+   "sku_display": "5081759",
+   "name": "Satori Aurora Ash 8-in x 10-in Matte Porcelain Terrazzo Hexagon Floor and Wall Tile ( 0.44-sq ft / Piece )",
+   "model": "1001-0385-0",
    "upc": null,
-   "category": "Electrical & lighting",
+   "category": "Flooring & tile",
    "price": 0.02,
    "retail": null,
-   "first_reported": "2026-12-04",
-   "last_seen": "2026-12-11",
+   "first_reported": "2026-12-02",
+   "last_seen": "2026-12-20",
    "listed": "2026-12-03",
    "reports": 2,
    "states": {},
@@ -5591,9 +5897,9 @@
    "home_reports": 0,
    "home_stores": [],
    "all_stores": [
-    "S. Morgantown, WV (#1671)"
+    "Madisonville, KY (#16)"
    ],
-   "image": "https://clearancefinds.com/alerts/lowes-penny-list-december-2026/images/5005544365.webp",
+   "image": "https://clearancefinds.com/alerts/lowes-penny-list-december-2026/images/5013606443.webp",
    "user_reported": false,
    "sources": [
     {
@@ -5606,17 +5912,17 @@
   },
   {
    "store": "lowes",
-   "id": "lw:4980592",
-   "sku": "4980592",
-   "sku_display": "4980592",
-   "name": "RELIABILT 1/2-in x 5-1/4-in x 8-ft Craftsman Primed Finger Jointed Pine 431 Baseboard Moulding",
-   "model": "1692480",
+   "id": "lw:5094048",
+   "sku": "5094048",
+   "sku_display": "5094048",
+   "name": "Marina Grey Bullnose 3-in x 12-in Polished Porcelain Marble Look Floor and, Wall Tile ( 0.234-sq ft / Piece )",
+   "model": "LW21030204",
    "upc": null,
-   "category": "Home & furniture",
+   "category": "Flooring & tile",
    "price": 0.02,
    "retail": null,
-   "first_reported": "2026-12-04",
-   "last_seen": "2026-12-11",
+   "first_reported": "2026-12-20",
+   "last_seen": "2026-12-20",
    "listed": "2026-12-03",
    "reports": 2,
    "states": {},
@@ -5624,42 +5930,10 @@
    "home_reports": 0,
    "home_stores": [],
    "all_stores": [
-    "Farmville, VA (#2810)"
+    "Lake Wales, FL (#2240)",
+    "Patchogue, NY (#2731)"
    ],
-   "image": "https://clearancefinds.com/alerts/lowes-penny-list-december-2026/images/5013107479.webp",
-   "user_reported": false,
-   "sources": [
-    {
-     "name": "ClearanceFinds Lowe's penny list (published 2026-12-03)",
-     "url": "https://clearancefinds.com/alerts/lowes-penny-list-december-2026/",
-     "date": "2026-12-03"
-    }
-   ],
-   "notes": ""
-  },
-  {
-   "store": "lowes",
-   "id": "lw:5052227",
-   "sku": "5052227",
-   "sku_display": "5052227",
-   "name": "Sta-Green Slow Release 20-lb 4000-sq ft 16-0-10 Natural All Purpose Lawn Fertilizer",
-   "model": "904820",
-   "upc": null,
-   "category": "Lawn, garden & outdoor",
-   "price": 0.02,
-   "retail": null,
-   "first_reported": "2026-12-04",
-   "last_seen": "2026-12-11",
-   "listed": "2026-12-03",
-   "reports": 2,
-   "states": {},
-   "state_count": 0,
-   "home_reports": 0,
-   "home_stores": [],
-   "all_stores": [
-    "Gadsden, AL (#1640)"
-   ],
-   "image": "https://clearancefinds.com/alerts/lowes-penny-list-december-2026/images/5019534423.webp",
+   "image": "https://clearancefinds.com/alerts/lowes-penny-list-december-2026/images/5013849409.webp",
    "user_reported": false,
    "sources": [
     {
@@ -5705,17 +5979,17 @@
   },
   {
    "store": "lowes",
-   "id": "lw:828487",
-   "sku": "828487",
-   "sku_display": "828487",
-   "name": "NeatHeat 3-in Slip-On Baseboard Heater Inside corner",
-   "model": "IC90 30/07 BW",
+   "id": "lw:828483",
+   "sku": "828483",
+   "sku_display": "828483",
+   "name": "6-ft Slip-On Baseboard Heater Front cover",
+   "model": "FC 30/07-06 BW",
    "upc": null,
    "category": "Heating, cooling & filters",
    "price": 0.02,
    "retail": null,
-   "first_reported": "2026-12-06",
-   "last_seen": "2026-12-13",
+   "first_reported": "2026-12-16",
+   "last_seen": "2026-12-18",
    "listed": "2026-12-03",
    "reports": 2,
    "states": {},
@@ -5723,9 +5997,9 @@
    "home_reports": 0,
    "home_stores": [],
    "all_stores": [
-    "West St. Paul, MN (#2313)"
+    "Grand Forks, ND (#1896)"
    ],
-   "image": "https://clearancefinds.com/alerts/lowes-penny-list-december-2026/images/1000194361.webp",
+   "image": "https://clearancefinds.com/alerts/lowes-penny-list-december-2026/images/1000194353.webp",
    "user_reported": false,
    "sources": [
     {
@@ -5738,17 +6012,17 @@
   },
   {
    "store": "lowes",
-   "id": "lw:828488",
-   "sku": "828488",
-   "sku_display": "828488",
-   "name": "NeatHeat 3-in Slip-On Baseboard Heater Outside corner",
-   "model": "OC90 30/07 BW",
+   "id": "lw:828486",
+   "sku": "828486",
+   "sku_display": "828486",
+   "name": "10-in Slip-On Baseboard Heater Left end cap",
+   "model": "LEC 30/07  BW",
    "upc": null,
    "category": "Heating, cooling & filters",
    "price": 0.02,
    "retail": null,
-   "first_reported": "2026-12-06",
-   "last_seen": "2026-12-13",
+   "first_reported": "2026-12-16",
+   "last_seen": "2026-12-18",
    "listed": "2026-12-03",
    "reports": 2,
    "states": {},
@@ -5756,9 +6030,9 @@
    "home_reports": 0,
    "home_stores": [],
    "all_stores": [
-    "S. Reading, PA (#1717)"
+    "Grand Forks, ND (#1896)"
    ],
-   "image": "https://clearancefinds.com/alerts/lowes-penny-list-december-2026/images/1000194363.webp",
+   "image": "https://clearancefinds.com/alerts/lowes-penny-list-december-2026/images/1000194359.webp",
    "user_reported": false,
    "sources": [
     {
@@ -5771,17 +6045,17 @@
   },
   {
    "store": "lowes",
-   "id": "lw:1223171",
-   "sku": "1223171",
-   "sku_display": "1223171",
-   "name": "Deckorators Pre-Assembled 6-ft x 36-in Textured white Aluminum Deck Stair Rail Kit Hardware Included",
-   "model": "346955",
+   "id": "lw:1289824",
+   "sku": "1289824",
+   "sku_display": "1289824",
+   "name": "0.1563-in Braided Nylon Rope (By-the-Foot)",
+   "model": "AC1153R",
    "upc": null,
-   "category": "Decking & railing",
-   "price": 0.02,
+   "category": "Tools & hardware",
+   "price": 0.03,
    "retail": null,
-   "first_reported": "2026-12-11",
-   "last_seen": "2026-12-11",
+   "first_reported": "2026-12-19",
+   "last_seen": "2026-12-19",
    "listed": "2026-12-03",
    "reports": 1,
    "states": {},
@@ -5789,9 +6063,9 @@
    "home_reports": 0,
    "home_stores": [],
    "all_stores": [
-    "Lewisburg, WV (#2507)"
+    "Monroeville, PA (#1660)"
    ],
-   "image": "https://clearancefinds.com/alerts/lowes-penny-list-december-2026/images/1000796276.webp",
+   "image": "https://clearancefinds.com/alerts/lowes-penny-list-december-2026/images/1000764376.webp",
    "user_reported": false,
    "sources": [
     {
@@ -5804,17 +6078,17 @@
   },
   {
    "store": "lowes",
-   "id": "lw:1348636",
-   "sku": "1348636",
-   "sku_display": "1348636",
-   "name": "Satori Ikon Mica 12-in x 24-in Matte Porcelain Subway Floor and Wall Tile ( 1.94-sq ft / Piece )",
-   "model": "1001-0159-0",
+   "id": "lw:1338766",
+   "sku": "1338766",
+   "sku_display": "1338766",
+   "name": "Pensacola Brown 6-in x 36-in Glazed Porcelain Wood Look Plank Floor and, Wall Tile ( 1.43-sq ft / Piece )",
+   "model": "1101671",
    "upc": null,
    "category": "Flooring & tile",
    "price": 0.02,
    "retail": null,
-   "first_reported": "2026-12-02",
-   "last_seen": "2026-12-02",
+   "first_reported": "2026-12-20",
+   "last_seen": "2026-12-20",
    "listed": "2026-12-03",
    "reports": 1,
    "states": {},
@@ -5822,9 +6096,9 @@
    "home_reports": 0,
    "home_stores": [],
    "all_stores": [
-    "Lacamas Lake, WA (#2954)"
+    "Gloucester, VA (#1723)"
    ],
-   "image": "https://clearancefinds.com/alerts/lowes-penny-list-december-2026/images/1001043540.webp",
+   "image": "https://clearancefinds.com/alerts/lowes-penny-list-december-2026/images/1000878240.webp",
    "user_reported": false,
    "sources": [
     {
@@ -5903,6 +6177,39 @@
   },
   {
    "store": "lowes",
+   "id": "lw:139374",
+   "sku": "139374",
+   "sku_display": "139374",
+   "name": "Z Bar 0.4375-in x 120-in x 1-in Galvanized steel Z Flashing",
+   "model": "5651600120",
+   "upc": null,
+   "category": "Building supplies & millwork",
+   "price": 0.02,
+   "retail": null,
+   "first_reported": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "listed": "2026-12-03",
+   "reports": 1,
+   "states": {},
+   "state_count": 0,
+   "home_reports": 0,
+   "home_stores": [],
+   "all_stores": [
+    "Overland Park, KS (#3379)"
+   ],
+   "image": "https://clearancefinds.com/alerts/lowes-penny-list-december-2026/images/3050779.webp",
+   "user_reported": false,
+   "sources": [
+    {
+     "name": "ClearanceFinds Lowe's penny list (published 2026-12-03)",
+     "url": "https://clearancefinds.com/alerts/lowes-penny-list-december-2026/",
+     "date": "2026-12-03"
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "store": "lowes",
    "id": "lw:139594",
    "sku": "139594",
    "sku_display": "139594",
@@ -5924,6 +6231,138 @@
     "Augusta, ME (#2265)"
    ],
    "image": "https://clearancefinds.com/alerts/lowes-penny-list-december-2026/images/1214627.webp",
+   "user_reported": false,
+   "sources": [
+    {
+     "name": "ClearanceFinds Lowe's penny list (published 2026-12-03)",
+     "url": "https://clearancefinds.com/alerts/lowes-penny-list-december-2026/",
+     "date": "2026-12-03"
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "store": "lowes",
+   "id": "lw:1421788",
+   "sku": "1421788",
+   "sku_display": "1421788",
+   "name": "Endless Ivory 3-in x 12-in Matte Porcelain Floor and, Wall Tile ( 0.22-sq ft / Piece )",
+   "model": "1101899",
+   "upc": null,
+   "category": "Flooring & tile",
+   "price": 0.02,
+   "retail": null,
+   "first_reported": "2026-12-20",
+   "last_seen": "2026-12-20",
+   "listed": "2026-12-03",
+   "reports": 1,
+   "states": {},
+   "state_count": 0,
+   "home_reports": 0,
+   "home_stores": [],
+   "all_stores": [
+    "Farmville, VA (#2810)"
+   ],
+   "image": "https://clearancefinds.com/alerts/lowes-penny-list-december-2026/images/1001039510.webp",
+   "user_reported": false,
+   "sources": [
+    {
+     "name": "ClearanceFinds Lowe's penny list (published 2026-12-03)",
+     "url": "https://clearancefinds.com/alerts/lowes-penny-list-december-2026/",
+     "date": "2026-12-03"
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "store": "lowes",
+   "id": "lw:143679",
+   "sku": "143679",
+   "sku_display": "143679",
+   "name": "5-1/4-in L x 15/32-in T Radius corner Baseboard Moulding Block Unfinished 618",
+   "model": "MN3206185",
+   "upc": null,
+   "category": "Building supplies & millwork",
+   "price": 0.05,
+   "retail": null,
+   "first_reported": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "listed": "2026-12-03",
+   "reports": 1,
+   "states": {},
+   "state_count": 0,
+   "home_reports": 0,
+   "home_stores": [],
+   "all_stores": [
+    "Grand Junction, CO (#1554)"
+   ],
+   "image": "https://clearancefinds.com/alerts/lowes-penny-list-december-2026/images/1000255451.webp",
+   "user_reported": false,
+   "sources": [
+    {
+     "name": "ClearanceFinds Lowe's penny list (published 2026-12-03)",
+     "url": "https://clearancefinds.com/alerts/lowes-penny-list-december-2026/",
+     "date": "2026-12-03"
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "store": "lowes",
+   "id": "lw:1499927",
+   "sku": "1499927",
+   "sku_display": "1499927",
+   "name": "Grab and Go Classic White Plastic Post connector",
+   "model": "387435",
+   "upc": null,
+   "category": "Decking & railing",
+   "price": 0.02,
+   "retail": null,
+   "first_reported": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "listed": "2026-12-03",
+   "reports": 1,
+   "states": {},
+   "state_count": 0,
+   "home_reports": 0,
+   "home_stores": [],
+   "all_stores": [
+    "Silverdale, WA (#2746)"
+   ],
+   "image": "https://clearancefinds.com/alerts/lowes-penny-list-december-2026/images/1001712932.webp",
+   "user_reported": false,
+   "sources": [
+    {
+     "name": "ClearanceFinds Lowe's penny list (published 2026-12-03)",
+     "url": "https://clearancefinds.com/alerts/lowes-penny-list-december-2026/",
+     "date": "2026-12-03"
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "store": "lowes",
+   "id": "lw:1558220",
+   "sku": "1558220",
+   "sku_display": "1558220",
+   "name": "Palisade Grigio 12-in x 24-in Polished Porcelain Marble Look Floor and, Wall Tile ( 1.94-sq ft / Piece )",
+   "model": "1001-0250-0",
+   "upc": null,
+   "category": "Flooring & tile",
+   "price": 0.02,
+   "retail": null,
+   "first_reported": "2026-12-20",
+   "last_seen": "2026-12-20",
+   "listed": "2026-12-03",
+   "reports": 1,
+   "states": {},
+   "state_count": 0,
+   "home_reports": 0,
+   "home_stores": [],
+   "all_stores": [
+    "Sumter, SC (#626)"
+   ],
+   "image": "https://clearancefinds.com/alerts/lowes-penny-list-december-2026/images/1001857654.webp",
    "user_reported": false,
    "sources": [
     {
@@ -5969,6 +6408,39 @@
   },
   {
    "store": "lowes",
+   "id": "lw:18182",
+   "sku": "18182",
+   "sku_display": "18182",
+   "name": "1-in x 8-ft Paper-faced metal 90 degree Corner Bead",
+   "model": "00751361005424",
+   "upc": null,
+   "category": "Building supplies & millwork",
+   "price": 0.02,
+   "retail": null,
+   "first_reported": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "listed": "2026-12-03",
+   "reports": 1,
+   "states": {},
+   "state_count": 0,
+   "home_reports": 0,
+   "home_stores": [],
+   "all_stores": [
+    "Edinburg, TX (#2485)"
+   ],
+   "image": "https://clearancefinds.com/alerts/lowes-penny-list-december-2026/images/1000066789.webp",
+   "user_reported": false,
+   "sources": [
+    {
+     "name": "ClearanceFinds Lowe's penny list (published 2026-12-03)",
+     "url": "https://clearancefinds.com/alerts/lowes-penny-list-december-2026/",
+     "date": "2026-12-03"
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "store": "lowes",
    "id": "lw:2133276",
    "sku": "2133276",
    "sku_display": "2133276",
@@ -5990,6 +6462,39 @@
     "Coral Springs, FL (#704)"
    ],
    "image": "https://clearancefinds.com/alerts/lowes-penny-list-december-2026/images/1001862010.webp",
+   "user_reported": false,
+   "sources": [
+    {
+     "name": "ClearanceFinds Lowe's penny list (published 2026-12-03)",
+     "url": "https://clearancefinds.com/alerts/lowes-penny-list-december-2026/",
+     "date": "2026-12-03"
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "store": "lowes",
+   "id": "lw:2240503",
+   "sku": "2240503",
+   "sku_display": "2240503",
+   "name": "Torin Gray 12-in x 24-in Polished Porcelain Marble Look Floor and, Wall Tile ( 1.93-sq ft / Piece )",
+   "model": "JJ-TLL032LWS0206",
+   "upc": null,
+   "category": "Flooring & tile",
+   "price": 0.02,
+   "retail": null,
+   "first_reported": "2026-12-20",
+   "last_seen": "2026-12-20",
+   "listed": "2026-12-03",
+   "reports": 1,
+   "states": {},
+   "state_count": 0,
+   "home_reports": 0,
+   "home_stores": [],
+   "all_stores": [
+    "E. Lincoln County, NC (#2636)"
+   ],
+   "image": "https://clearancefinds.com/alerts/lowes-penny-list-december-2026/images/1002635676.webp",
    "user_reported": false,
    "sources": [
     {
@@ -6068,17 +6573,17 @@
   },
   {
    "store": "lowes",
-   "id": "lw:5081759",
-   "sku": "5081759",
-   "sku_display": "5081759",
-   "name": "Satori Aurora Ash 8-in x 10-in Matte Porcelain Terrazzo Hexagon Floor and Wall Tile ( 0.44-sq ft / Piece )",
-   "model": "1001-0385-0",
+   "id": "lw:5081763",
+   "sku": "5081763",
+   "sku_display": "5081763",
+   "name": "Regent Statuario 6-in x 12-in Polished Porcelain Marble Look Floor and, Wall Tile ( 0.47-sq ft / Piece )",
+   "model": "1001-0381-0",
    "upc": null,
    "category": "Flooring & tile",
    "price": 0.02,
    "retail": null,
-   "first_reported": "2026-12-02",
-   "last_seen": "2026-12-02",
+   "first_reported": "2026-12-20",
+   "last_seen": "2026-12-20",
    "listed": "2026-12-03",
    "reports": 1,
    "states": {},
@@ -6086,9 +6591,141 @@
    "home_reports": 0,
    "home_stores": [],
    "all_stores": [
-    "Madisonville, KY (#16)"
+    "Brooklyn, NY (#1674)"
    ],
-   "image": "https://clearancefinds.com/alerts/lowes-penny-list-december-2026/images/5013606443.webp",
+   "image": "https://clearancefinds.com/alerts/lowes-penny-list-december-2026/images/5013606461.webp",
+   "user_reported": false,
+   "sources": [
+    {
+     "name": "ClearanceFinds Lowe's penny list (published 2026-12-03)",
+     "url": "https://clearancefinds.com/alerts/lowes-penny-list-december-2026/",
+     "date": "2026-12-03"
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "store": "lowes",
+   "id": "lw:5092091",
+   "sku": "5092091",
+   "sku_display": "5092091",
+   "name": "Danish Limestone Gray 12-in x 12-in Matte Porcelain Mosaic Floor and, Wall Tile ( 0.96-sq ft / Piece )",
+   "model": "1103690",
+   "upc": null,
+   "category": "Flooring & tile",
+   "price": 0.02,
+   "retail": null,
+   "first_reported": "2026-12-20",
+   "last_seen": "2026-12-20",
+   "listed": "2026-12-03",
+   "reports": 1,
+   "states": {},
+   "state_count": 0,
+   "home_reports": 0,
+   "home_stores": [],
+   "all_stores": [
+    "Reno, NV (#321)"
+   ],
+   "image": "https://clearancefinds.com/alerts/lowes-penny-list-december-2026/images/5013596149.webp",
+   "user_reported": false,
+   "sources": [
+    {
+     "name": "ClearanceFinds Lowe's penny list (published 2026-12-03)",
+     "url": "https://clearancefinds.com/alerts/lowes-penny-list-december-2026/",
+     "date": "2026-12-03"
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "store": "lowes",
+   "id": "lw:5092100",
+   "sku": "5092100",
+   "sku_display": "5092100",
+   "name": "Breccia 12-in x 24-in Polished Porcelain Floor and, Wall Tile ( 1.93-sq ft / Piece )",
+   "model": "5092100",
+   "upc": null,
+   "category": "Flooring & tile",
+   "price": 0.02,
+   "retail": null,
+   "first_reported": "2026-12-20",
+   "last_seen": "2026-12-20",
+   "listed": "2026-12-03",
+   "reports": 1,
+   "states": {},
+   "state_count": 0,
+   "home_reports": 0,
+   "home_stores": [],
+   "all_stores": [
+    "N.E. Greensboro, NC (#2771)"
+   ],
+   "image": "https://clearancefinds.com/alerts/lowes-penny-list-december-2026/images/5016328375.webp",
+   "user_reported": false,
+   "sources": [
+    {
+     "name": "ClearanceFinds Lowe's penny list (published 2026-12-03)",
+     "url": "https://clearancefinds.com/alerts/lowes-penny-list-december-2026/",
+     "date": "2026-12-03"
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "store": "lowes",
+   "id": "lw:5094046",
+   "sku": "5094046",
+   "sku_display": "5094046",
+   "name": "Taupe Agate Bullnose 3-in x 12-in Polished Porcelain Marble Look Floor and, Wall Tile ( 0.234-sq ft / Piece )",
+   "model": "LW21030203",
+   "upc": null,
+   "category": "Flooring & tile",
+   "price": 0.02,
+   "retail": null,
+   "first_reported": "2026-12-20",
+   "last_seen": "2026-12-20",
+   "listed": "2026-12-03",
+   "reports": 1,
+   "states": {},
+   "state_count": 0,
+   "home_reports": 0,
+   "home_stores": [],
+   "all_stores": [
+    "S.E. Aurora, CO (#1730)"
+   ],
+   "image": "https://clearancefinds.com/alerts/lowes-penny-list-december-2026/images/5013849419.webp",
+   "user_reported": false,
+   "sources": [
+    {
+     "name": "ClearanceFinds Lowe's penny list (published 2026-12-03)",
+     "url": "https://clearancefinds.com/alerts/lowes-penny-list-december-2026/",
+     "date": "2026-12-03"
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "store": "lowes",
+   "id": "lw:683102",
+   "sku": "683102",
+   "sku_display": "683102",
+   "name": "Sovereign Stone Pearl 6-in x 12-in Glazed Porcelain Floor and, Wall Tile ( 0.49-sq ft / Piece )",
+   "model": "0683102",
+   "upc": null,
+   "category": "Flooring & tile",
+   "price": 0.02,
+   "retail": null,
+   "first_reported": "2026-12-20",
+   "last_seen": "2026-12-20",
+   "listed": "2026-12-03",
+   "reports": 1,
+   "states": {},
+   "state_count": 0,
+   "home_reports": 0,
+   "home_stores": [],
+   "all_stores": [
+    "Lincolnton, NC (#700)"
+   ],
+   "image": "https://clearancefinds.com/alerts/lowes-penny-list-december-2026/images/50449962.webp",
    "user_reported": false,
    "sources": [
     {
