@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "window_days": 30,
  "home_area": {
   "label": "Clarksville / Nashville",
@@ -44,9 +44,9 @@
  "stores": {
   "home_depot": {
    "name": "Home Depot",
-   "as_of": "2026-12-22",
-   "fetched": "2026-12-22",
-   "count": 135,
+   "as_of": "2026-12-23",
+   "fetched": "2026-12-23",
+   "count": 132,
    "sources": [
     {
      "name": "PennyCentral",
@@ -63,7 +63,7 @@
   "lowes": {
    "name": "Lowe's",
    "as_of": "2026-12-03",
-   "fetched": "2026-12-21",
+   "fetched": "2026-12-23",
    "count": 47,
    "sources": [
     {
@@ -75,15 +75,20 @@
     }
    ],
    "note": "Lowe's has no official penny list; at Lowe's most 'penny' items ring up at 2¢.",
-   "stale": true,
-   "last_error": "2026-12-22: FetchError: ClearanceFinds guide: no monthly Lowe's penny list link found"
+   "stale": false
   },
   "dollar_general": {
    "name": "Dollar General",
-   "as_of": "2026-12-22",
-   "fetched": "2026-12-22",
-   "count": 676,
+   "as_of": "2026-12-23",
+   "fetched": "2026-12-23",
+   "count": 797,
    "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23",
+     "items": 191
+    },
     {
      "name": "Penny General list 2026-12-22",
      "url": "https://pennygeneral.net/lists/2026-12-22",
@@ -113,6 +118,13 @@
    "items": 47,
    "coverage": null,
    "store": "lowes"
+  },
+  {
+   "name": "Penny General list 2026-12-23",
+   "url": "https://pennygeneral.net/lists/2026-12-23",
+   "date": "2026-12-23",
+   "items": 191,
+   "store": "dollar_general"
   },
   {
    "name": "Penny General list 2026-12-22",
@@ -614,53 +626,6 @@
    "notes": "",
    "store": "home_depot",
    "id": "hd:277533",
-   "price": 0.01
-  },
-  {
-   "sku": "155180",
-   "sku_display": "155-180",
-   "name": "8 ft. 6-Outlet Surge Protector with 45 Degree Flat Angle Plug, Black",
-   "brand": "Commercial Electric",
-   "model": null,
-   "retail": 14.99,
-   "internet_number": null,
-   "reports": 29,
-   "states": {
-    "FL": 7,
-    "NY": 4,
-    "OH": 2,
-    "AK": 2,
-    "TX": 3,
-    "CO": 1,
-    "IA": 1,
-    "NJ": 2,
-    "KS": 1,
-    "NM": 1,
-    "MD": 1,
-    "CA": 1,
-    "IN": 1,
-    "NH": 1,
-    "NC": 1
-   },
-   "first_reported": "2026-11-05",
-   "last_seen": "2026-11-22",
-   "image": null,
-   "sources": [
-    {
-     "name": "Penny Recon",
-     "url": "https://www.pennyrecon.com/item/155180/"
-    }
-   ],
-   "upc": null,
-   "upc_sources": [],
-   "upc_verified": false,
-   "upc_alt": [],
-   "home_reports": 0,
-   "state_count": 15,
-   "receipt_verified": null,
-   "notes": "",
-   "store": "home_depot",
-   "id": "hd:155180",
    "price": 0.01
   },
   {
@@ -3906,39 +3871,6 @@
    "price": 0.01
   },
   {
-   "sku": "1006710224",
-   "sku_display": "1006-710-224",
-   "name": "T-Post Pulsating Sprinkler",
-   "brand": "Melnor",
-   "model": null,
-   "retail": 8.48,
-   "internet_number": null,
-   "reports": 1,
-   "states": {
-    "IL": 1
-   },
-   "first_reported": "2026-11-22",
-   "last_seen": "2026-11-22",
-   "image": null,
-   "sources": [
-    {
-     "name": "Penny Recon",
-     "url": "https://www.pennyrecon.com/item/1006710224/"
-    }
-   ],
-   "upc": null,
-   "upc_sources": [],
-   "upc_verified": false,
-   "upc_alt": [],
-   "home_reports": 0,
-   "state_count": 1,
-   "receipt_verified": null,
-   "notes": "",
-   "store": "home_depot",
-   "id": "hd:1006710224",
-   "price": 0.01
-  },
-  {
    "sku": "1007316006",
    "sku_display": "1007-316-006",
    "name": "Havenridge 23.2 in. 3-Light Espresso Bronze Hardwired Outdoor Wall Light Lantern Sconce with Clear Glass (1-Pack)",
@@ -4698,39 +4630,6 @@
    "price": 0.01
   },
   {
-   "sku": "1014585143",
-   "sku_display": "1014-585-143",
-   "name": "13 in 1 Multi Tool",
-   "brand": "Anvil",
-   "model": null,
-   "retail": 9.19,
-   "internet_number": null,
-   "reports": 1,
-   "states": {
-    "NY": 1
-   },
-   "first_reported": "2026-11-22",
-   "last_seen": "2026-11-22",
-   "image": null,
-   "sources": [
-    {
-     "name": "Penny Recon",
-     "url": "https://www.pennyrecon.com/item/1014585143/"
-    }
-   ],
-   "upc": null,
-   "upc_sources": [],
-   "upc_verified": false,
-   "upc_alt": [],
-   "home_reports": 0,
-   "state_count": 1,
-   "receipt_verified": null,
-   "notes": "",
-   "store": "home_depot",
-   "id": "hd:1014585143",
-   "price": 0.01
-  },
-  {
    "sku": "1014630066",
    "sku_display": "1014-630-066",
    "name": "Original Equipment 3-in-1 Blade for 21 in. Walk-Behind Lawn Mowers with a Bow-Tie Center Hole OE# 942-0741",
@@ -5069,9 +4968,7 @@
    "retail": 0.0,
    "internet_number": null,
    "reports": 0,
-   "states": {
-    "NJ": 1
-   },
+   "states": {},
    "first_reported": "2026-11-12",
    "last_seen": "2026-11-23",
    "image": null,
@@ -5086,7 +4983,7 @@
    "upc_verified": false,
    "upc_alt": [],
    "home_reports": 0,
-   "state_count": 1,
+   "state_count": 0,
    "receipt_verified": null,
    "notes": "",
    "store": "home_depot",
@@ -6736,16 +6633,23 @@
   },
   {
    "store": "dollar_general",
-   "name": "Clear Eyes Redness Eye Relief Lubricant Eye Drops, 0.5 oz",
-   "aka": [],
+   "name": "Clear Eyes Redness Relief 0.5 oz",
+   "aka": [
+    "Clear Eyes Redness Eye Relief Lubricant Eye Drops, 0.5 oz"
+   ],
    "upc": "678112254156",
    "sku": "00611701",
    "price": 0.01,
    "retail": null,
    "first_reported": "2026-12-22",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "image": "https://s7d1.scene7.com/is/image/dolgen/dg-00611701-1",
    "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    },
     {
      "name": "Penny General list 2026-12-22",
      "url": "https://pennygeneral.net/lists/2026-12-22",
@@ -6760,7 +6664,31 @@
   },
   {
    "store": "dollar_general",
-   "name": "Jolly Rancher Gummies Very Berry 3.4 oz",
+   "name": "Clear Eyes Itch Relief 0.5 oz",
+   "aka": [],
+   "upc": "678112659203",
+   "sku": "00611801",
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "image": "https://s7d1.scene7.com/is/image/dolgen/dg-00611801-1",
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:678112659203",
+   "sku_display": "00611801",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "Jolly Rancher Gummies Very Berry, 3.4 oz",
    "aka": [
     "Jolly Rancher Very Berry Gummies, 3.4 oz"
    ],
@@ -6769,9 +6697,14 @@
    "price": 0.01,
    "retail": null,
    "first_reported": "2026-12-22",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "image": "https://pennypinchinmom.com/wp-content/uploads/2026/12/Jolly-Rancher-Gummies-Very-Berry-3.4-oz.png",
    "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    },
     {
      "name": "Penny General list 2026-12-22",
      "url": "https://pennygeneral.net/lists/2026-12-22",
@@ -6810,8 +6743,9 @@
   },
   {
    "store": "dollar_general",
-   "name": "Shaq-A-Licious Original Gummies, 6.2 oz",
+   "name": "Shaq-A-Licious XL Gummies Original, 6.2 oz",
    "aka": [
+    "Shaq-A-Licious Original Gummies, 6.2 oz",
     "Shaq-A-Licious XL Gummies Original Flavor 6.2 oz"
    ],
    "upc": "010700703651",
@@ -6819,9 +6753,14 @@
    "price": 0.01,
    "retail": null,
    "first_reported": "2026-12-22",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "image": "https://pics.walgreens.com/prodimg/672933/450.jpg",
    "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    },
     {
      "name": "Penny General list 2026-12-22",
      "url": "https://pennygeneral.net/lists/2026-12-22",
@@ -6836,7 +6775,7 @@
   },
   {
    "store": "dollar_general",
-   "name": "Jolly Rancher Gummies Original Fruit 3.7 oz",
+   "name": "Jolly Rancher Gummies Original Fruit, 3.7 oz",
    "aka": [
     "Jolly Rancher Gummies, 3.7 oz"
    ],
@@ -6845,9 +6784,14 @@
    "price": 0.01,
    "retail": null,
    "first_reported": "2026-12-22",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "image": "https://pennypinchinmom.com/wp-content/uploads/2026/12/Jolly-Rancher-Gummies-Original-Fruit-3.7-oz.png",
    "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    },
     {
      "name": "Penny General list 2026-12-22",
      "url": "https://pennygeneral.net/lists/2026-12-22",
@@ -6910,16 +6854,47 @@
   },
   {
    "store": "dollar_general",
-   "name": "Lucky Charms Berry Swirl Cereal, 10.9 oz",
+   "name": "Hawaiian Punch Pineapple 128oz",
    "aka": [],
+   "upc": "014800008388",
+   "sku": null,
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "image": null,
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:014800008388",
+   "sku_display": "",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "Lucky Charms Berry Charms 10.9 oz",
+   "aka": [
+    "Lucky Charms Berry Swirl Cereal, 10.9 oz"
+   ],
    "upc": "016000209299",
    "sku": null,
    "price": 0.01,
    "retail": null,
    "first_reported": "2026-12-22",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "image": "https://i5.walmartimages.com/asr/cc4271a5-9910-403b-b847-55723e294338.c3170594719a1a5fffe4ca31127667b3.jpeg?odnHeight=450&odnWidth=450&odnBg=ffffff",
    "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    },
     {
      "name": "Penny General list 2026-12-22",
      "url": "https://pennygeneral.net/lists/2026-12-22",
@@ -6934,16 +6909,23 @@
   },
   {
    "store": "dollar_general",
-   "name": "Trick Marshmallows Trix Cereal, 9.9 oz",
-   "aka": [],
+   "name": "Trix Marshmallow 9.9 oz",
+   "aka": [
+    "Trick Marshmallows Trix Cereal, 9.9 oz"
+   ],
    "upc": "016000220386",
    "sku": null,
    "price": 0.01,
    "retail": null,
    "first_reported": "2026-12-22",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "image": null,
    "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    },
     {
      "name": "Penny General list 2026-12-22",
      "url": "https://pennygeneral.net/lists/2026-12-22",
@@ -6958,16 +6940,23 @@
   },
   {
    "store": "dollar_general",
-   "name": "Bluey Cereal, 12 oz",
-   "aka": [],
+   "name": "General Mills Bluey Cereal 12 oz",
+   "aka": [
+    "Bluey Cereal, 12 oz"
+   ],
    "upc": "016000227835",
    "sku": null,
    "price": 0.01,
    "retail": null,
    "first_reported": "2026-12-22",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "image": "https://i5.walmartimages.com/asr/70a87471-0238-4a5e-bc9e-3824c25aeefe.cfa24d6a4943c4609955f25b7e91cc13.png?odnHeight=450&odnWidth=450&odnBg=ffffff",
    "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    },
     {
      "name": "Penny General list 2026-12-22",
      "url": "https://pennygeneral.net/lists/2026-12-22",
@@ -6982,16 +6971,23 @@
   },
   {
    "store": "dollar_general",
-   "name": "Lucky Charms Rainbow Sprinkles Cereal, 10.9 oz",
-   "aka": [],
+   "name": "Lucky Charms Rainbow Sprinkles 10.9 oz",
+   "aka": [
+    "Lucky Charms Rainbow Sprinkles Cereal, 10.9 oz"
+   ],
    "upc": "016000228450",
    "sku": null,
    "price": 0.01,
    "retail": null,
    "first_reported": "2026-12-22",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "image": null,
    "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    },
     {
      "name": "Penny General list 2026-12-22",
      "url": "https://pennygeneral.net/lists/2026-12-22",
@@ -7006,16 +7002,47 @@
   },
   {
    "store": "dollar_general",
-   "name": "Aveeno Baby Daily Moisture Body Wash & Shampoo, Oat Extract, 8 fl oz",
+   "name": "Alka-Seltzer Plus Day/Night Liqui-Gels 20 ct",
    "aka": [],
+   "upc": "016500555315",
+   "sku": null,
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "image": "https://i5.walmartimages.com/asr/68b78a20-e4b9-4f97-8386-91f3768c2676.a03aa42cd426794eecb280731946f334.jpeg?odnHeight=450&odnWidth=450&odnBg=ffffff",
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:016500555315",
+   "sku_display": "",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "Aveeno Baby Wash & Shampoo 8 oz",
+   "aka": [
+    "Aveeno Baby Daily Moisture Body Wash & Shampoo, Oat Extract, 8 fl oz"
+   ],
    "upc": "381370036654",
    "sku": "02020742",
    "price": 0.01,
    "retail": null,
    "first_reported": "2026-12-22",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "image": "https://s7d1.scene7.com/is/image/dolgen/dg-05339401-1",
    "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    },
     {
      "name": "Penny General list 2026-12-22",
      "url": "https://pennygeneral.net/lists/2026-12-22",
@@ -7030,16 +7057,93 @@
   },
   {
    "store": "dollar_general",
-   "name": "Twizzlers Pull ‘N’ Peel Cherry 4.2 oz",
+   "name": "Fun Pops Assorted Freezer Pops 24ct",
+   "aka": [],
+   "upc": "071041202401",
+   "sku": "02083803",
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "image": "https://s7d1.scene7.com/is/image/dolgen/dg-02083803-1",
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:071041202401",
+   "sku_display": "02083803",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "Kraft Mac & Cheese Jalapeño 7.25 oz",
+   "aka": [],
+   "upc": "021000083985",
+   "sku": null,
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "image": "https://target.scene7.com/is/image/Target/GUEST_da23af98-9bea-4198-be44-ce7350e3cb70?wid=1000&hei=1000",
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:021000083985",
+   "sku_display": "",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "DG Health Mucus & Sinus PE 60 ct",
+   "aka": [],
+   "upc": "023513817309",
+   "sku": null,
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "image": null,
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:023513817309",
+   "sku_display": "",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "Twizzlers Pull 'N' Peel Cherry, 4.2 oz",
    "aka": [],
    "upc": "034000006397",
    "sku": null,
    "price": 0.01,
    "retail": null,
    "first_reported": "2026-12-22",
-   "last_seen": "2026-12-22",
-   "image": "https://pennypinchinmom.com/wp-content/uploads/2026/12/Twizzlers-Pull-N-Peel-Cherry-4.2-oz.png",
+   "last_seen": "2026-12-23",
+   "image": "https://tshop.r10s.com/b81/e67/2e79/8c96/d0fb/fc2a/cadf/1170e79e1854ab3a295add.jpg?_ex=512x512",
    "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    },
     {
      "name": "Penny General list 2026-12-22",
      "url": "https://pennygeneral.net/lists/2026-12-22",
@@ -7054,18 +7158,23 @@
   },
   {
    "store": "dollar_general",
-   "name": "Hershey’s Almond Giant Bar, 7.37 oz",
+   "name": "Hershey's Milk Chocolate With Almonds Giant Bar, 7.37 oz",
    "aka": [
-    "Hershey’s Milk Chocolate with Almonds Giant Bar 7.37 oz"
+    "Hershey’s Almond Giant Bar, 7.37 oz"
    ],
    "upc": "034000191482",
    "sku": null,
    "price": 0.01,
    "retail": null,
    "first_reported": "2026-12-22",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "image": "https://pics.walgreens.com/prodimg/653481/450.jpg",
    "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    },
     {
      "name": "Penny General list 2026-12-22",
      "url": "https://pennygeneral.net/lists/2026-12-22",
@@ -7080,7 +7189,7 @@
   },
   {
    "store": "dollar_general",
-   "name": "Kit Kat Milk Chocolate Wafer Snack Size 4.41 oz",
+   "name": "Kit Kat Milk Chocolate Wafer Snack Size, 4.41 oz",
    "aka": [
     "Kit Kat Snack Size, 4.4 oz"
    ],
@@ -7089,9 +7198,14 @@
    "price": 0.01,
    "retail": null,
    "first_reported": "2026-12-22",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "image": "https://pennypinchinmom.com/wp-content/uploads/2026/12/Kit-Kat-Milk-Chocolate-Wafer-Snack-Size-4.41-oz.png",
    "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    },
     {
      "name": "Penny General list 2026-12-22",
      "url": "https://pennygeneral.net/lists/2026-12-22",
@@ -7106,16 +7220,23 @@
   },
   {
    "store": "dollar_general",
-   "name": "Hershey’s SUP Bark, 6 oz",
-   "aka": [],
+   "name": "Hershey's Bark, Milk Chocolate with Almonds & Salted Pretzels, 6 oz",
+   "aka": [
+    "Hershey’s SUP Bark, 6 oz"
+   ],
    "upc": "034000454683",
    "sku": null,
    "price": 0.01,
    "retail": null,
    "first_reported": "2026-12-22",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "image": null,
    "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    },
     {
      "name": "Penny General list 2026-12-22",
      "url": "https://pennygeneral.net/lists/2026-12-22",
@@ -7130,16 +7251,23 @@
   },
   {
    "store": "dollar_general",
-   "name": "DG Health Variety Pack E-Lyte Powder, 6 ct",
-   "aka": [],
+   "name": "DG Health Electrolyte Powder 6 ct",
+   "aka": [
+    "DG Health Variety Pack E-Lyte Powder, 6 ct"
+   ],
    "upc": "037600114226",
    "sku": null,
    "price": 0.01,
    "retail": null,
    "first_reported": "2026-12-22",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "image": null,
    "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    },
     {
      "name": "Penny General list 2026-12-22",
      "url": "https://pennygeneral.net/lists/2026-12-22",
@@ -7178,6 +7306,30 @@
   },
   {
    "store": "dollar_general",
+   "name": "Knorr Fried Rice Side Meal Chicken 2.6 oz",
+   "aka": [],
+   "upc": "041000009396",
+   "sku": null,
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "image": "https://target.scene7.com/is/image/Target/GUEST_daf088fc-b0a1-497b-850f-90db7a5e58a5?wid=1000&hei=1000",
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:041000009396",
+   "sku_display": "",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
    "name": "Nasacort 24HR Allergy Nasal Spray, 0.37 oz",
    "aka": [],
    "upc": "041116758035",
@@ -7202,16 +7354,261 @@
   },
   {
    "store": "dollar_general",
-   "name": "DG Health Vitamin C Drops, 30 ct",
+   "name": "Nasacort 30 Day 0.37 oz",
+   "aka": [],
+   "upc": "041167580035",
+   "sku": null,
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "image": "https://pics.walgreens.com/prodimg/497196/450.jpg",
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:041167580035",
+   "sku_display": "",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "Kool-Aid Sours Cherry Bomb 16oz",
+   "aka": [],
+   "upc": "043000096680",
+   "sku": null,
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "image": null,
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:043000096680",
+   "sku_display": "",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "SunnyD Tangy Original 128oz",
+   "aka": [],
+   "upc": "050200500022",
+   "sku": null,
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "image": null,
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:050200500022",
+   "sku_display": "",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "Ben's Original Fried Rice Cup 2.4 oz",
+   "aka": [],
+   "upc": "054800426119",
+   "sku": null,
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "image": "https://target.scene7.com/is/image/Target/GUEST_10e95d40-4a46-4a33-aad9-29e6e5d2c52c?wid=1000&hei=1000",
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:054800426119",
+   "sku_display": "",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "Ben's Original Jasmine Rice Cup 2.2 oz",
+   "aka": [],
+   "upc": "054800426133",
+   "sku": null,
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "image": "https://target.scene7.com/is/image/Target/GUEST_07c04b53-db09-454d-aaf2-69391a9f4c4c?wid=1000&hei=1000",
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:054800426133",
+   "sku_display": "",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "Jolly Rancher Freeze Pops/Bars 10ct",
+   "aka": [],
+   "upc": "072392632916",
+   "sku": "05954501",
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "image": "https://s7d1.scene7.com/is/image/dolgen/dg-05954501-1",
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:072392632916",
+   "sku_display": "05954501",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "Warheads Freeze Pops 10ct",
+   "aka": [],
+   "upc": "072392659913",
+   "sku": "05955301",
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "image": "https://s7d1.scene7.com/is/image/dolgen/dg-05955301-1",
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:072392659913",
+   "sku_display": "05955301",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "Dr Pepper Freezer Bars 18ct",
+   "aka": [],
+   "upc": "064331740127",
+   "sku": null,
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "image": null,
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:064331740127",
+   "sku_display": "",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "Trolli Frozen Gummi Ice Pops Cherry Lemon 10 ct",
+   "aka": [],
+   "upc": "070640025466",
+   "sku": null,
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "image": null,
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:070640025466",
+   "sku_display": "",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "Sour Punch / Fun Pops Freeze Pops 24ct – (TFG: \"Original\"; PPM: \"Tropical Blends\")",
+   "aka": [],
+   "upc": "071041589748",
+   "sku": null,
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "image": null,
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:071041589748",
+   "sku_display": "",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "DG Health Vitamin C Drops 30 ct",
    "aka": [],
    "upc": "072084069006",
    "sku": null,
    "price": 0.01,
    "retail": null,
    "first_reported": "2026-12-22",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "image": null,
    "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    },
     {
      "name": "Penny General list 2026-12-22",
      "url": "https://pennygeneral.net/lists/2026-12-22",
@@ -7220,6 +7617,126 @@
    ],
    "source_count": 1,
    "id": "dg:072084069006",
+   "sku_display": "",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "Raid Fly Stick 1ct — (listed )",
+   "aka": [],
+   "upc": "072477986002",
+   "sku": null,
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "image": "https://media.officedepot.com/images/t_extralarge%2Cf_auto/products/436157/436157_o01/1.jpg",
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:072477986002",
+   "sku_display": "",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "Raid Fly Ribbon 10ct — (listed )",
+   "aka": [],
+   "upc": "072477986019",
+   "sku": null,
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "image": "https://pics.walgreens.com/prodimg/607090/450.jpg",
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:072477986019",
+   "sku_display": "",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "Clover Valley Wild Caught Alaskan Pink Salmon 14.75 oz",
+   "aka": [],
+   "upc": "074027721538",
+   "sku": null,
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "image": null,
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:074027721538",
+   "sku_display": "",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "Bristol Ham Canned 16 oz",
+   "aka": [],
+   "upc": "075069002005",
+   "sku": null,
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "image": "https://i5.walmartimages.com/asr/a741542e-9af2-4884-8e13-2c931eeb07c4_1.1c126a17b9994934c2b860dffef88143.jpeg?odnHeight=450&odnWidth=450&odnBg=ffffff",
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:075069002005",
+   "sku_display": "",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "Bristol Canned Ham Hickory 16 oz",
+   "aka": [],
+   "upc": "075069154223",
+   "sku": null,
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "image": null,
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:075069154223",
    "sku_display": "",
    "notes": "",
    "home_reports": 0
@@ -7274,16 +7791,95 @@
   },
   {
    "store": "dollar_general",
-   "name": "Golden Crisp Cereal, 14.75 oz",
+   "name": "Jack Link's Chili With Beans 15 oz",
    "aka": [],
+   "upc": "079228453004",
+   "sku": null,
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "image": null,
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:079228453004",
+   "sku_display": "",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "Jack Link's Chili No Beans 15 oz",
+   "aka": [],
+   "upc": "079228453011",
+   "sku": null,
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "image": "https://i5.walmartimages.com/asr/6bc1679c-7a73-4518-a5a8-831c79fd86f8.a4ef0d17f629cf1478c3768de55889eb.jpeg?odnHeight=450&odnWidth=450&odnBg=ffffff",
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:079228453011",
+   "sku_display": "",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "StarKist Chicken Creations Original BBQ Pouch",
+   "aka": [],
+   "upc": "080000519184",
+   "sku": null,
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "image": null,
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:080000519184",
+   "sku_display": "",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "Golden Crisp 14.75 oz",
+   "aka": [
+    "Golden Crisp Cereal, 14.75 oz"
+   ],
    "upc": "884912117625",
    "sku": "10605401",
    "price": 0.01,
    "retail": null,
    "first_reported": "2026-12-22",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "image": "https://s7d1.scene7.com/is/image/dolgen/dg-10605401-1",
    "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    },
     {
      "name": "Penny General list 2026-12-22",
      "url": "https://pennygeneral.net/lists/2026-12-22",
@@ -7298,16 +7894,23 @@
   },
   {
    "store": "dollar_general",
-   "name": "Visine Red Eye Total Comfort Multi-Symptom Eye Drops, 0.5 oz",
-   "aka": [],
+   "name": "Visine Total Comfort 0.5 oz",
+   "aka": [
+    "Visine Red Eye Total Comfort Multi-Symptom Eye Drops, 0.5 oz"
+   ],
    "upc": "312547493864",
    "sku": "11016902",
    "price": 0.01,
    "retail": null,
    "first_reported": "2026-12-22",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "image": "https://s7d1.scene7.com/is/image/dolgen/dg-11016902-1",
    "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    },
     {
      "name": "Penny General list 2026-12-22",
      "url": "https://pennygeneral.net/lists/2026-12-22",
@@ -7322,7 +7925,7 @@
   },
   {
    "store": "dollar_general",
-   "name": "Bertolli Garlic Alfredo with Aged Parmesan Cheese Sauce, 15 oz",
+   "name": "Bertolli Garlic Alfredo with Aged Parmesan Cheese Sauce 15 oz",
    "aka": [
     "Bertolli Garlic Alfredo with Aged Parmesan Cheese Sauce, 15 ozUPC"
    ],
@@ -7331,9 +7934,14 @@
    "price": 0.01,
    "retail": null,
    "first_reported": "2026-12-22",
-   "last_seen": "2026-12-22",
-   "image": "https://s7d1.scene7.com/is/image/dolgen/dg-11847401-1?wid=300&hei=300",
+   "last_seen": "2026-12-23",
+   "image": "https://target.scene7.com/is/image/Target/GUEST_5c94cff3-f29c-4693-9293-54b60d57c207?wid=1000&hei=1000",
    "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    },
     {
      "name": "Penny General list 2026-12-22",
      "url": "https://pennygeneral.net/lists/2026-12-22",
@@ -7348,7 +7956,7 @@
   },
   {
    "store": "dollar_general",
-   "name": "Bertolli Alfredo with Aged Parmesan Cheese Sauce, 15 oz",
+   "name": "Bertolli Alfredo with Aged Parmesan Cheese Sauce 15 oz",
    "aka": [
     "Bertolli Alfredo with Aged Parmesan Cheese Sauce, 15 ozUPC"
    ],
@@ -7357,9 +7965,14 @@
    "price": 0.01,
    "retail": null,
    "first_reported": "2026-12-22",
-   "last_seen": "2026-12-22",
-   "image": "https://s7d1.scene7.com/is/image/dolgen/dg-11847501-1?wid=300&hei=300",
+   "last_seen": "2026-12-23",
+   "image": "https://target.scene7.com/is/image/Target/GUEST_af0bd60d-0b19-40ef-96fe-26dd40ac12f3?wid=1000&hei=1000",
    "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    },
     {
      "name": "Penny General list 2026-12-22",
      "url": "https://pennygeneral.net/lists/2026-12-22",
@@ -7374,16 +7987,23 @@
   },
   {
    "store": "dollar_general",
-   "name": "Claritin Children’s 24-Hour Non-Drowsy Allergy Relief Grape Chewable Tablets, 10 ct",
-   "aka": [],
+   "name": "Claritin Child Chewables 10 ct",
+   "aka": [
+    "Claritin Children’s 24-Hour Non-Drowsy Allergy Relief Grape Chewable Tablets, 10 ct"
+   ],
    "upc": "041100598776",
    "sku": "12594404",
    "price": 0.01,
    "retail": null,
    "first_reported": "2026-12-22",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "image": "https://pics.walgreens.com/prodimg/660464/450.jpg",
    "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    },
     {
      "name": "Penny General list 2026-12-22",
      "url": "https://pennygeneral.net/lists/2026-12-22",
@@ -7398,8 +8018,64 @@
   },
   {
    "store": "dollar_general",
-   "name": "Clover Valley Cheese & Sticks, 5 ctUPC",
+   "name": "Allegra Kids Berry Liquid 4 oz",
    "aka": [
+    "Allegra Children’s 12-Hour Allergy Relief Liquid, 4 oz"
+   ],
+   "upc": "041167424445",
+   "sku": "12620101",
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-22",
+   "last_seen": "2026-12-23",
+   "image": "https://pics.walgreens.com/prodimg/341212/450.jpg",
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    },
+    {
+     "name": "Penny General list 2026-12-22",
+     "url": "https://pennygeneral.net/lists/2026-12-22",
+     "date": "2026-12-22"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:041167424445",
+   "sku_display": "12620101",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "Pasta Roni Corkscrew Butter & Garlic 2.15 oz",
+   "aka": [],
+   "upc": "015300200135",
+   "sku": "13760401",
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "image": "https://i5.walmartimages.com/asr/f627a353-5375-441f-ac6f-25cd6d8e8280_1.f7bbf1247f0b31b53d02c1c96e7f36f5.jpeg?odnHeight=450&odnWidth=450&odnBg=ffffff",
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:015300200135",
+   "sku_display": "13760401",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "Clover Valley Cheese Dip with Cracker Sticks 5 ct",
+   "aka": [
+    "Clover Valley Cheese & Sticks, 5 ctUPC",
     "Clover Valley Cheese Dip with Cracker Sticks, 5 ct, 3.75 oz"
    ],
    "upc": "046100036082",
@@ -7407,9 +8083,14 @@
    "price": 0.01,
    "retail": null,
    "first_reported": "2026-12-22",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "image": "https://s7d1.scene7.com/is/image/dolgen/dg-14715902-1?wid=300&hei=300",
    "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    },
     {
      "name": "Penny General list 2026-12-22",
      "url": "https://pennygeneral.net/lists/2026-12-22",
@@ -7419,6 +8100,30 @@
    "source_count": 1,
    "id": "dg:046100036082",
    "sku_display": "14715902",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "Bugables Citronella Mosquito Wristband — (listed )",
+   "aka": [],
+   "upc": "072477983759",
+   "sku": "15625501",
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "image": "https://i5.walmartimages.com/asr/c099705c-1085-49db-afe0-605f5b707af1.1f88ce89470f1180337b0b8103fd83a8.jpeg?odnHeight=450&odnWidth=450&odnBg=ffffff",
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:072477983759",
+   "sku_display": "15625501",
    "notes": "",
    "home_reports": 0
   },
@@ -7448,16 +8153,23 @@
   },
   {
    "store": "dollar_general",
-   "name": "Children’s Robitussin Nighttime Cough Long-Acting DM, 4 oz",
-   "aka": [],
+   "name": "Robitussin DM Child Nighttime 4 oz",
+   "aka": [
+    "Children’s Robitussin Nighttime Cough Long-Acting DM, 4 oz"
+   ],
    "upc": "300318692134",
    "sku": "16005601",
    "price": 0.01,
    "retail": null,
    "first_reported": "2026-12-22",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "image": "https://s7d1.scene7.com/is/image/dolgen/dg-16005601-1",
    "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    },
     {
      "name": "Penny General list 2026-12-22",
      "url": "https://pennygeneral.net/lists/2026-12-22",
@@ -7472,40 +8184,23 @@
   },
   {
    "store": "dollar_general",
-   "name": "Alka-Seltzer Plus Fizzy Chews Cold & Flu Orange, 16 ct",
-   "aka": [],
-   "upc": null,
-   "sku": "16500601685",
-   "price": 0.01,
-   "retail": null,
-   "first_reported": "2026-12-22",
-   "last_seen": "2026-12-22",
-   "image": null,
-   "sources": [
-    {
-     "name": "Penny General list 2026-12-22",
-     "url": "https://pennygeneral.net/lists/2026-12-22",
-     "date": "2026-12-22"
-    }
+   "name": "Alka-Seltzer Plus Cough & Sore Throat Chews 16 ct",
+   "aka": [
+    "Alka-Seltzer Plus Fizzy Chews Cough & Sore Throat, Raspberry, 16 ct"
    ],
-   "source_count": 1,
-   "id": "dg:16500601685",
-   "sku_display": "16500601685",
-   "notes": "",
-   "home_reports": 0
-  },
-  {
-   "store": "dollar_general",
-   "name": "Alka-Seltzer Plus Fizzy Chews Cough & Sore Throat, Raspberry, 16 ct",
-   "aka": [],
-   "upc": null,
+   "upc": "016500601708",
    "sku": "16500601708",
    "price": 0.01,
    "retail": null,
    "first_reported": "2026-12-22",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "image": null,
    "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    },
     {
      "name": "Penny General list 2026-12-22",
      "url": "https://pennygeneral.net/lists/2026-12-22",
@@ -7513,23 +8208,78 @@
     }
    ],
    "source_count": 1,
-   "id": "dg:16500601708",
+   "id": "dg:016500601708",
    "sku_display": "16500601708",
    "notes": "",
    "home_reports": 0
   },
   {
    "store": "dollar_general",
-   "name": "Pedia-Lax Laxative Chewable Tablets for Kids, 30 ct",
+   "name": "Pop Ice Assorted Freezer Pops 80ct",
    "aka": [],
+   "upc": "072392700806",
+   "sku": "17121101",
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "image": "https://s7d1.scene7.com/is/image/dolgen/dg-17121101-1",
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:072392700806",
+   "sku_display": "17121101",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "Pop Ice Tropical Freezer Pops 80ct",
+   "aka": [],
+   "upc": "072392700882",
+   "sku": "17121201",
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "image": "https://s7d1.scene7.com/is/image/dolgen/dg-17121201-1",
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:072392700882",
+   "sku_display": "17121201",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "Pedia-Lax Watermelon 30 ct",
+   "aka": [
+    "Pedia-Lax Laxative Chewable Tablets for Kids, 30 ct"
+   ],
    "upc": "301320006551",
    "sku": "17278201",
    "price": 0.01,
    "retail": null,
    "first_reported": "2026-12-22",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "image": "https://s7d1.scene7.com/is/image/dolgen/dg-17278201-1",
    "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    },
     {
      "name": "Penny General list 2026-12-22",
      "url": "https://pennygeneral.net/lists/2026-12-22",
@@ -7539,6 +8289,78 @@
    "source_count": 1,
    "id": "dg:301320006551",
    "sku_display": "17278201",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "Dog Chow Dry Dog Food Little Bites 4 lb",
+   "aka": [],
+   "upc": null,
+   "sku": "17800110303",
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "image": null,
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:17800110303",
+   "sku_display": "17800110303",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "Xyzal Child Liquid 5 oz",
+   "aka": [],
+   "upc": "041167353011",
+   "sku": "18572101",
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "image": "https://pics.walgreens.com/prodimg/587506/450.jpg",
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:041167353011",
+   "sku_display": "18572101",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "SkinnyPop White Cheddar Popcorn 4.4 oz",
+   "aka": [],
+   "upc": "850251004179",
+   "sku": "18980801",
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "image": "https://s7d1.scene7.com/is/image/dolgen/dg-18980801-1",
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:850251004179",
+   "sku_display": "18980801",
    "notes": "",
    "home_reports": 0
   },
@@ -7568,16 +8390,71 @@
   },
   {
    "store": "dollar_general",
-   "name": "Vicks VapoRub Topical Chest Rub, Lavender Scent, 1.76 oz",
+   "name": "Sweet Smiles Lollipop RWB 5 ct",
    "aka": [],
+   "upc": "199264740006",
+   "sku": null,
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "image": null,
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:199264740006",
+   "sku_display": "",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "Clear Eyes Triple Action 0.5 oz",
+   "aka": [],
+   "upc": "678112254330",
+   "sku": "21198101",
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "image": "https://s7d1.scene7.com/is/image/dolgen/dg-21198101-1",
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:678112254330",
+   "sku_display": "21198101",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "Vicks VapoRub Lavender 1.76 oz",
+   "aka": [
+    "Vicks VapoRub Topical Chest Rub, Lavender Scent, 1.76 oz"
+   ],
    "upc": "323900039209",
    "sku": "21465001",
    "price": 0.01,
    "retail": null,
    "first_reported": "2026-12-22",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "image": "https://s7d1.scene7.com/is/image/dolgen/dg-21465001-1",
    "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    },
     {
      "name": "Penny General list 2026-12-22",
      "url": "https://pennygeneral.net/lists/2026-12-22",
@@ -7592,7 +8469,103 @@
   },
   {
    "store": "dollar_general",
-   "name": "Ragu Simply Traditional Pasta Sauce, 24 oz",
+   "name": "Bunny Bread Enriched White Bread Sesame Seeded Hamburger Buns, 8 ct",
+   "aka": [],
+   "upc": "071025015881",
+   "sku": "21535201",
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "image": "https://s7d1.scene7.com/is/image/dolgen/dg-21535201-1",
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:071025015881",
+   "sku_display": "21535201",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "Extra Classic Bubble Sugar free Gum 15 ct",
+   "aka": [],
+   "upc": null,
+   "sku": "22000008459",
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "image": null,
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:22000008459",
+   "sku_display": "22000008459",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "Sweet Smiles Dark Chocolate with Orange Peel Bar 3.5 oz",
+   "aka": [],
+   "upc": "810674030315",
+   "sku": "22582201",
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "image": "https://s7d1.scene7.com/is/image/dolgen/dg-22582201-1",
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:810674030315",
+   "sku_display": "22582201",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "Kool-Aid Jammers Pool-Aid Berry Splash 10ct",
+   "aka": [],
+   "upc": "043000080924",
+   "sku": "22621101",
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "image": "https://s7d1.scene7.com/is/image/dolgen/dg-22621101-1",
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:043000080924",
+   "sku_display": "22621101",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "Ragu Simply Traditional Pasta Sauce 24 oz",
    "aka": [
     "Ragu Simply Traditional Pasta Sauce, 24 ozUPC"
    ],
@@ -7601,9 +8574,14 @@
    "price": 0.01,
    "retail": null,
    "first_reported": "2026-12-22",
-   "last_seen": "2026-12-22",
-   "image": "https://s7d1.scene7.com/is/image/dolgen/dg-23160801-1?wid=300&hei=300",
+   "last_seen": "2026-12-23",
+   "image": "https://i5.walmartimages.com/asr/bb5e4137-e520-414d-93b5-12b87e7b405e.14a9b60efe45003eab56ed6b297749f3.jpeg?odnHeight=450&odnWidth=450&odnBg=ffffff",
    "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    },
     {
      "name": "Penny General list 2026-12-22",
      "url": "https://pennygeneral.net/lists/2026-12-22",
@@ -7618,7 +8596,55 @@
   },
   {
    "store": "dollar_general",
-   "name": "TGI Fridays Pepperoni Pizza Potato Skins, 3.75 oz",
+   "name": "SpongeBob Finders Keepers 0.7 oz",
+   "aka": [],
+   "upc": "768395541361",
+   "sku": "23738301",
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "image": "https://s7d1.scene7.com/is/image/dolgen/dg-23738301-1",
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:768395541361",
+   "sku_display": "23738301",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "Studio Selection Ultra Lotion SPF 50 3 fl oz",
+   "aka": [],
+   "upc": "072785144880",
+   "sku": "23970402",
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "image": null,
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:072785144880",
+   "sku_display": "23970402",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "TGI Fridays Pepperoni Pizza Potato Skins 3.75 oz",
    "aka": [
     "TGIF Pepperoni Pizza Potato Skins, ozUPC"
    ],
@@ -7627,9 +8653,14 @@
    "price": 0.01,
    "retail": null,
    "first_reported": "2026-12-22",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "image": "https://s7d1.scene7.com/is/image/dolgen/dg-24101802-1?wid=300&hei=300",
    "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    },
     {
      "name": "Penny General list 2026-12-22",
      "url": "https://pennygeneral.net/lists/2026-12-22",
@@ -7644,16 +8675,47 @@
   },
   {
    "store": "dollar_general",
-   "name": "Summer’s Eve Cleansing Wash Sheer Floral, 9 oz",
+   "name": "Believe Beauty Skin Finish Foundation, Cafe",
    "aka": [],
+   "upc": "840797132481",
+   "sku": "24127901",
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "image": "https://s7d1.scene7.com/is/image/dolgen/dg-24127901-1",
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:840797132481",
+   "sku_display": "24127901",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "Summer's Eve Wash Sheer Floral 9 oz",
+   "aka": [
+    "Summer’s Eve Cleansing Wash Sheer Floral, 9 oz"
+   ],
    "upc": "041608002706",
    "sku": "24405401",
    "price": 0.01,
    "retail": null,
    "first_reported": "2026-12-22",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "image": "https://i5.walmartimages.com/asr/79e7a972-221c-4f82-8f49-f55dd128c9a8_1.78f9fd5cd77434a57abbf8c2eb3bb24a.jpeg?odnHeight=450&odnWidth=450&odnBg=ffffff",
    "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    },
     {
      "name": "Penny General list 2026-12-22",
      "url": "https://pennygeneral.net/lists/2026-12-22",
@@ -7668,16 +8730,47 @@
   },
   {
    "store": "dollar_general",
-   "name": "Vicks VapoInhaler Portable Nasal Inhaler, 2 ct",
+   "name": "Super Poligrip Denture Cream Free 2pk, 2.4 oz",
    "aka": [],
+   "upc": "310158062097",
+   "sku": "25014301",
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "image": "https://s7d1.scene7.com/is/image/dolgen/dg-25014301-1",
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:310158062097",
+   "sku_display": "25014301",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "Vicks Inhaler Non-Medicated 2 ct",
+   "aka": [
+    "Vicks VapoInhaler Portable Nasal Inhaler, 2 ct"
+   ],
    "upc": "323900039247",
    "sku": "25019701",
    "price": 0.01,
    "retail": null,
    "first_reported": "2026-12-22",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "image": "https://s7d1.scene7.com/is/image/dolgen/dg-25019701-1",
    "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    },
     {
      "name": "Penny General list 2026-12-22",
      "url": "https://pennygeneral.net/lists/2026-12-22",
@@ -7692,16 +8785,23 @@
   },
   {
    "store": "dollar_general",
-   "name": "Vicks VapoCOOL Sore Throat Spray, Cooling, 6 oz",
-   "aka": [],
+   "name": "Vicks VapoCool Spray 6 oz",
+   "aka": [
+    "Vicks VapoCOOL Sore Throat Spray, Cooling, 6 oz"
+   ],
    "upc": "323900040632",
    "sku": "25021801",
    "price": 0.01,
    "retail": null,
    "first_reported": "2026-12-22",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "image": "https://s7d1.scene7.com/is/image/dolgen/dg-25021801-1",
    "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    },
     {
      "name": "Penny General list 2026-12-22",
      "url": "https://pennygeneral.net/lists/2026-12-22",
@@ -7716,7 +8816,319 @@
   },
   {
    "store": "dollar_general",
-   "name": "Wonderful Pistachios No Shells Chili Roasted, 0.75 oz",
+   "name": "Believe Beauty Jetsetter Nail Polish, Mr & Mrs",
+   "aka": [],
+   "upc": "840797136519",
+   "sku": "25679201",
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "image": "https://s7d1.scene7.com/is/image/dolgen/dg-25679201-1",
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:840797136519",
+   "sku_display": "25679201",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "Believe Beauty Matte About It Nail Polish, Current Affairs",
+   "aka": [],
+   "upc": "840797136670",
+   "sku": "25686901",
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "image": "https://s7d1.scene7.com/is/image/dolgen/dg-25686901-1",
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:840797136670",
+   "sku_display": "25686901",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "Believe Beauty Matte About It Nail Polish, Round of Applause",
+   "aka": [],
+   "upc": "840797136724",
+   "sku": "25692901",
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "image": "https://s7d1.scene7.com/is/image/dolgen/dg-25692901-1",
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:840797136724",
+   "sku_display": "25692901",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "Believe Beauty Cosmetic Sponge Mini, 3ct",
+   "aka": [],
+   "upc": "840797138537",
+   "sku": "25723601",
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "image": "https://s7d1.scene7.com/is/image/dolgen/dg-25723601-1",
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:840797138537",
+   "sku_display": "25723601",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "LOL Surprise! Finders Keepers 0.7 oz",
+   "aka": [],
+   "upc": "768395527587",
+   "sku": "26957001",
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "image": "https://s7d1.scene7.com/is/image/dolgen/dg-26957001-1",
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:768395527587",
+   "sku_display": "26957001",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "Studio Selection Sport Spray SPF 50 Family 11oz",
+   "aka": [],
+   "upc": "072785141773",
+   "sku": "27528502",
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "image": null,
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:072785141773",
+   "sku_display": "27528502",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "Studio Selection Spray SPF 70 Family 11oz",
+   "aka": [],
+   "upc": "072785139855",
+   "sku": "27528801",
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "image": null,
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:072785139855",
+   "sku_display": "27528801",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "Game Mode Tnt Fireworks Game Mode 1ct",
+   "aka": [],
+   "upc": null,
+   "sku": "27736046010",
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "image": null,
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:27736046010",
+   "sku_display": "27736046010",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "Rainbow Stix Tnt Fireworks Rainbow Stix 1ct",
+   "aka": [],
+   "upc": null,
+   "sku": "27736046102",
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "image": null,
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:27736046102",
+   "sku_display": "27736046102",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "Countdown Ss Tnt Fireworks Countdown 1ct",
+   "aka": [],
+   "upc": null,
+   "sku": "27736048007",
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "image": null,
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:27736048007",
+   "sku_display": "27736048007",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "8 Gold Sparkler Tnt Fireworks #8 Gld Sparklr 1ct",
+   "aka": [],
+   "upc": null,
+   "sku": "27736055777",
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "image": null,
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:27736055777",
+   "sku_display": "27736055777",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "Pop Party J26 Tnt Pop Party 1ct",
+   "aka": [],
+   "upc": null,
+   "sku": "27736055845",
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "image": null,
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:27736055845",
+   "sku_display": "27736055845",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "Neon Sparklers Tnt Fireworks Neon Sparkler 1ct",
+   "aka": [],
+   "upc": null,
+   "sku": "27736055876",
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "image": null,
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:27736055876",
+   "sku_display": "27736055876",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "Wonderful Pistachios No Shells Chili Roasted 0.75 oz",
    "aka": [
     "Wonderful Pistachios, No Shells, Chili Roasted, ozUPC"
    ],
@@ -7725,9 +9137,14 @@
    "price": 0.01,
    "retail": null,
    "first_reported": "2026-12-22",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "image": "https://s7d1.scene7.com/is/image/dolgen/dg-27849901-1?wid=300&hei=300",
    "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    },
     {
      "name": "Penny General list 2026-12-22",
      "url": "https://pennygeneral.net/lists/2026-12-22",
@@ -7742,8 +9159,129 @@
   },
   {
    "store": "dollar_general",
-   "name": "Clover Valley Cheese Dip with Pretzel Sticks, 5 ct, 3.62 oz",
+   "name": "Skittles Freeze Pops/Bars 20ct",
+   "aka": [],
+   "upc": "072392636921",
+   "sku": "28064901",
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "image": "https://s7d1.scene7.com/is/image/dolgen/dg-28064901-1",
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:072392636921",
+   "sku_display": "28064901",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "Alka-Seltzer Plus PowerMax Gel Day/Night 36 ct",
+   "aka": [],
+   "upc": "016500585817",
+   "sku": "28075401",
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "image": "https://pics.walgreens.com/prodimg/625853/450.jpg",
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:016500585817",
+   "sku_display": "28075401",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "Believe Beauty Exfoliating In-Shower Face Mask, 6oz",
+   "aka": [],
+   "upc": "840797146310",
+   "sku": "28228401",
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "image": "https://s7d1.scene7.com/is/image/dolgen/dg-28228401-1",
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:840797146310",
+   "sku_display": "28228401",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "Believe Beauty Hydrating Overnight Mask, 6oz",
+   "aka": [],
+   "upc": "840797146303",
+   "sku": "28228901",
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "image": "https://s7d1.scene7.com/is/image/dolgen/dg-28228901-1",
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:840797146303",
+   "sku_display": "28228901",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "Pop Ice Freezer Bars Assorted 20ct",
+   "aka": [],
+   "upc": "072392724215",
+   "sku": "28818801",
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "image": "https://s7d1.scene7.com/is/image/dolgen/dg-28818801-1",
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:072392724215",
+   "sku_display": "28818801",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "Clover Valley Cheese Dip with Pretzel Sticks 5 ct",
    "aka": [
+    "Clover Valley Cheese Dip with Pretzel Sticks, 5 ct, 3.62 oz",
     "Clover Valley Cheeze & Pretzels Cheese Dip with Pretzel Sticks, 5 pkUPC"
    ],
    "upc": "046100354728",
@@ -7751,9 +9289,14 @@
    "price": 0.01,
    "retail": null,
    "first_reported": "2026-12-22",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "image": "https://s7d1.scene7.com/is/image/dolgen/dg-28986601-1?wid=300&hei=300",
    "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    },
     {
      "name": "Penny General list 2026-12-22",
      "url": "https://pennygeneral.net/lists/2026-12-22",
@@ -7792,16 +9335,47 @@
   },
   {
    "store": "dollar_general",
-   "name": "Children’s Tylenol Cold + Flu Oral Suspension, Grape, 4 oz",
+   "name": "Zyrtec Child Dissolve Tabs 12 ct",
    "aka": [],
+   "upc": "300450242136",
+   "sku": null,
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "image": "https://pics.walgreens.com/prodimg/514848/450.jpg",
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:300450242136",
+   "sku_display": "",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "Tylenol Child Cold Multi Symptom 4 oz",
+   "aka": [
+    "Children’s Tylenol Cold + Flu Oral Suspension, Grape, 4 oz"
+   ],
    "upc": "300450391056",
    "sku": null,
    "price": 0.01,
    "retail": null,
    "first_reported": "2026-12-22",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "image": "https://pics.walgreens.com/prodimg/158142/450.jpg",
    "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    },
     {
      "name": "Penny General list 2026-12-22",
      "url": "https://pennygeneral.net/lists/2026-12-22",
@@ -7816,16 +9390,102 @@
   },
   {
    "store": "dollar_general",
-   "name": "Halls Menthol Cough Drops, 30 ct",
+   "name": "Studio Selection SPF 50 Baby Lotion 8 fl oz",
    "aka": [],
+   "upc": "072785141438",
+   "sku": "30699501",
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "image": null,
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:072785141438",
+   "sku_display": "30699501",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "Wild Tropics Spray SPF 50 Fresh Banana 5.5oz — NC Summer Insect",
+   "aka": [],
+   "upc": "072785141414",
+   "sku": "30703801",
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "image": "https://i5.walmartimages.com/asr/f2b2883c-7b95-4fe7-a2cf-6679ba8ece39.b70bf8d34972fb1f072be63467b4c3e2.jpeg?odnHeight=450&odnWidth=450&odnBg=ffffff",
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:072785141414",
+   "sku_display": "30703801",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "Astepro Allergy Spray 60 dose",
+   "aka": [
+    "Astepro Allergy Antihistamine Nasal Spray, 60 doses"
+   ],
+   "upc": "041100589927",
+   "sku": "31058901",
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-22",
+   "last_seen": "2026-12-23",
+   "image": "https://pics.walgreens.com/prodimg/642074/450.jpg",
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    },
+    {
+     "name": "Penny General list 2026-12-22",
+     "url": "https://pennygeneral.net/lists/2026-12-22",
+     "date": "2026-12-22"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:041100589927",
+   "sku_display": "31058901",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "Halls Menthol 30 ct",
+   "aka": [
+    "Halls Menthol Cough Drops, 30 ct"
+   ],
    "upc": "312546629363",
    "sku": null,
    "price": 0.01,
    "retail": null,
    "first_reported": "2026-12-22",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "image": null,
    "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    },
     {
      "name": "Penny General list 2026-12-22",
      "url": "https://pennygeneral.net/lists/2026-12-22",
@@ -7840,16 +9500,23 @@
   },
   {
    "store": "dollar_general",
-   "name": "NyQuil Intense Flu Liquid, Black Cherry, 12 oz",
-   "aka": [],
+   "name": "NyQuil Intense Flu Black Cherry 12 oz",
+   "aka": [
+    "NyQuil Intense Flu Liquid, Black Cherry, 12 oz"
+   ],
    "upc": "323900041868",
    "sku": null,
    "price": 0.01,
    "retail": null,
    "first_reported": "2026-12-22",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "image": "https://pics.walgreens.com/prodimg/682988/450.jpg",
    "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    },
     {
      "name": "Penny General list 2026-12-22",
      "url": "https://pennygeneral.net/lists/2026-12-22",
@@ -7864,16 +9531,23 @@
   },
   {
    "store": "dollar_general",
-   "name": "DayQuil Intense Flu Liquid, Black Cherry, 12 oz",
-   "aka": [],
+   "name": "DayQuil Intense Flu Black Cherry 12 oz",
+   "aka": [
+    "DayQuil Intense Flu Liquid, Black Cherry, 12 oz"
+   ],
    "upc": "323900041875",
    "sku": null,
    "price": 0.01,
    "retail": null,
    "first_reported": "2026-12-22",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "image": "https://pics.walgreens.com/prodimg/683005/450.jpg",
    "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    },
     {
      "name": "Penny General list 2026-12-22",
      "url": "https://pennygeneral.net/lists/2026-12-22",
@@ -7888,16 +9562,23 @@
   },
   {
    "store": "dollar_general",
-   "name": "Alka-Seltzer Plus Cough & Chest Congestion Cool Blueberry Pomegranate Effervescent Tablets, 20 ct",
-   "aka": [],
+   "name": "Alka-Seltzer Plus Cough & Chest Fizz 20 ct",
+   "aka": [
+    "Alka-Seltzer Plus Cough & Chest Congestion Cool Blueberry Pomegranate Effervescent Tablets, 20 ct"
+   ],
    "upc": "016500596165",
    "sku": "32597301",
    "price": 0.01,
    "retail": null,
    "first_reported": "2026-12-22",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "image": "https://pics.walgreens.com/prodimg/656401/450.jpg",
    "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    },
     {
      "name": "Penny General list 2026-12-22",
      "url": "https://pennygeneral.net/lists/2026-12-22",
@@ -7912,7 +9593,7 @@
   },
   {
    "store": "dollar_general",
-   "name": "Wonderful Pistachios No Shells Sea Salt & Vinegar, 0.75 oz",
+   "name": "Wonderful Pistachios No Shells Sea Salt & Vinegar 0.75 oz",
    "aka": [
     "Wonderful Pistachios No Shells, Sea Salt & Vinegar, ozUPC"
    ],
@@ -7921,9 +9602,14 @@
    "price": 0.01,
    "retail": null,
    "first_reported": "2026-12-22",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "image": "https://s7d1.scene7.com/is/image/dolgen/dg-32711801-1?wid=300&hei=300",
    "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    },
     {
      "name": "Penny General list 2026-12-22",
      "url": "https://pennygeneral.net/lists/2026-12-22",
@@ -7938,16 +9624,23 @@
   },
   {
    "store": "dollar_general",
-   "name": "Zyrtec Children’s Allergy Relief Tablets",
-   "aka": [],
+   "name": "Zarbee's Kids Cough & Mucus 4 oz",
+   "aka": [
+    "Zyrtec Children’s Allergy Relief Tablets"
+   ],
    "upc": "300450664075",
    "sku": "32920301",
    "price": 0.01,
    "retail": null,
    "first_reported": "2026-12-22",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "image": "https://s7d1.scene7.com/is/image/dolgen/dg-32920301-1",
    "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    },
     {
      "name": "Penny General list 2026-12-22",
      "url": "https://pennygeneral.net/lists/2026-12-22",
@@ -7962,16 +9655,23 @@
   },
   {
    "store": "dollar_general",
-   "name": "Vicks Kids NyQuil Honey Cold & Cough, 8 oz",
-   "aka": [],
+   "name": "Vicks Kids Cold & Flu Nighttime Honey 8 oz",
+   "aka": [
+    "Vicks Kids NyQuil Honey Cold & Cough, 8 oz"
+   ],
    "upc": "323900042704",
    "sku": "33130401",
    "price": 0.01,
    "retail": null,
    "first_reported": "2026-12-22",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "image": "https://s7d1.scene7.com/is/image/dolgen/dg-33130401-1",
    "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    },
     {
      "name": "Penny General list 2026-12-22",
      "url": "https://pennygeneral.net/lists/2026-12-22",
@@ -8010,16 +9710,71 @@
   },
   {
    "store": "dollar_general",
-   "name": "Rexall Mini Allergy Relief Tablets, 60 ct",
+   "name": "Harry’s Redwood Body Wash, 16oz",
    "aka": [],
+   "upc": "810006471595",
+   "sku": "34659901",
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "image": "https://s7d1.scene7.com/is/image/dolgen/dg-34659901-1",
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:810006471595",
+   "sku_display": "34659901",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "Harry’s Stone Body Wash, 16oz",
+   "aka": [],
+   "upc": "855235007481",
+   "sku": "34660101",
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "image": "https://s7d1.scene7.com/is/image/dolgen/dg-34660101-1",
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:855235007481",
+   "sku_display": "34660101",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "Rexall Allergy Mini Tabs 100 ct",
+   "aka": [
+    "Rexall Mini Allergy Relief Tablets, 60 ct"
+   ],
    "upc": "350844329929",
    "sku": null,
    "price": 0.01,
    "retail": null,
    "first_reported": "2026-12-22",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "image": null,
    "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    },
     {
      "name": "Penny General list 2026-12-22",
      "url": "https://pennygeneral.net/lists/2026-12-22",
@@ -8034,16 +9789,222 @@
   },
   {
    "store": "dollar_general",
-   "name": "Johnson’s Sensitive Care Baby Wash & Shampoo, Light Scent, 13.6 oz",
+   "name": "Studio Selection Sheer Touch Mist SPF100 5.5oz",
    "aka": [],
+   "upc": "072785142961",
+   "sku": "35088301",
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "image": null,
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:072785142961",
+   "sku_display": "35088301",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "Studio Selection Sheer Touch SPF 100 Mist 5.5oz",
+   "aka": [],
+   "upc": "072785144859",
+   "sku": "35088302",
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "image": null,
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:072785144859",
+   "sku_display": "35088302",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "Frosted Flakes Freeze Dried Strawberry 11.6 oz",
+   "aka": [
+    "Kellogg’s Frosted Flakes Strawberry Milkshake Cereal, 11.6 oz"
+   ],
+   "upc": "041192100536",
+   "sku": "35448302",
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-22",
+   "last_seen": "2026-12-23",
+   "image": null,
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    },
+    {
+     "name": "Penny General list 2026-12-22",
+     "url": "https://pennygeneral.net/lists/2026-12-22",
+     "date": "2026-12-22"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:041192100536",
+   "sku_display": "35448302",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "Clover Valley Sweet & Spicy Trail Mix 24 oz",
+   "aka": [],
+   "upc": "753519475264",
+   "sku": "35536601",
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "image": "https://s7d1.scene7.com/is/image/dolgen/dg-35536601-1",
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:753519475264",
+   "sku_display": "35536601",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "Clover Valley Fruit & Nut Trail Mix 24 oz",
+   "aka": [],
+   "upc": "753519475271",
+   "sku": "35537001",
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "image": "https://s7d1.scene7.com/is/image/dolgen/dg-35537001-1",
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:753519475271",
+   "sku_display": "35537001",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "Rexall Allergy 24 Hr 30 ct",
+   "aka": [],
+   "upc": "359726915328",
+   "sku": null,
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "image": null,
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:359726915328",
+   "sku_display": "",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "Wyler's Italian Ices Berry 8ct",
+   "aka": [],
+   "upc": "072392987085",
+   "sku": "36184401",
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "image": "https://s7d1.scene7.com/is/image/dolgen/dg-36184401-1",
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:072392987085",
+   "sku_display": "36184401",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "Wyler's Italian Ice Original 8ct",
+   "aka": [],
+   "upc": "072392988082",
+   "sku": "36184501",
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "image": "https://s7d1.scene7.com/is/image/dolgen/dg-36184501-1",
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:072392988082",
+   "sku_display": "36184501",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "Johnson's Baby Wash Sensitive 13.6 oz",
+   "aka": [
+    "Johnson’s Sensitive Care Baby Wash & Shampoo, Light Scent, 13.6 oz"
+   ],
    "upc": "381372021078",
    "sku": "36212601",
    "price": 0.01,
    "retail": null,
    "first_reported": "2026-12-22",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "image": "https://s7d1.scene7.com/is/image/dolgen/dg-36212601-1",
    "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    },
     {
      "name": "Penny General list 2026-12-22",
      "url": "https://pennygeneral.net/lists/2026-12-22",
@@ -8053,6 +10014,54 @@
    "source_count": 1,
    "id": "dg:381372021078",
    "sku_display": "36212601",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "Mucinex Nightshift Caplets 20 ct",
+   "aka": [],
+   "upc": "363824995267",
+   "sku": null,
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "image": "https://pics.walgreens.com/prodimg/642728/450.jpg",
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:363824995267",
+   "sku_display": "",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "Floating Flavored Lip Gloss with Keychain Set, 0.2oz",
+   "aka": [],
+   "upc": "719565493805",
+   "sku": "36439401",
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "image": "https://s7d1.scene7.com/is/image/dolgen/dg-36439401-1",
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:719565493805",
+   "sku_display": "36439401",
    "notes": "",
    "home_reports": 0
   },
@@ -8082,8 +10091,9 @@
   },
   {
    "store": "dollar_general",
-   "name": "Wonderful Pistachios In Shell Salt & Pepper, 1.2 oz",
+   "name": "Wonderful Pistachios In Shell Salt & Pepper 1.2 oz (TFG) / 1.25 oz (PPM)",
    "aka": [
+    "Wonderful Pistachios In Shell Salt & Pepper, 1.2 oz",
     "Wonderful Pistachios In Shell, Salt & Pepper, ozUPC"
    ],
    "upc": "014113913317",
@@ -8091,9 +10101,14 @@
    "price": 0.01,
    "retail": null,
    "first_reported": "2026-12-22",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "image": "https://i5.walmartimages.com/asr/e548b6a7-73f6-4822-a6c1-572b49c0e77f.4b293454908bfd703ad903a5a43af8c4.jpeg?odnHeight=450&odnWidth=450&odnBg=ffffff",
    "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    },
     {
      "name": "Penny General list 2026-12-22",
      "url": "https://pennygeneral.net/lists/2026-12-22",
@@ -8108,7 +10123,7 @@
   },
   {
    "store": "dollar_general",
-   "name": "Sweet Smiles Lollipop Straws, 1 ct",
+   "name": "Sweet Smiles Lollipop Straws 1 ct",
    "aka": [
     "Sweet Smiles Lollipop Straws, 1 ctUPC"
    ],
@@ -8117,9 +10132,14 @@
    "price": 0.01,
    "retail": null,
    "first_reported": "2026-12-22",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "image": "https://s7d1.scene7.com/is/image/dolgen/dg-36687901-1?wid=300&hei=300",
    "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    },
     {
      "name": "Penny General list 2026-12-22",
      "url": "https://pennygeneral.net/lists/2026-12-22",
@@ -8134,16 +10154,71 @@
   },
   {
    "store": "dollar_general",
-   "name": "DG Health Infants’ Ibuprofen Oral Suspension, Berry, 0.5 oz",
+   "name": "Ricola Sugar Free Lemon Mint 45 ct",
    "aka": [],
+   "upc": "036602302457",
+   "sku": "36756301",
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "image": "https://pics.walgreens.com/prodimg/190440/450.jpg",
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:036602302457",
+   "sku_display": "36756301",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "Pepto Bismol Kids Gummies 24 ct",
+   "aka": [],
+   "upc": "301490002506",
+   "sku": "36948201",
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "image": "https://s7d1.scene7.com/is/image/dolgen/dg-36948201-1",
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:301490002506",
+   "sku_display": "36948201",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "DG Health Infant Ibuprofen Berry 0.5 oz",
+   "aka": [
+    "DG Health Infants’ Ibuprofen Oral Suspension, Berry, 0.5 oz"
+   ],
    "upc": "370030167609",
    "sku": null,
    "price": 0.01,
    "retail": null,
    "first_reported": "2026-12-22",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "image": null,
    "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    },
     {
      "name": "Penny General list 2026-12-22",
      "url": "https://pennygeneral.net/lists/2026-12-22",
@@ -8158,18 +10233,23 @@
   },
   {
    "store": "dollar_general",
-   "name": "DG Health Allergy Relief Loratadine ODT, 30 ct – 370030169849DG Health Children’s Allergy Relief Loratadine ODT, 10 ct 370030169856DG Health Children’s Allergy Relief Nasal Spray, 0.34 fl oz",
+   "name": "DG Health Children's Allergy Relief Nasal Spray 0.34 fl oz",
    "aka": [
-    "DG Health Children’s Allergy Relief Nasal Spray, 0.34 fl oz"
+    "DG Health Allergy Relief Loratadine ODT, 30 ct – 370030169849DG Health Children’s Allergy Relief Loratadine ODT, 10 ct 370030169856DG Health Children’s Allergy Relief Nasal Spray, 0.34 fl oz"
    ],
    "upc": "370030169184",
    "sku": null,
    "price": 0.01,
    "retail": null,
    "first_reported": "2026-12-22",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "image": "https://pennypinchinmom.com/wp-content/uploads/2026/11/DG-Health-Allergy-Relief-Loratadine-sm.png",
    "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    },
     {
      "name": "Penny General list 2026-12-22",
      "url": "https://pennygeneral.net/lists/2026-12-22",
@@ -8184,16 +10264,21 @@
   },
   {
    "store": "dollar_general",
-   "name": "DG Health Allergy Relief Loratadine ODT, 30 ct",
+   "name": "DG Health Allergy Relief Loratadine ODT 30 ct",
    "aka": [],
    "upc": "370030169849",
    "sku": null,
    "price": 0.01,
    "retail": null,
    "first_reported": "2026-12-22",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "image": null,
    "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    },
     {
      "name": "Penny General list 2026-12-22",
      "url": "https://pennygeneral.net/lists/2026-12-22",
@@ -8208,16 +10293,21 @@
   },
   {
    "store": "dollar_general",
-   "name": "DG Health Children’s Allergy Relief Loratadine ODT, 10 ct",
+   "name": "DG Health Children's Allergy Relief Loratadine ODT 10 ct",
    "aka": [],
    "upc": "370030169856",
    "sku": null,
    "price": 0.01,
    "retail": null,
    "first_reported": "2026-12-22",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "image": "https://i5.walmartimages.com/asr/ae097580-d699-42eb-b8e0-bc224cf3eb83.8f0f9b8dc381684922ce596c407b5c19.jpeg?odnHeight=450&odnWidth=450&odnBg=ffffff",
    "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    },
     {
      "name": "Penny General list 2026-12-22",
      "url": "https://pennygeneral.net/lists/2026-12-22",
@@ -8232,16 +10322,23 @@
   },
   {
    "store": "dollar_general",
-   "name": "DG Health Daytime Multi-Symptom Severe Cold, Green Tea & Honey Lemon, 6 ct",
-   "aka": [],
+   "name": "DG Health Severe Cold Powder 6 ct",
+   "aka": [
+    "DG Health Daytime Multi-Symptom Severe Cold, Green Tea & Honey Lemon, 6 ct"
+   ],
    "upc": "370030640997",
    "sku": null,
    "price": 0.01,
    "retail": null,
    "first_reported": "2026-12-22",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "image": null,
    "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    },
     {
      "name": "Penny General list 2026-12-22",
      "url": "https://pennygeneral.net/lists/2026-12-22",
@@ -8256,16 +10353,23 @@
   },
   {
    "store": "dollar_general",
-   "name": "DG Health Nighttime Flu & Severe Cough, Honey Lemon, 6 pk",
-   "aka": [],
+   "name": "DG Health Severe Cough Nighttime 6 ct",
+   "aka": [
+    "DG Health Nighttime Flu & Severe Cough, Honey Lemon, 6 pk"
+   ],
    "upc": "370030657780",
    "sku": null,
    "price": 0.01,
    "retail": null,
    "first_reported": "2026-12-22",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "image": null,
    "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    },
     {
      "name": "Penny General list 2026-12-22",
      "url": "https://pennygeneral.net/lists/2026-12-22",
@@ -8275,6 +10379,30 @@
    "source_count": 1,
    "id": "dg:370030657780",
    "sku_display": "",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "Allegra Kids Grape Liquid 4 oz",
+   "aka": [],
+   "upc": "041167424643",
+   "sku": "37221101",
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "image": "https://pics.walgreens.com/prodimg/659021/450.jpg",
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:041167424643",
+   "sku_display": "37221101",
    "notes": "",
    "home_reports": 0
   },
@@ -8354,8 +10482,57 @@
   },
   {
    "store": "dollar_general",
-   "name": "Hershey’s Milk Chocolate Candy Bars Snack Size 4.5 oz",
+   "name": "Clear Eyes Cooling Comfort 0.5 oz",
+   "aka": [],
+   "upc": "678112101252",
+   "sku": "38203401",
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "image": "https://s7d1.scene7.com/is/image/dolgen/dg-38203401-1",
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:678112101252",
+   "sku_display": "38203401",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "Starburst Freezer Bars Assorted 20ct",
+   "aka": [],
+   "upc": "072392628926",
+   "sku": "38234301",
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "image": "https://s7d1.scene7.com/is/image/dolgen/dg-38234301-1",
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:072392628926",
+   "sku_display": "38234301",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "Hershey's Milk Chocolate Bars Snack Size, 4.5 oz",
    "aka": [
+    "Hershey’s Milk Chocolate Candy Bars Snack Size 4.5 oz",
     "Hershey’s Snack Size Candy, 4.5 oz"
    ],
    "upc": "034000071029",
@@ -8363,9 +10540,14 @@
    "price": 0.01,
    "retail": null,
    "first_reported": "2026-12-22",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "image": "https://pennypinchinmom.com/wp-content/uploads/2026/12/Hersheys-Milk-Chocolate-Candy-Bars-Snack-Size-4.5-oz.png",
    "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    },
     {
      "name": "Penny General list 2026-12-22",
      "url": "https://pennygeneral.net/lists/2026-12-22",
@@ -8380,8 +10562,9 @@
   },
   {
    "store": "dollar_general",
-   "name": "Hershey’s All Time Greats, 3.96 oz",
+   "name": "Hershey's, Kit Kat & Reese's Assorted Snack Size, 3.98 oz",
    "aka": [
+    "Hershey’s All Time Greats, 3.96 oz",
     "Hershey’s, Kit Kat & Reese’s Assorted Chocolate Snack Size 3.98 oz"
    ],
    "upc": "034000290505",
@@ -8389,9 +10572,14 @@
    "price": 0.01,
    "retail": null,
    "first_reported": "2026-12-22",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "image": "https://pennypinchinmom.com/wp-content/uploads/2026/12/Hersheys-Kit-Kat-Reeses-Assorted-Chocolate-Snack-Size-3.98-oz.png",
    "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    },
     {
      "name": "Penny General list 2026-12-22",
      "url": "https://pennygeneral.net/lists/2026-12-22",
@@ -8406,16 +10594,23 @@
   },
   {
    "store": "dollar_general",
-   "name": "Robitussin Soft Chews Tablets, Long-Acting Cough Relief, Berry, 10 ct",
-   "aka": [],
+   "name": "Robitussin Soft Chews Daytime 10 ct",
+   "aka": [
+    "Robitussin Soft Chews Tablets, Long-Acting Cough Relief, Berry, 10 ct"
+   ],
    "upc": "300310340774",
    "sku": "38876601",
    "price": 0.01,
    "retail": null,
    "first_reported": "2026-12-22",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "image": "https://s7d1.scene7.com/is/image/dolgen/dg-38876601-1",
    "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    },
     {
      "name": "Penny General list 2026-12-22",
      "url": "https://pennygeneral.net/lists/2026-12-22",
@@ -8430,16 +10625,47 @@
   },
   {
    "store": "dollar_general",
-   "name": "Vicks VapoCOOL Severe Medicated Sore Throat Drops, Black Cherry, 16 ct",
+   "name": "Knorr Teriyaki Noodle Pasta Cup 2.6 oz",
    "aka": [],
+   "upc": "041000009594",
+   "sku": "38958601",
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "image": "https://target.scene7.com/is/image/Target/GUEST_43dfeca1-d5ef-404b-ac6c-bd02ed10fbfe?wid=1000&hei=1000",
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:041000009594",
+   "sku_display": "38958601",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "Vicks VapoCool Drops Cherry 18 ct",
+   "aka": [
+    "Vicks VapoCOOL Severe Medicated Sore Throat Drops, Black Cherry, 16 ct"
+   ],
    "upc": "323900043404",
    "sku": "39065701",
    "price": 0.01,
    "retail": null,
    "first_reported": "2026-12-22",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "image": "https://s7d1.scene7.com/is/image/dolgen/dg-39065701-1",
    "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    },
     {
      "name": "Penny General list 2026-12-22",
      "url": "https://pennygeneral.net/lists/2026-12-22",
@@ -8454,16 +10680,47 @@
   },
   {
    "store": "dollar_general",
-   "name": "Force Factor Smarter Greens Daily Wellness Powder, 10 servings",
+   "name": "Vicks VapoStick Kids 1.25 oz",
    "aka": [],
+   "upc": "323900033481",
+   "sku": "39066001",
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "image": "https://s7d1.scene7.com/is/image/dolgen/dg-39066001-1",
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:323900033481",
+   "sku_display": "39066001",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "Force Factor Smarter Greens 0.338 oz",
+   "aka": [
+    "Force Factor Smarter Greens Daily Wellness Powder, 10 servings"
+   ],
    "upc": "810126661746",
    "sku": "39434101",
    "price": 0.01,
    "retail": null,
    "first_reported": "2026-12-22",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "image": "https://s7d1.scene7.com/is/image/dolgen/dg-39434101-1",
    "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    },
     {
      "name": "Penny General list 2026-12-22",
      "url": "https://pennygeneral.net/lists/2026-12-22",
@@ -8478,16 +10735,151 @@
   },
   {
    "store": "dollar_general",
-   "name": "Hershey’s Bark Milk Chocolate with Almonds & Salted Pretzels 6 oz",
+   "name": "Dr. Brown's Good Start Powder Formula Gentle Pro, 12.3 oz",
    "aka": [],
+   "upc": "810131500108",
+   "sku": "39453001",
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "image": "https://s7d1.scene7.com/is/image/dolgen/dg-39453001-1",
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:810131500108",
+   "sku_display": "39453001",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "Alka-Seltzer Plus Cold & Flu Fizzy Chews 16 ct",
+   "aka": [
+    "Alka-Seltzer Plus Fizzy Chews Cold & Flu Orange, 16 ct"
+   ],
+   "upc": "016500601685",
+   "sku": "39558101",
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-22",
+   "last_seen": "2026-12-23",
+   "image": null,
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    },
+    {
+     "name": "Penny General list 2026-12-22",
+     "url": "https://pennygeneral.net/lists/2026-12-22",
+     "date": "2026-12-22"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:016500601685",
+   "sku_display": "39558101",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "Studio Selection Kids SPF 50 Spray 11oz",
+   "aka": [],
+   "upc": "072785146631",
+   "sku": "40138401",
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "image": null,
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:072785146631",
+   "sku_display": "40138401",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "Kernel Season's Butter Popcorn Seasoning 0.9 oz",
+   "aka": [],
+   "upc": "670171124548",
+   "sku": "40760001",
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "image": "https://s7d1.scene7.com/is/image/dolgen/dg-40760001-1",
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:670171124548",
+   "sku_display": "40760001",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "Garden Veggie Straws Sea Salt 5 oz",
+   "aka": [],
+   "upc": "829515302108",
+   "sku": "40853501",
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "image": "https://s7d1.scene7.com/is/image/dolgen/dg-40853501-1",
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:829515302108",
+   "sku_display": "40853501",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "Hershey's Bark Milk Chocolate With Almonds & Salted Pretzels, 6 oz — ( pending verification)",
+   "aka": [
+    "Hershey's Bark, Milk Chocolate with Almonds & Salted Pretzels, 6 oz",
+    "Hershey’s Bark Milk Chocolate with Almonds & Salted Pretzels 6 oz"
+   ],
    "upc": "034000454983",
    "sku": "41018701",
    "price": 0.01,
    "retail": null,
    "first_reported": "2026-12-22",
-   "last_seen": "2026-12-22",
-   "image": "https://pennypinchinmom.com/wp-content/uploads/2026/12/Hersheys-Bark-Milk-Chocolate-with-Almonds-Salted-Pretzels-6-oz.png",
+   "last_seen": "2026-12-23",
+   "image": "https://pics.walgreens.com/prodimg/680093/450.jpg",
    "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    },
     {
      "name": "Penny General list 2026-12-22",
      "url": "https://pennygeneral.net/lists/2026-12-22",
@@ -8502,8 +10894,9 @@
   },
   {
    "store": "dollar_general",
-   "name": "Reese’s Pieces Bark Milk Chocolate with Mini Reese’s Pieces and Peanuts 6 oz",
+   "name": "Reese's Pieces Bark With Mini Reese's Pieces & Peanuts, 6 oz",
    "aka": [
+    "Reese’s Pieces Bark Milk Chocolate with Mini Reese’s Pieces and Peanuts 6 oz",
     "Reese’s SUP Bark, 6 oz"
    ],
    "upc": "034000455027",
@@ -8511,9 +10904,14 @@
    "price": 0.01,
    "retail": null,
    "first_reported": "2026-12-22",
-   "last_seen": "2026-12-22",
-   "image": "https://pennypinchinmom.com/wp-content/uploads/2026/12/Reeses-Pieces-Bark-Milk-Chocolate-with-Mini-Reeses-Pieces-and-Peanuts-6-oz.png",
+   "last_seen": "2026-12-23",
+   "image": "https://pics.walgreens.com/prodimg/678863/450.jpg",
    "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    },
     {
      "name": "Penny General list 2026-12-22",
      "url": "https://pennygeneral.net/lists/2026-12-22",
@@ -8528,73 +10926,49 @@
   },
   {
    "store": "dollar_general",
-   "name": "Astepro Allergy Antihistamine Nasal Spray, 60 doses",
+   "name": "Margaritaville Freezer Bars Tropical 10ct",
    "aka": [],
-   "upc": null,
-   "sku": "41100589927",
+   "upc": "072392633012",
+   "sku": "41094001",
    "price": 0.01,
    "retail": null,
-   "first_reported": "2026-12-22",
-   "last_seen": "2026-12-22",
-   "image": null,
+   "first_reported": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "image": "https://s7d1.scene7.com/is/image/dolgen/dg-41094001-1",
    "sources": [
     {
-     "name": "Penny General list 2026-12-22",
-     "url": "https://pennygeneral.net/lists/2026-12-22",
-     "date": "2026-12-22"
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
     }
    ],
    "source_count": 1,
-   "id": "dg:41100589927",
-   "sku_display": "41100589927",
+   "id": "dg:072392633012",
+   "sku_display": "41094001",
    "notes": "",
    "home_reports": 0
   },
   {
    "store": "dollar_general",
-   "name": "Allegra Children’s 12-Hour Allergy Relief Liquid, 4 oz",
+   "name": "Studio Selection SPF 50 Spray 5.5oz",
    "aka": [],
-   "upc": null,
-   "sku": "41167424445",
+   "upc": "072785144842",
+   "sku": "41193901",
    "price": 0.01,
    "retail": null,
-   "first_reported": "2026-12-22",
-   "last_seen": "2026-12-22",
+   "first_reported": "2026-12-23",
+   "last_seen": "2026-12-23",
    "image": null,
    "sources": [
     {
-     "name": "Penny General list 2026-12-22",
-     "url": "https://pennygeneral.net/lists/2026-12-22",
-     "date": "2026-12-22"
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
     }
    ],
    "source_count": 1,
-   "id": "dg:41167424445",
-   "sku_display": "41167424445",
-   "notes": "",
-   "home_reports": 0
-  },
-  {
-   "store": "dollar_general",
-   "name": "Kellogg’s Frosted Flakes Strawberry Milkshake Cereal, 11.6 oz",
-   "aka": [],
-   "upc": null,
-   "sku": "41192100536",
-   "price": 0.01,
-   "retail": null,
-   "first_reported": "2026-12-22",
-   "last_seen": "2026-12-22",
-   "image": null,
-   "sources": [
-    {
-     "name": "Penny General list 2026-12-22",
-     "url": "https://pennygeneral.net/lists/2026-12-22",
-     "date": "2026-12-22"
-    }
-   ],
-   "source_count": 1,
-   "id": "dg:41192100536",
-   "sku_display": "41192100536",
+   "id": "dg:072785144842",
+   "sku_display": "41193901",
    "notes": "",
    "home_reports": 0
   },
@@ -8624,18 +10998,23 @@
   },
   {
    "store": "dollar_general",
-   "name": "Chester’s Fries Corn Snacks, Ranch Flavored, 2 ozUPC",
+   "name": "Chester's Fries Ranch 2 oz",
    "aka": [
-    "Chester’s Fries Ranch, 2 oz"
+    "Chester’s Fries Corn Snacks, Ranch Flavored, 2 ozUPC"
    ],
    "upc": "028400755337",
    "sku": "41832101",
    "price": 0.01,
    "retail": null,
    "first_reported": "2026-12-22",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "image": "https://s7d1.scene7.com/is/image/dolgen/dg-41832101-1?wid=300&hei=300",
    "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    },
     {
      "name": "Penny General list 2026-12-22",
      "url": "https://pennygeneral.net/lists/2026-12-22",
@@ -8650,7 +11029,7 @@
   },
   {
    "store": "dollar_general",
-   "name": "Chester’s Fries Carolina Style BBQ, 2 oz",
+   "name": "Chester's Fries Carolina Style BBQ 2 oz",
    "aka": [
     "Chester’s Fries Corn Snacks, Carolina Style BBQ Flavored, 2 ozUPC"
    ],
@@ -8659,9 +11038,14 @@
    "price": 0.01,
    "retail": null,
    "first_reported": "2026-12-22",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "image": "https://s7d1.scene7.com/is/image/dolgen/dg-41832201-1?wid=300&hei=300",
    "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    },
     {
      "name": "Penny General list 2026-12-22",
      "url": "https://pennygeneral.net/lists/2026-12-22",
@@ -8839,6 +11223,78 @@
    "source_count": 1,
    "id": "dg:430002424823",
    "sku_display": "",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "Studio Selection SPF 100 Sport Spray 5.5oz",
+   "aka": [],
+   "upc": "199579000419",
+   "sku": "43403701",
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "image": "https://s7d1.scene7.com/is/image/dolgen/dg-43403701-1",
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:199579000419",
+   "sku_display": "43403701",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "Studio Selection SPF 15 Tanning Spray 5.5oz",
+   "aka": [],
+   "upc": "199579000402",
+   "sku": "43403801",
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "image": "https://s7d1.scene7.com/is/image/dolgen/dg-43403801-1",
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:199579000402",
+   "sku_display": "43403801",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "Wyler's Light WaterTok Ice Pops 10ct",
+   "aka": [],
+   "upc": "072392605101",
+   "sku": "43613901",
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "image": "https://s7d1.scene7.com/is/image/dolgen/dg-43613901-1",
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:072392605101",
+   "sku_display": "43613901",
    "notes": "",
    "home_reports": 0
   },
@@ -11515,6 +13971,30 @@
    "source_count": 1,
    "id": "dg:430002403699",
    "sku_display": "43866201",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "Wyler's Italian Ice Tropical 8ct",
+   "aka": [],
+   "upc": "072392948048",
+   "sku": "43867001",
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "image": "https://s7d1.scene7.com/is/image/dolgen/dg-43867001-1",
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:072392948048",
+   "sku_display": "43867001",
    "notes": "",
    "home_reports": 0
   },
@@ -16878,6 +19358,78 @@
   },
   {
    "store": "dollar_general",
+   "name": "Pure Kick Hydration Cotton Candy 6ct",
+   "aka": [],
+   "upc": "072392321537",
+   "sku": "44012401",
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "image": "https://s7d1.scene7.com/is/image/dolgen/dg-44012401-1",
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:072392321537",
+   "sku_display": "44012401",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "Pure Kick Hydration Orange Cream 6ct",
+   "aka": [],
+   "upc": "072392321520",
+   "sku": "44012501",
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "image": "https://s7d1.scene7.com/is/image/dolgen/dg-44012501-1",
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:072392321520",
+   "sku_display": "44012501",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "Pure Kick Hydration Ice Pop 6ct",
+   "aka": [],
+   "upc": "072392321513",
+   "sku": "44012601",
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "image": "https://s7d1.scene7.com/is/image/dolgen/dg-44012601-1",
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:072392321513",
+   "sku_display": "44012601",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
    "name": "Harvest Metal Plaid Pumpkin Pick Décor",
    "aka": [
     "Harvest Metal Plaid Pumpkin Pick DécorUPC"
@@ -22064,16 +24616,119 @@
   },
   {
    "store": "dollar_general",
-   "name": "Sweet Smiles USA Patriotic Cherry-Raspberry Chewy Candy Sticks, 11 ct",
+   "name": "Kool-Aid Sours Frostbite 16oz",
    "aka": [],
+   "upc": "043000096703",
+   "sku": "44063601",
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "image": "https://s7d1.scene7.com/is/image/dolgen/dg-44063601-1",
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:043000096703",
+   "sku_display": "44063601",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "Kool-Aid Sours Watermelon Blast 16oz",
+   "aka": [],
+   "upc": "043000096697",
+   "sku": "44063801",
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "image": "https://s7d1.scene7.com/is/image/dolgen/dg-44063801-1",
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:043000096697",
+   "sku_display": "44063801",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "Capri Sun Summer Blast Passion Fruit Mango 10ct",
+   "aka": [],
+   "upc": "087684011744",
+   "sku": "44066101",
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "image": "https://s7d1.scene7.com/is/image/dolgen/dg-44066101-1",
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:087684011744",
+   "sku_display": "44066101",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "Kool-Aid Jammers Sharkleberry Fin 10ct",
+   "aka": [],
+   "upc": "043000065716",
+   "sku": "44066201",
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "image": "https://s7d1.scene7.com/is/image/dolgen/dg-44066201-1",
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:043000065716",
+   "sku_display": "44066201",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "Sweet Smiles Candy Sticks Chewy Bursts 4.2 oz",
+   "aka": [
+    "Sweet Smiles USA Patriotic Cherry-Raspberry Chewy Candy Sticks, 11 ct"
+   ],
    "upc": "754177876325",
    "sku": "44095101",
    "price": 0.01,
    "retail": null,
    "first_reported": "2026-12-22",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "image": "https://s7d1.scene7.com/is/image/dolgen/dg-44095101-1",
    "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    },
     {
      "name": "Penny General list 2026-12-22",
      "url": "https://pennygeneral.net/lists/2026-12-22",
@@ -22870,16 +25525,23 @@
   },
   {
    "store": "dollar_general",
-   "name": "Sweet Smiles Patriotic Lollipop Bouquet, 1.2 oz",
-   "aka": [],
+   "name": "Sweet Smiles Lollipop RWB 5 ct",
+   "aka": [
+    "Sweet Smiles Patriotic Lollipop Bouquet, 1.2 oz"
+   ],
    "upc": "199284740006",
    "sku": "44184101",
    "price": 0.01,
    "retail": null,
    "first_reported": "2026-12-22",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "image": "https://s7d1.scene7.com/is/image/dolgen/dg-44184101-1",
    "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    },
     {
      "name": "Penny General list 2026-12-22",
      "url": "https://pennygeneral.net/lists/2026-12-22",
@@ -23518,6 +26180,30 @@
   },
   {
    "store": "dollar_general",
+   "name": "Spectracide Foaming Wasp & Hornet Killer 14oz — (listed )",
+   "aka": [],
+   "upc": "071121974044",
+   "sku": "44219201",
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "image": "https://s7d1.scene7.com/is/image/dolgen/dg-44219201-1",
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:071121974044",
+   "sku_display": "44219201",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
    "name": "Perfect Harvest Scented Sachets, 2 ct, 3 Assorted ScentsUPC",
    "aka": [],
    "upc": "671770032340",
@@ -23718,16 +26404,143 @@
   },
   {
    "store": "dollar_general",
-   "name": "Cookie Dough Bites Chocolate Chip, 2.6 oz",
+   "name": "Sweet Baby Ray's Original Smokehouse Sausage Sticks 5 oz",
    "aka": [],
+   "upc": null,
+   "sku": "47500019958",
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "image": null,
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:47500019958",
+   "sku_display": "47500019958",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "Beech-Nut Pouch Veggie Car Zucc Pear",
+   "aka": [],
+   "upc": null,
+   "sku": "52200010310",
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "image": null,
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:52200010310",
+   "sku_display": "52200010310",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "Beech-Nut Pouch Fruities Pear Ban Rsbry",
+   "aka": [],
+   "upc": null,
+   "sku": "52200011058",
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "image": null,
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:52200011058",
+   "sku_display": "52200011058",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "Beech-Nut Pouch Yogurt Ban Mixed Bry",
+   "aka": [],
+   "upc": null,
+   "sku": "52200011126",
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "image": null,
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:52200011126",
+   "sku_display": "52200011126",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "Hamburger Helper Cheeseburger Mac",
+   "aka": [],
+   "upc": "652729710632",
+   "sku": null,
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "image": "https://i5.walmartimages.com/asr/19589824-0211-46e5-b2be-3fc8d47f195e.b279d2ebb92e5213b06542581f4a7dcb.jpeg?odnHeight=450&odnWidth=450&odnBg=ffffff",
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:652729710632",
+   "sku_display": "",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "Taste of Nature Theater Box Chocolate Chip 2.6 oz",
+   "aka": [
+    "Cookie Dough Bites Chocolate Chip, 2.6 oz"
+   ],
    "upc": "655956025654",
    "sku": null,
    "price": 0.01,
    "retail": null,
    "first_reported": "2026-12-22",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "image": "https://target.scene7.com/is/image/Target/GUEST_1f1dd929-b1db-4101-91cd-683b55ed968c?wid=1000&hei=1000",
    "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    },
     {
      "name": "Penny General list 2026-12-22",
      "url": "https://pennygeneral.net/lists/2026-12-22",
@@ -23742,16 +26555,23 @@
   },
   {
    "store": "dollar_general",
-   "name": "Cookie Dough Bites Cookies N’ Cream, 2.6 oz",
-   "aka": [],
+   "name": "Taste of Nature Theater Box Cookies & Cream 2.6 oz",
+   "aka": [
+    "Cookie Dough Bites Cookies N’ Cream, 2.6 oz"
+   ],
    "upc": "655956025678",
    "sku": null,
    "price": 0.01,
    "retail": null,
    "first_reported": "2026-12-22",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "image": "https://target.scene7.com/is/image/Target/GUEST_c596890f-7094-4d34-9720-96bef6605110?wid=1000&hei=1000",
    "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    },
     {
      "name": "Penny General list 2026-12-22",
      "url": "https://pennygeneral.net/lists/2026-12-22",
@@ -23790,16 +26610,47 @@
   },
   {
    "store": "dollar_general",
-   "name": "DG Health Menthol Drops, 80 ct",
+   "name": "Rachael Ray Dry Dog Food Chicken Veggie 12 lb",
    "aka": [],
    "upc": null,
+   "sku": "71190516336",
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "image": null,
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:71190516336",
+   "sku_display": "71190516336",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "DG Health Cough Drops Vapor Menthol 45 ct",
+   "aka": [
+    "DG Health Menthol Drops, 80 ct"
+   ],
+   "upc": "072084068085",
    "sku": "72084068085",
    "price": 0.01,
    "retail": null,
    "first_reported": "2026-12-22",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "image": null,
    "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    },
     {
      "name": "Penny General list 2026-12-22",
      "url": "https://pennygeneral.net/lists/2026-12-22",
@@ -23807,8 +26658,224 @@
     }
    ],
    "source_count": 1,
-   "id": "dg:72084068085",
+   "id": "dg:072084068085",
    "sku_display": "72084068085",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "Airheads Rainbow Bites Xtremes Berry Fr End ck (2L) — M&M White Chocolate Candy Lemon Meringue Pie 1.35 oz — M&M Dark Chocolate Candy Cherry 1.5 oz",
+   "aka": [],
+   "upc": null,
+   "sku": "73390009038",
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "image": null,
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:73390009038",
+   "sku_display": "73390009038",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "Conair Double Ceramic Triple Barrel Waver",
+   "aka": [],
+   "upc": null,
+   "sku": "74108390325",
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "image": null,
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:74108390325",
+   "sku_display": "74108390325",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "Clover Valley Cola, 12 ct",
+   "aka": [],
+   "upc": null,
+   "sku": "74390001930",
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "image": null,
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:74390001930",
+   "sku_display": "74390001930",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "Clover Valley Root Beer, 12 ct",
+   "aka": [],
+   "upc": null,
+   "sku": "74390001954",
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "image": null,
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:74390001954",
+   "sku_display": "74390001954",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "Clover Valley Dr Topper Soda, 12 pk",
+   "aka": [],
+   "upc": null,
+   "sku": "74390001978",
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "image": null,
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:74390001978",
+   "sku_display": "74390001978",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "AXE Apollo Sage & Cedarwood Deodorant Twin Pack, 1.7oz, 2ct",
+   "aka": [],
+   "upc": null,
+   "sku": "79400474360",
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "image": null,
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:79400474360",
+   "sku_display": "79400474360",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "Airheads Snowcone Pouch Blue Raspberry 6oz",
+   "aka": [],
+   "upc": "810083570136",
+   "sku": null,
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "image": null,
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:810083570136",
+   "sku_display": "",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "Tampico Island Punch Freezer Bars 6oz",
+   "aka": [],
+   "upc": "810083570433",
+   "sku": null,
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "image": null,
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:810083570433",
+   "sku_display": "",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "Airheads Snowcone Pouch Sour Watermelon 6oz",
+   "aka": [],
+   "upc": "810083570457",
+   "sku": null,
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "image": null,
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:810083570457",
+   "sku_display": "",
    "notes": "",
    "home_reports": 0
   },
@@ -23862,16 +26929,191 @@
   },
   {
    "store": "dollar_general",
-   "name": "Emergen-C Immune+ Triple Action Powder, Super Orange, 30 ct",
+   "name": "Skittles Wild Berry Drink 14oz",
    "aka": [],
+   "upc": "850057068009",
+   "sku": null,
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "image": "https://i5.walmartimages.com/asr/b1d27692-bc2b-4df1-95e7-fa0dc481a49a.75ddef1a85f2031b70c0b1cdc54fe11c.jpeg?odnHeight=450&odnWidth=450&odnBg=ffffff",
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:850057068009",
+   "sku_display": "",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "Skittles Tropical Drink 14oz",
+   "aka": [],
+   "upc": "850057068023",
+   "sku": null,
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "image": null,
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:850057068023",
+   "sku_display": "",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "Skittles Original Drink 14oz",
+   "aka": [],
+   "upc": "850057068061",
+   "sku": null,
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "image": null,
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:850057068061",
+   "sku_display": "",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "Dole Lemonade Drink Mix 6ct",
+   "aka": [],
+   "upc": "850063266109",
+   "sku": null,
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "image": null,
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:850063266109",
+   "sku_display": "",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "ICEE Freezer Pouch Cola 6oz",
+   "aka": [],
+   "upc": "854025008295",
+   "sku": null,
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "image": null,
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:854025008295",
+   "sku_display": "",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "ICEE Freezer Pouch Blue Raspberry 6oz",
+   "aka": [],
+   "upc": "854025008455",
+   "sku": null,
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "image": "https://i5.walmartimages.com/asr/3fe9c5c9-186d-49e4-bc17-d3740bc91cd2.1c5ef6cfe0bd912ec8c575d1c73d8466.jpeg?odnHeight=450&odnWidth=450&odnBg=ffffff",
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:854025008455",
+   "sku_display": "",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "ICEE Freezer Pouch Fruit Punch 6oz",
+   "aka": [],
+   "upc": "854025008967",
+   "sku": null,
+   "price": 0.01,
+   "retail": null,
+   "first_reported": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "image": null,
+   "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    }
+   ],
+   "source_count": 1,
+   "id": "dg:854025008967",
+   "sku_display": "",
+   "notes": "",
+   "home_reports": 0
+  },
+  {
+   "store": "dollar_general",
+   "name": "Emergen-C Immune Plus 30 ct",
+   "aka": [
+    "Emergen-C Immune+ Triple Action Powder, Super Orange, 30 ct"
+   ],
    "upc": "885898330251",
    "sku": null,
    "price": 0.01,
    "retail": null,
    "first_reported": "2026-12-22",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "image": "https://pics.walgreens.com/prodimg/664682/450.jpg",
    "sources": [
+    {
+     "name": "Penny General list 2026-12-23",
+     "url": "https://pennygeneral.net/lists/2026-12-23",
+     "date": "2026-12-23"
+    },
     {
      "name": "Penny General list 2026-12-22",
      "url": "https://pennygeneral.net/lists/2026-12-22",
