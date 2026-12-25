@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "window_days": 30,
  "home_area": {
   "label": "Clarksville / Nashville",
@@ -44,9 +44,9 @@
  "stores": {
   "home_depot": {
    "name": "Home Depot",
-   "as_of": "2026-12-24",
-   "fetched": "2026-12-24",
-   "count": 125,
+   "as_of": "2026-12-25",
+   "fetched": "2026-12-25",
+   "count": 121,
    "sources": [
     {
      "name": "PennyCentral",
@@ -75,12 +75,13 @@
     }
    ],
    "note": "Lowe's has no official penny list; at Lowe's most 'penny' items ring up at 2¢.",
-   "stale": false
+   "stale": true,
+   "last_error": "2026-12-25: FetchError: ClearanceFinds guide: no monthly Lowe's penny list link found"
   },
   "dollar_general": {
    "name": "Dollar General",
    "as_of": "2026-12-23",
-   "fetched": "2026-12-24",
+   "fetched": "2026-12-25",
    "count": 797,
    "sources": [
     {
@@ -1123,44 +1124,6 @@
    "price": 0.01
   },
   {
-   "sku": "1007608689",
-   "sku_display": "1007-608-689",
-   "name": "Milwaukee PACKOUT M18 Battery Rack",
-   "brand": "Milwaukee",
-   "model": null,
-   "retail": 24.97,
-   "internet_number": null,
-   "reports": 8,
-   "states": {
-    "TX": 2,
-    "CA": 3,
-    "NY": 2,
-    "TN": 1
-   },
-   "first_reported": "2026-11-17",
-   "last_seen": "2026-11-24",
-   "image": null,
-   "sources": [
-    {
-     "name": "Penny Recon",
-     "url": "https://www.pennyrecon.com/item/1007608689/"
-    }
-   ],
-   "upc": "045242618026",
-   "upc_sources": [
-    "Penny Recon"
-   ],
-   "upc_verified": false,
-   "upc_alt": [],
-   "home_reports": 1,
-   "state_count": 4,
-   "receipt_verified": null,
-   "notes": "",
-   "store": "home_depot",
-   "id": "hd:1007608689",
-   "price": 0.01
-  },
-  {
    "sku": "1012951109",
    "sku_display": "1012-951-109",
    "name": "Medium Anti-Vibration Work Glove",
@@ -1622,44 +1585,6 @@
    "notes": "",
    "store": "home_depot",
    "id": "hd:735996",
-   "price": 0.01
-  },
-  {
-   "sku": "1005447581",
-   "sku_display": "1005-447-581",
-   "name": "5-Tier Steel Wire Shelving Unit with Casters in Chrome (48 in. W x 72 in. H x 18 in. D)",
-   "brand": "HDX",
-   "model": null,
-   "retail": 159.0,
-   "internet_number": null,
-   "reports": 4,
-   "states": {
-    "WI": 1,
-    "CT": 1,
-    "UT": 1,
-    "TN": 1
-   },
-   "first_reported": "2026-11-17",
-   "last_seen": "2026-11-24",
-   "image": null,
-   "sources": [
-    {
-     "name": "Penny Recon",
-     "url": "https://www.pennyrecon.com/item/1005447581/"
-    }
-   ],
-   "upc": "886096003909",
-   "upc_sources": [
-    "Penny Recon"
-   ],
-   "upc_verified": false,
-   "upc_alt": [],
-   "home_reports": 1,
-   "state_count": 4,
-   "receipt_verified": null,
-   "notes": "",
-   "store": "home_depot",
-   "id": "hd:1005447581",
    "price": 0.01
   },
   {
@@ -3022,42 +2947,6 @@
    "price": 0.01
   },
   {
-   "sku": "1013994799",
-   "sku_display": "1013-994-799",
-   "name": "Video Doorbell System - Wireless - Battery Operated Smart Video Doorbell Camera and Included Sync Module Core,White",
-   "brand": "Blink",
-   "model": null,
-   "retail": 41.63,
-   "internet_number": null,
-   "reports": 2,
-   "states": {
-    "NM": 1,
-    "CA": 1
-   },
-   "first_reported": "2026-11-23",
-   "last_seen": "2026-11-24",
-   "image": null,
-   "sources": [
-    {
-     "name": "Penny Recon",
-     "url": "https://www.pennyrecon.com/item/1013994799/"
-    }
-   ],
-   "upc": "840414660892",
-   "upc_sources": [
-    "Penny Recon"
-   ],
-   "upc_verified": false,
-   "upc_alt": [],
-   "home_reports": 0,
-   "state_count": 2,
-   "receipt_verified": null,
-   "notes": "",
-   "store": "home_depot",
-   "id": "hd:1013994799",
-   "price": 0.01
-  },
-  {
    "sku": "1015305214",
    "sku_display": "1015-305-214",
    "name": "Craft Home Filtered Handheld Shower w/ Massage Brush, 15-Stage Chlorine Filtration, 3-Spray Settings, 60 in. Hose Silver",
@@ -3127,41 +3016,6 @@
    "notes": "",
    "store": "home_depot",
    "id": "hd:633453",
-   "price": 0.01
-  },
-  {
-   "sku": "766881",
-   "sku_display": "766-881",
-   "name": "4 oz. in A Bottle Synthetic Fuel Additive",
-   "brand": "Mechanic in a Bottle",
-   "model": null,
-   "retail": 7.97,
-   "internet_number": null,
-   "reports": 2,
-   "states": {
-    "FL": 2
-   },
-   "first_reported": "2026-11-21",
-   "last_seen": "2026-11-24",
-   "image": null,
-   "sources": [
-    {
-     "name": "Penny Recon",
-     "url": "https://www.pennyrecon.com/item/766881/"
-    }
-   ],
-   "upc": "856202002027",
-   "upc_sources": [
-    "Penny Recon"
-   ],
-   "upc_verified": false,
-   "upc_alt": [],
-   "home_reports": 0,
-   "state_count": 1,
-   "receipt_verified": null,
-   "notes": "",
-   "store": "home_depot",
-   "id": "hd:766881",
    "price": 0.01
   },
   {
