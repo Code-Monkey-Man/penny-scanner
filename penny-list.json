@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "window_days": 30,
  "home_area": {
   "label": "Clarksville / Nashville",
@@ -44,9 +44,9 @@
  "stores": {
   "home_depot": {
    "name": "Home Depot",
-   "as_of": "2026-12-25",
-   "fetched": "2026-12-25",
-   "count": 121,
+   "as_of": "2026-12-26",
+   "fetched": "2026-12-26",
+   "count": 115,
    "sources": [
     {
      "name": "PennyCentral",
@@ -63,7 +63,7 @@
   "lowes": {
    "name": "Lowe's",
    "as_of": "2026-12-03",
-   "fetched": "2026-12-24",
+   "fetched": "2026-12-26",
    "count": 47,
    "sources": [
     {
@@ -75,13 +75,12 @@
     }
    ],
    "note": "Lowe's has no official penny list; at Lowe's most 'penny' items ring up at 2¢.",
-   "stale": true,
-   "last_error": "2026-12-25: FetchError: ClearanceFinds guide: no monthly Lowe's penny list link found"
+   "stale": false
   },
   "dollar_general": {
    "name": "Dollar General",
    "as_of": "2026-12-23",
-   "fetched": "2026-12-25",
+   "fetched": "2026-12-26",
    "count": 797,
    "sources": [
     {
@@ -921,46 +920,6 @@
    "notes": "",
    "store": "home_depot",
    "id": "hd:317603",
-   "price": 0.01
-  },
-  {
-   "sku": "1004372760",
-   "sku_display": "1004-372-760",
-   "name": "15 Amp 10 in. Portable Corded Pro Jobsite Table Saw with Stand",
-   "brand": "RIDGID",
-   "model": null,
-   "retail": 549.0,
-   "internet_number": null,
-   "reports": 9,
-   "states": {
-    "SC": 2,
-    "CA": 2,
-    "VA": 1,
-    "OH": 1,
-    "AZ": 1,
-    "FL": 2
-   },
-   "first_reported": "2026-11-11",
-   "last_seen": "2026-11-25",
-   "image": null,
-   "sources": [
-    {
-     "name": "Penny Recon",
-     "url": "https://www.pennyrecon.com/item/1004372760/"
-    }
-   ],
-   "upc": "648846071206",
-   "upc_sources": [
-    "Penny Recon"
-   ],
-   "upc_verified": false,
-   "upc_alt": [],
-   "home_reports": 0,
-   "state_count": 6,
-   "receipt_verified": null,
-   "notes": "",
-   "store": "home_depot",
-   "id": "hd:1004372760",
    "price": 0.01
   },
   {
@@ -3910,72 +3869,6 @@
    "price": 0.01
   },
   {
-   "sku": "1010898490",
-   "sku_display": "1010-898-490",
-   "name": "3 in. H x 2 in. W Matte Black Aluminum Deck Railing Stair Bracket Kit for 36 in. high system",
-   "brand": "Peak Aluminum Railing",
-   "model": null,
-   "retail": 56.97,
-   "internet_number": null,
-   "reports": 1,
-   "states": {
-    "GA": 1
-   },
-   "first_reported": "2026-11-25",
-   "last_seen": "2026-11-25",
-   "image": null,
-   "sources": [
-    {
-     "name": "Penny Recon",
-     "url": "https://www.pennyrecon.com/item/1010898490/"
-    }
-   ],
-   "upc": null,
-   "upc_sources": [],
-   "upc_verified": false,
-   "upc_alt": [],
-   "home_reports": 0,
-   "state_count": 1,
-   "receipt_verified": null,
-   "notes": "",
-   "store": "home_depot",
-   "id": "hd:1010898490",
-   "price": 0.01
-  },
-  {
-   "sku": "1010898517",
-   "sku_display": "1010-898-517",
-   "name": "3 in. H x 2.5 in. W Matte Black Aluminum Deck Railing Horizontal Angle Bracket Kit for 36 in. high system",
-   "brand": "Peak Aluminum Railing",
-   "model": null,
-   "retail": 63.97,
-   "internet_number": null,
-   "reports": 1,
-   "states": {
-    "GA": 1
-   },
-   "first_reported": "2026-11-25",
-   "last_seen": "2026-11-25",
-   "image": null,
-   "sources": [
-    {
-     "name": "Penny Recon",
-     "url": "https://www.pennyrecon.com/item/1010898517/"
-    }
-   ],
-   "upc": null,
-   "upc_sources": [],
-   "upc_verified": false,
-   "upc_alt": [],
-   "home_reports": 0,
-   "state_count": 1,
-   "receipt_verified": null,
-   "notes": "",
-   "store": "home_depot",
-   "id": "hd:1010898517",
-   "price": 0.01
-  },
-  {
    "sku": "1011007014",
    "sku_display": "1011-007-014",
    "name": "80 CFM Ceiling/Wall Mount Easy Roomside Installation Bathroom/Bath Exhaust Fan with 5 Level LED Lighting, ENERGY STAR",
@@ -4141,39 +4034,6 @@
    "price": 0.01
   },
   {
-   "sku": "1013662637",
-   "sku_display": "1013-662-637",
-   "name": "36 in. H Aluminum Mid Post Kit in Matte Black for Cable Deck Railing",
-   "brand": "Peak Products",
-   "model": null,
-   "retail": 164.0,
-   "internet_number": null,
-   "reports": 1,
-   "states": {
-    "GA": 1
-   },
-   "first_reported": "2026-11-25",
-   "last_seen": "2026-11-25",
-   "image": null,
-   "sources": [
-    {
-     "name": "Penny Recon",
-     "url": "https://www.pennyrecon.com/item/1013662637/"
-    }
-   ],
-   "upc": null,
-   "upc_sources": [],
-   "upc_verified": false,
-   "upc_alt": [],
-   "home_reports": 0,
-   "state_count": 1,
-   "receipt_verified": null,
-   "notes": "",
-   "store": "home_depot",
-   "id": "hd:1013662637",
-   "price": 0.01
-  },
-  {
    "sku": "1013748572",
    "sku_display": "1013-748-572",
    "name": "(3-Pack) 10-Year Battery Powered Mini Smoke and Fire Detector with Photoelectric Sensor",
@@ -4204,72 +4064,6 @@
    "notes": "",
    "store": "home_depot",
    "id": "hd:1013748572",
-   "price": 0.01
-  },
-  {
-   "sku": "1014161663",
-   "sku_display": "1014-161-663",
-   "name": "36 in. H x 5-11/16 in. W Matte Black Aluminum Deck Railing End Post Kit",
-   "brand": "PEAK Aluminum Railing",
-   "model": null,
-   "retail": 99.0,
-   "internet_number": null,
-   "reports": 1,
-   "states": {
-    "GA": 1
-   },
-   "first_reported": "2026-11-25",
-   "last_seen": "2026-11-25",
-   "image": null,
-   "sources": [
-    {
-     "name": "Penny Recon",
-     "url": "https://www.pennyrecon.com/item/1014161663/"
-    }
-   ],
-   "upc": null,
-   "upc_sources": [],
-   "upc_verified": false,
-   "upc_alt": [],
-   "home_reports": 0,
-   "state_count": 1,
-   "receipt_verified": null,
-   "notes": "",
-   "store": "home_depot",
-   "id": "hd:1014161663",
-   "price": 0.01
-  },
-  {
-   "sku": "1014161742",
-   "sku_display": "1014-161-742",
-   "name": "42 in. H x 5-11/16 in. W Matte Black Aluminum Deck Railing Stair Post Kit",
-   "brand": "PEAK Aluminum Railing",
-   "model": null,
-   "retail": 109.0,
-   "internet_number": null,
-   "reports": 1,
-   "states": {
-    "GA": 1
-   },
-   "first_reported": "2026-11-25",
-   "last_seen": "2026-11-25",
-   "image": null,
-   "sources": [
-    {
-     "name": "Penny Recon",
-     "url": "https://www.pennyrecon.com/item/1014161742/"
-    }
-   ],
-   "upc": null,
-   "upc_sources": [],
-   "upc_verified": false,
-   "upc_alt": [],
-   "home_reports": 0,
-   "state_count": 1,
-   "receipt_verified": null,
-   "notes": "",
-   "store": "home_depot",
-   "id": "hd:1014161742",
    "price": 0.01
   },
   {
