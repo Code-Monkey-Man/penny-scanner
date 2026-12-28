@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "window_days": 30,
  "home_area": {
   "label": "Clarksville / Nashville",
@@ -44,9 +44,9 @@
  "stores": {
   "home_depot": {
    "name": "Home Depot",
-   "as_of": "2026-12-27",
-   "fetched": "2026-12-27",
-   "count": 111,
+   "as_of": "2026-12-28",
+   "fetched": "2026-12-28",
+   "count": 108,
    "sources": [
     {
      "name": "PennyCentral",
@@ -63,7 +63,7 @@
   "lowes": {
    "name": "Lowe's",
    "as_of": "2026-12-03",
-   "fetched": "2026-12-27",
+   "fetched": "2026-12-28",
    "count": 47,
    "sources": [
     {
@@ -80,7 +80,7 @@
   "dollar_general": {
    "name": "Dollar General",
    "as_of": "2026-12-29",
-   "fetched": "2026-12-27",
+   "fetched": "2026-12-28",
    "count": 25,
    "sources": [
     {
@@ -1460,43 +1460,6 @@
    "price": 0.01
   },
   {
-   "sku": "1013220221",
-   "sku_display": "1013-220-221",
-   "name": "2 in. Cordless 0° Straight Nail Coil Siding and Fencing Nailer",
-   "brand": "Paslode",
-   "model": null,
-   "retail": 489.0,
-   "internet_number": null,
-   "reports": 5,
-   "states": {
-    "MD": 2,
-    "FL": 2,
-    "NY": 1
-   },
-   "first_reported": "2026-10-28",
-   "last_seen": "2026-11-27",
-   "image": null,
-   "sources": [
-    {
-     "name": "Penny Recon",
-     "url": "https://www.pennyrecon.com/item/1013220221/"
-    }
-   ],
-   "upc": "759501401198",
-   "upc_sources": [
-    "Penny Recon"
-   ],
-   "upc_verified": false,
-   "upc_alt": [],
-   "home_reports": 0,
-   "state_count": 3,
-   "receipt_verified": null,
-   "notes": "",
-   "store": "home_depot",
-   "id": "hd:1013220221",
-   "price": 0.01
-  },
-  {
    "sku": "735996",
    "sku_display": "735-996",
    "name": "36 in. Floating Shelf",
@@ -1748,42 +1711,6 @@
    "notes": "",
    "store": "home_depot",
    "id": "hd:1005758013",
-   "price": 0.01
-  },
-  {
-   "sku": "1006675268",
-   "sku_display": "1006-675-268",
-   "name": "Tupelo 30 in. W x 19 in. D x 34 in. H Single Sink Bath Vanity in Midnight Blue with White Engineered Stone Top",
-   "brand": "Home Decorators Collection",
-   "model": null,
-   "retail": 329.0,
-   "internet_number": null,
-   "reports": 3,
-   "states": {
-    "CO": 2,
-    "IL": 1
-   },
-   "first_reported": "2026-11-10",
-   "last_seen": "2026-11-27",
-   "image": null,
-   "sources": [
-    {
-     "name": "Penny Recon",
-     "url": "https://www.pennyrecon.com/item/1006675268/"
-    }
-   ],
-   "upc": "828796037143",
-   "upc_sources": [
-    "Penny Recon"
-   ],
-   "upc_verified": false,
-   "upc_alt": [],
-   "home_reports": 0,
-   "state_count": 2,
-   "receipt_verified": null,
-   "notes": "",
-   "store": "home_depot",
-   "id": "hd:1006675268",
    "price": 0.01
   },
   {
@@ -2288,42 +2215,6 @@
    "notes": "",
    "store": "home_depot",
    "id": "hd:1005138294",
-   "price": 0.01
-  },
-  {
-   "sku": "1005617865",
-   "sku_display": "1005-617-865",
-   "name": "15 Amp White Duplex Tamper-Resistant Outlets with 6 Amp USB Dual Type-C Power Delivery In-Wall Chargers",
-   "brand": "Leviton",
-   "model": null,
-   "retail": 39.99,
-   "internet_number": null,
-   "reports": 2,
-   "states": {
-    "DE": 1,
-    "UT": 1
-   },
-   "first_reported": "2026-11-21",
-   "last_seen": "2026-11-27",
-   "image": null,
-   "sources": [
-    {
-     "name": "Penny Recon",
-     "url": "https://www.pennyrecon.com/item/1005617865/"
-    }
-   ],
-   "upc": "078477978573",
-   "upc_sources": [
-    "Penny Recon"
-   ],
-   "upc_verified": false,
-   "upc_alt": [],
-   "home_reports": 0,
-   "state_count": 2,
-   "receipt_verified": null,
-   "notes": "",
-   "store": "home_depot",
-   "id": "hd:1005617865",
    "price": 0.01
   },
   {
