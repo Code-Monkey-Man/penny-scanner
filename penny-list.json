@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "window_days": 30,
  "home_area": {
   "label": "Clarksville / Nashville",
@@ -44,9 +44,9 @@
  "stores": {
   "home_depot": {
    "name": "Home Depot",
-   "as_of": "2026-12-29",
-   "fetched": "2026-12-29",
-   "count": 106,
+   "as_of": "2026-12-30",
+   "fetched": "2026-12-30",
+   "count": 101,
    "sources": [
     {
      "name": "PennyCentral",
@@ -76,12 +76,12 @@
    ],
    "note": "Lowe's has no official penny list; at Lowe's most 'penny' items ring up at 2¢.",
    "stale": true,
-   "last_error": "2026-12-29: FetchError: ClearanceFinds guide: no monthly Lowe's penny list link found"
+   "last_error": "2026-12-30: FetchError: ClearanceFinds guide: no monthly Lowe's penny list link found"
   },
   "dollar_general": {
    "name": "Dollar General",
    "as_of": "2026-12-29",
-   "fetched": "2026-12-29",
+   "fetched": "2026-12-30",
    "count": 797,
    "sources": [
     {
@@ -187,69 +187,6 @@
    "notes": "",
    "store": "home_depot",
    "id": "hd:168674",
-   "price": 0.01
-  },
-  {
-   "sku": "1007712596",
-   "sku_display": "1007-712-596",
-   "name": "Packout 19.5 in. W x 14.7 in. H x 14.5 in. D Cabinet in Red (1-Piece)",
-   "brand": "Milwaukee",
-   "model": null,
-   "retail": 149.0,
-   "internet_number": null,
-   "reports": 121,
-   "states": {
-    "CA": 25,
-    "MO": 5,
-    "ID": 1,
-    "NJ": 7,
-    "FL": 10,
-    "NV": 3,
-    "KS": 3,
-    "MI": 11,
-    "NY": 3,
-    "TX": 13,
-    "PA": 6,
-    "AL": 2,
-    "CO": 1,
-    "WI": 2,
-    "OR": 1,
-    "CT": 3,
-    "IN": 1,
-    "AZ": 2,
-    "MS": 3,
-    "OH": 2,
-    "IL": 3,
-    "WA": 1,
-    "MA": 2,
-    "OK": 1,
-    "TN": 3,
-    "UT": 1,
-    "NC": 4,
-    "GA": 1,
-    "AR": 1
-   },
-   "first_reported": "2026-02-01",
-   "last_seen": "2026-12-14",
-   "image": null,
-   "sources": [
-    {
-     "name": "Penny Recon",
-     "url": "https://www.pennyrecon.com/item/1007712596/"
-    }
-   ],
-   "upc": "0045242617593",
-   "upc_sources": [
-    "Penny Recon"
-   ],
-   "upc_verified": false,
-   "upc_alt": [],
-   "home_reports": 3,
-   "state_count": 29,
-   "receipt_verified": null,
-   "notes": "",
-   "store": "home_depot",
-   "id": "hd:1007712596",
    "price": 0.01
   },
   {
@@ -658,51 +595,6 @@
    "notes": "",
    "store": "home_depot",
    "id": "hd:1014175343",
-   "price": 0.01
-  },
-  {
-   "sku": "1004296682",
-   "sku_display": "1004-296-682",
-   "name": "Smart Lighting White Motion Activated Outdoor Integrated LED Spotlight Battery",
-   "brand": "Ring",
-   "model": null,
-   "retail": 39.99,
-   "internet_number": null,
-   "reports": 15,
-   "states": {
-    "TN": 1,
-    "IL": 2,
-    "GA": 1,
-    "FL": 1,
-    "MA": 1,
-    "NV": 2,
-    "NY": 1,
-    "IN": 1,
-    "CA": 3,
-    "OH": 1,
-    "WA": 1
-   },
-   "first_reported": "2026-10-16",
-   "last_seen": "2026-11-29",
-   "image": null,
-   "sources": [
-    {
-     "name": "Penny Recon",
-     "url": "https://www.pennyrecon.com/item/1004296682/"
-    }
-   ],
-   "upc": "842861105247",
-   "upc_sources": [
-    "Penny Recon"
-   ],
-   "upc_verified": false,
-   "upc_alt": [],
-   "home_reports": 1,
-   "state_count": 11,
-   "receipt_verified": null,
-   "notes": "",
-   "store": "home_depot",
-   "id": "hd:1004296682",
    "price": 0.01
   },
   {
@@ -1185,46 +1077,6 @@
    "notes": "",
    "store": "home_depot",
    "id": "hd:1010861874",
-   "price": 0.01
-  },
-  {
-   "sku": "1001514599",
-   "sku_display": "1001-514-599",
-   "name": "Alberson Collection 4-Light Brushed Nickel LED Vanity Light with Frosted Acrylic Shade",
-   "brand": "Home Decorators Collection",
-   "model": null,
-   "retail": 289.0,
-   "internet_number": null,
-   "reports": 6,
-   "states": {
-    "OH": 1,
-    "KS": 1,
-    "RI": 1,
-    "NM": 1,
-    "TX": 1,
-    "CO": 1
-   },
-   "first_reported": "2026-11-15",
-   "last_seen": "2026-11-29",
-   "image": null,
-   "sources": [
-    {
-     "name": "Penny Recon",
-     "url": "https://www.pennyrecon.com/item/1001514599/"
-    }
-   ],
-   "upc": "773546255677",
-   "upc_sources": [
-    "Penny Recon"
-   ],
-   "upc_verified": false,
-   "upc_alt": [],
-   "home_reports": 0,
-   "state_count": 6,
-   "receipt_verified": null,
-   "notes": "",
-   "store": "home_depot",
-   "id": "hd:1001514599",
    "price": 0.01
   },
   {
@@ -1863,40 +1715,6 @@
    "price": 0.01
   },
   {
-   "sku": "1013121027",
-   "sku_display": "1013-121-027",
-   "name": "9 in. 6/9 TPI AMPED Demo Demon Carbide Teeth Reciprocating Saw Blade for General Purpose Cuts (2-Pack)",
-   "brand": "DIABLO",
-   "model": null,
-   "retail": 17.88,
-   "internet_number": null,
-   "reports": 3,
-   "states": {
-    "NM": 2,
-    "TX": 1
-   },
-   "first_reported": "2026-11-23",
-   "last_seen": "2026-11-29",
-   "image": null,
-   "sources": [
-    {
-     "name": "Penny Recon",
-     "url": "https://www.pennyrecon.com/item/1013121027/"
-    }
-   ],
-   "upc": null,
-   "upc_sources": [],
-   "upc_verified": false,
-   "upc_alt": [],
-   "home_reports": 0,
-   "state_count": 2,
-   "receipt_verified": null,
-   "notes": "",
-   "store": "home_depot",
-   "id": "hd:1013121027",
-   "price": 0.01
-  },
-  {
    "sku": "1013675286",
    "sku_display": "1013-675-286",
    "name": "PACKOUT 19 in. Rolling Drawer Tool Box",
@@ -2110,40 +1928,6 @@
    "notes": "",
    "store": "home_depot",
    "id": "hd:1004161095",
-   "price": 0.01
-  },
-  {
-   "sku": "1004482542",
-   "sku_display": "1004-482-542",
-   "name": "28 in.-48 in. Single Curtain Rod in Brushed Nickel with Square Finial",
-   "brand": "StyleWell",
-   "model": null,
-   "retail": 800.99,
-   "internet_number": null,
-   "reports": 2,
-   "states": {
-    "GA": 1,
-    "TX": 1
-   },
-   "first_reported": "2025-12-30",
-   "last_seen": "2026-11-29",
-   "image": null,
-   "sources": [
-    {
-     "name": "Penny Recon",
-     "url": "https://www.pennyrecon.com/item/1004482542/"
-    }
-   ],
-   "upc": null,
-   "upc_sources": [],
-   "upc_verified": false,
-   "upc_alt": [],
-   "home_reports": 0,
-   "state_count": 2,
-   "receipt_verified": null,
-   "notes": "",
-   "store": "home_depot",
-   "id": "hd:1004482542",
    "price": 0.01
   },
   {
@@ -4001,39 +3785,6 @@
    "price": 0.01
   },
   {
-   "sku": "871381",
-   "sku_display": "871-381",
-   "name": "1-1/4 in. Platinum Closet Pole End Caps (2-Pack)",
-   "brand": "Everbilt",
-   "model": null,
-   "retail": 4.98,
-   "internet_number": null,
-   "reports": 1,
-   "states": {
-    "FL": 1
-   },
-   "first_reported": "2026-11-29",
-   "last_seen": "2026-11-29",
-   "image": null,
-   "sources": [
-    {
-     "name": "Penny Recon",
-     "url": "https://www.pennyrecon.com/item/871381/"
-    }
-   ],
-   "upc": null,
-   "upc_sources": [],
-   "upc_verified": false,
-   "upc_alt": [],
-   "home_reports": 0,
-   "state_count": 1,
-   "receipt_verified": null,
-   "notes": "",
-   "store": "home_depot",
-   "id": "hd:871381",
-   "price": 0.01
-  },
-  {
    "sku": "995999",
    "sku_display": "995-999",
    "name": "2 in. Black Rubber and Brass Hooded Ball Swivel Stem Caster with 80 lb. Load Rating",
@@ -4064,6 +3815,39 @@
    "notes": "",
    "store": "home_depot",
    "id": "hd:995999",
+   "price": 0.01
+  },
+  {
+   "sku": "1007712596",
+   "sku_display": "1007-712-596",
+   "name": "Packout 19.5 in. W x 14.7 in. H x 14.5 in. D Cabinet in Red (1-Piece)",
+   "brand": "Milwaukee",
+   "model": null,
+   "retail": 0.0,
+   "internet_number": null,
+   "reports": 0,
+   "states": {
+    "OH": 1
+   },
+   "first_reported": "2026-09-20",
+   "last_seen": "2026-12-29",
+   "image": null,
+   "sources": [
+    {
+     "name": "Penny Recon",
+     "url": "https://www.pennyrecon.com/item/1007712596/"
+    }
+   ],
+   "upc": null,
+   "upc_sources": [],
+   "upc_verified": false,
+   "upc_alt": [],
+   "home_reports": 0,
+   "state_count": 1,
+   "receipt_verified": null,
+   "notes": "",
+   "store": "home_depot",
+   "id": "hd:1007712596",
    "price": 0.01
   },
   {
