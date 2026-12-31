@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "window_days": 30,
  "home_area": {
   "label": "Clarksville / Nashville",
@@ -44,9 +44,9 @@
  "stores": {
   "home_depot": {
    "name": "Home Depot",
-   "as_of": "2026-12-30",
-   "fetched": "2026-12-30",
-   "count": 101,
+   "as_of": "2026-12-31",
+   "fetched": "2026-12-31",
+   "count": 97,
    "sources": [
     {
      "name": "PennyCentral",
@@ -76,12 +76,12 @@
    ],
    "note": "Lowe's has no official penny list; at Lowe's most 'penny' items ring up at 2¢.",
    "stale": true,
-   "last_error": "2026-12-30: FetchError: ClearanceFinds guide: no monthly Lowe's penny list link found"
+   "last_error": "2026-12-31: FetchError: ClearanceFinds guide: no monthly Lowe's penny list link found"
   },
   "dollar_general": {
    "name": "Dollar General",
    "as_of": "2026-12-29",
-   "fetched": "2026-12-30",
+   "fetched": "2026-12-31",
    "count": 797,
    "sources": [
     {
@@ -454,57 +454,6 @@
    "notes": "",
    "store": "home_depot",
    "id": "hd:1007473601",
-   "price": 0.01
-  },
-  {
-   "sku": "1008778891",
-   "sku_display": "1008-778-891",
-   "name": "Maxfit Modular 3/8 in. Drive Right Angle Attachment",
-   "brand": "DEWALT",
-   "model": null,
-   "retail": 24.97,
-   "internet_number": null,
-   "reports": 35,
-   "states": {
-    "MA": 2,
-    "NY": 1,
-    "FL": 3,
-    "MN": 4,
-    "IL": 3,
-    "TX": 4,
-    "CA": 6,
-    "VA": 2,
-    "GA": 1,
-    "KY": 1,
-    "CO": 1,
-    "TN": 1,
-    "NJ": 1,
-    "OH": 2,
-    "WA": 1,
-    "WI": 1,
-    "NH": 1
-   },
-   "first_reported": "2026-11-12",
-   "last_seen": "2026-11-30",
-   "image": null,
-   "sources": [
-    {
-     "name": "Penny Recon",
-     "url": "https://www.pennyrecon.com/item/1008778891/"
-    }
-   ],
-   "upc": "885911831499",
-   "upc_sources": [
-    "Penny Recon"
-   ],
-   "upc_verified": false,
-   "upc_alt": [],
-   "home_reports": 1,
-   "state_count": 17,
-   "receipt_verified": null,
-   "notes": "",
-   "store": "home_depot",
-   "id": "hd:1008778891",
    "price": 0.01
   },
   {
@@ -1419,42 +1368,6 @@
    "notes": "",
    "store": "home_depot",
    "id": "hd:1010028536",
-   "price": 0.01
-  },
-  {
-   "sku": "1013045587",
-   "sku_display": "1013-045-587",
-   "name": "Brookhaven Heights Hickory 10 mm T x 7.6 in. W Waterproof Laminate Flooring (21.06 sq. ft./case)",
-   "brand": "Home Decorators Collection",
-   "model": null,
-   "retail": 37.69,
-   "internet_number": null,
-   "reports": 4,
-   "states": {
-    "FL": 1,
-    "NY": 1,
-    "CO": 1,
-    "LA": 1
-   },
-   "first_reported": "2026-11-05",
-   "last_seen": "2026-11-30",
-   "image": null,
-   "sources": [
-    {
-     "name": "Penny Recon",
-     "url": "https://www.pennyrecon.com/item/1013045587/"
-    }
-   ],
-   "upc": null,
-   "upc_sources": [],
-   "upc_verified": false,
-   "upc_alt": [],
-   "home_reports": 0,
-   "state_count": 4,
-   "receipt_verified": null,
-   "notes": "",
-   "store": "home_depot",
-   "id": "hd:1013045587",
    "price": 0.01
   },
   {
@@ -2696,39 +2609,6 @@
    "price": 0.01
   },
   {
-   "sku": "1003821834",
-   "sku_display": "1003-821-834",
-   "name": "Weyburn 36 in. 5-Light Bronze Farmhouse Linear Chandelier Light Fixture with Caged Metal Shade",
-   "brand": "Home Decorators Collection",
-   "model": null,
-   "retail": 199.0,
-   "internet_number": null,
-   "reports": 1,
-   "states": {
-    "NM": 1
-   },
-   "first_reported": "2026-11-30",
-   "last_seen": "2026-11-30",
-   "image": null,
-   "sources": [
-    {
-     "name": "Penny Recon",
-     "url": "https://www.pennyrecon.com/item/1003821834/"
-    }
-   ],
-   "upc": null,
-   "upc_sources": [],
-   "upc_verified": false,
-   "upc_alt": [],
-   "home_reports": 0,
-   "state_count": 1,
-   "receipt_verified": null,
-   "notes": "",
-   "store": "home_depot",
-   "id": "hd:1003821834",
-   "price": 0.01
-  },
-  {
    "sku": "1004869210",
    "sku_display": "1004-869-210",
    "name": "Elmbrook 60 in. x 30.25 in. Soaking Bathtub with Right-Hand Drain in White",
@@ -2825,39 +2705,6 @@
    "notes": "",
    "store": "home_depot",
    "id": "hd:1005261364",
-   "price": 0.01
-  },
-  {
-   "sku": "1005262305",
-   "sku_display": "1005-262-305",
-   "name": "Swirl 30-Watt 1 Light Chrome Modern Integrated LED Pendant Light Fixture for Dining Room or Kitchen",
-   "brand": "Artika",
-   "model": null,
-   "retail": 239.0,
-   "internet_number": null,
-   "reports": 1,
-   "states": {
-    "NM": 1
-   },
-   "first_reported": "2026-11-30",
-   "last_seen": "2026-11-30",
-   "image": null,
-   "sources": [
-    {
-     "name": "Penny Recon",
-     "url": "https://www.pennyrecon.com/item/1005262305/"
-    }
-   ],
-   "upc": null,
-   "upc_sources": [],
-   "upc_verified": false,
-   "upc_alt": [],
-   "home_reports": 0,
-   "state_count": 1,
-   "receipt_verified": null,
-   "notes": "",
-   "store": "home_depot",
-   "id": "hd:1005262305",
    "price": 0.01
   },
   {
