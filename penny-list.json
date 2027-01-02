@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "window_days": 30,
  "home_area": {
   "label": "Clarksville / Nashville",
@@ -59,7 +59,7 @@
    ],
    "note": "Reported at $0.01 in the last 30 days.",
    "stale": true,
-   "last_error": "2027-01-01: FetchError: Home Depot: PennyCentral and Penny Recon both parsed < 5 items (layout changed?)"
+   "last_error": "2027-01-02: FetchError: Home Depot: PennyCentral and Penny Recon both parsed < 5 items (layout changed?)"
   },
   "lowes": {
    "name": "Lowe's",
@@ -77,12 +77,12 @@
    ],
    "note": "Lowe's has no official penny list; at Lowe's most 'penny' items ring up at 2¢.",
    "stale": true,
-   "last_error": "2027-01-01: FetchError: ClearanceFinds guide: no monthly Lowe's penny list link found"
+   "last_error": "2027-01-02: FetchError: ClearanceFinds guide: no monthly Lowe's penny list link found"
   },
   "dollar_general": {
    "name": "Dollar General",
    "as_of": "2027-01-05",
-   "fetched": "2027-01-01",
+   "fetched": "2027-01-02",
    "count": 626,
    "sources": [
     {
